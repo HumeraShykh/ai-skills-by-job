@@ -1,6 +1,9 @@
 ---
 name: ideal-customer-profile-builder
 description: "Turns real customer observations, sales notes and enquiries into a practical customer profile covering goals, frustrations, triggers, decision factors and objections, separating evidence from assumptions. Use when clarifying who your marketing should speak to before writing ads, emails, posts or landing pages."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Ideal Customer Profile Builder
@@ -50,3 +53,6 @@ Target length: 250 to 450 words.
 - Creating several profiles when the evidence supports one.
 - Ignoring poor-fit customers.
 - Missing details (ideal customer profile builder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Value Proposition Clarifier](../value-proposition-clarifier/SKILL.md) (to turn the profile into a clear message).

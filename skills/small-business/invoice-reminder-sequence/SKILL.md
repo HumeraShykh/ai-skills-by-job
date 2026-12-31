@@ -1,6 +1,9 @@
 ---
 name: invoice-reminder-sequence
 description: "Writes courteous payment reminder emails for upcoming, due and overdue client invoices, with clear invoice details, payment instructions and escalating firmness while keeping the relationship respectful. Use when setting up professional billing follow-ups or chasing late payments calmly."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Invoice Reminder Sequence
@@ -46,3 +49,6 @@ Target length: 220 to 450 words.
 - Sending reminders with incorrect invoice details.
 - Giving legal advice about debt collection.
 - Missing details (invoice reminder sequence): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)
+Related skills: [Customer Complaint Responder](../customer-complaint-responder/SKILL.md) (for replies to unhappy customers).

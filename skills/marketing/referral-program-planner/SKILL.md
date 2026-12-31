@@ -1,6 +1,9 @@
 ---
 name: referral-program-planner
 description: "Designs a simple, fair referral programme with eligibility rules, rewards for both sides, tracking steps and ready-to-send share messages for happy customers. Use when customers already recommend you occasionally and you want a clear, honest way to encourage and thank them."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Referral Program Planner
@@ -46,3 +49,5 @@ Target length: 220 to 420 words.
 - Pressuring customers to share with many contacts.
 - Promising growth results from the programme.
 - Missing details (referral program planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

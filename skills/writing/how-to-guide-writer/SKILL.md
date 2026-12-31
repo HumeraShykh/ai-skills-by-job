@@ -1,6 +1,9 @@
 ---
 name: how-to-guide-writer
 description: "Writes a clear step-by-step tutorial with prerequisites, numbered actions, expected results and troubleshooting tips, matched to the reader's skill level. Use when creating help-center articles, onboarding guides, training notes or customer walkthroughs."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # How-To Guide Writer
@@ -48,3 +51,5 @@ Target length: 250 to 450 words.
 - Assuming knowledge the reader may not have.
 - Skipping what the reader should see after important steps.
 - Missing details (how to guide writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

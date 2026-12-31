@@ -1,6 +1,9 @@
 ---
 name: short-video-script-writer
 description: "Writes a timed 15 to 60 second vertical video script for Reels, TikTok or Shorts, with a clear opening hook, spoken lines, on-screen text, shot notes and a closing action. Use when filming quick tips, demonstrations, product walkthroughs or behind-the-scenes clips."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Short Video Script Writer
@@ -45,3 +48,5 @@ Target length: 180 to 400 words.
 - Using misleading hooks.
 - Relying on sound alone without on-screen text.
 - Missing details (short video script writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

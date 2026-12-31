@@ -1,6 +1,9 @@
 ---
 name: community-reply-drafter
 description: "Writes thoughtful, human replies to social media comments, questions, compliments, complaints and criticism, matched to the situation and brand voice, with options for public and private follow-up. Use when managing comments on a brand, creator or community account and you want replies that are helpful without sounding robotic or defensive."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Community Reply Drafter
@@ -47,3 +50,5 @@ Target length: 150 to 380 words.
 - Asking for personal details in public comments.
 - Replying to abusive comments instead of moderating them.
 - Missing details (community reply drafter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

@@ -1,6 +1,9 @@
 ---
 name: resume-bullet-improver
 description: "Rewrites vague CV or resume bullets into clear action-and-result statements grounded strictly in the person's real experience, suggesting where real numbers could be added instead of inventing them. Use when updating a CV for a new role, internship or career change."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Resume Bullet Improver
@@ -41,3 +44,6 @@ Target length: 180 to 380 words.
 - Writing long paragraph bullets.
 - Changing job titles.
 - Missing details (resume bullet improver): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Tailored Cover Letter Writer](../tailored-cover-letter-writer/SKILL.md) (for the cover letter); [LinkedIn Headline and About](../linkedin-headline-and-about/SKILL.md) (for the LinkedIn profile).

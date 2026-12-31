@@ -1,6 +1,9 @@
 ---
 name: literature-review-synthesizer
 description: "Synthesises findings, agreements, disagreements and gaps across two to eight pasted articles, papers or summaries, organised by theme rather than source, with a source comparison table. Use when writing a student literature review, background brief or reading summary."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Literature Review Synthesizer
@@ -46,3 +49,5 @@ Target length: 250 to 500 words.
 - Treating abstracts as full papers without noting it.
 - Presenting one study's result as settled fact.
 - Missing details (literature review synthesizer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

@@ -1,6 +1,9 @@
 ---
 name: search-intent-classifier
 description: "Groups a keyword list by search intent, such as informational, commercial investigation, navigational or transactional, notes mixed or unclear intent, and suggests a matching page type for each group. Use when turning a raw keyword list into a content plan or deciding which page should target which query."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Search Intent Classifier
@@ -45,3 +48,6 @@ Target length: 220 to 420 words.
 - Ignoring existing pages that already match.
 - Promising rankings.
 - Missing details (search intent classifier): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Topic Cluster Mapper](../topic-cluster-mapper/SKILL.md) (to plan pages around a core subject).

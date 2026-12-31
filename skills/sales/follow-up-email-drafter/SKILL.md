@@ -1,6 +1,9 @@
 ---
 name: follow-up-email-drafter
 description: "Writes a polite, useful follow-up email after a proposal, quote, meeting or quiet thread, adding value or making the next step easier without nagging, with timing guidance and a final check-in option. Use when a prospect or client has not replied for several days or after sending a quote or proposal."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Follow-Up Email Drafter
@@ -44,3 +47,6 @@ Target length: 180 to 380 words.
 - Writing long recaps of the proposal.
 - Pretending to reply to an earlier message that was not sent.
 - Missing details (follow up email drafter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Cold Outreach Email Writer](../cold-outreach-email-writer/SKILL.md) (for a first message to a new prospect); [Sales Call Recap Writer](../sales-call-recap-writer/SKILL.md) (to recap a call that just happened).

@@ -1,20 +1,23 @@
 ---
 name: landing-page-section-planner
 description: "Plans a section-by-section outline for one landing page, giving each section a job, draft heading, content and one call to action. Use when starting a product, service, event or signup page before writing copy."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Landing Page Section Planner
 
 ## When to use
-- A new landing page needs its structure agreed before writing copy.
-- An existing page feels long or scattered and needs cuts or reordering.
-- A designer or developer needs a content outline before layout.
+- A new landing page needs its structure agreed before writing.
+- An existing page feels long or scattered and needs reordering.
+- A designer or developer needs an outline before layout.
 
 ## Inputs to ask for
 1. The offer and the one action visitors should take.
 2. The audience and where they arrive from (ad, email, search, social).
 3. Proof you actually have: testimonials, examples, numbers, credentials.
-4. Common doubts or objections from conversations.
+4. Common doubts or objections.
 
 ## Steps
 1. Write the page goal as one action; if two compete, make the secondary one a text link.
@@ -47,3 +50,5 @@ Target length: 220 to 400 words.
 - Filling proof sections with placeholder praise presented as real.
 - Writing final polished copy when an outline was requested.
 - Missing details (landing page section planner): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

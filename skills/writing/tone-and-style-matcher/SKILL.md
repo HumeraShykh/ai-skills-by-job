@@ -1,6 +1,9 @@
 ---
 name: tone-and-style-matcher
 description: "Rewrites a draft to match a target brand voice or personal writing style shown in sample text, analysing sentence length, vocabulary, warmth and formatting while keeping every original fact. Use when adapting copy written by someone else so it sounds consistent with your brand, publication or personal voice."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Tone and Style Matcher
@@ -44,3 +47,6 @@ Target length: 200 to 420 words.
 - Imitating a living writer's distinctive style for deceptive purposes.
 - Changing required legal or product wording.
 - Missing details (tone and style matcher): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Proofread and Tighten](../proofread-and-tighten/SKILL.md) (for a final grammar and clarity edit).

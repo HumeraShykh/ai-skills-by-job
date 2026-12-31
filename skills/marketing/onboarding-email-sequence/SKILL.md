@@ -1,6 +1,9 @@
 ---
 name: onboarding-email-sequence
 description: "Writes a helpful welcome email sequence that guides new sign-ups or customers through their first days, with timing, goals, subject lines and one action per email. Use when new users join a newsletter, course, app or service and need clear next steps to get started."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Onboarding Email Sequence
@@ -46,3 +49,5 @@ Target length: 300 to 550 words.
 - Using guilt or false urgency to push action.
 - Ignoring common questions new users ask.
 - Missing details (onboarding email sequence): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

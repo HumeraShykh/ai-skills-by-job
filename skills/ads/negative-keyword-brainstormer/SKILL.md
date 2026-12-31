@@ -1,6 +1,9 @@
 ---
 name: negative-keyword-brainstormer
 description: "Generates categorised lists of irrelevant search terms to consider as negative keywords in paid search campaigns, explains match types and review steps, and warns about negatives that could block relevant traffic. Use when launching a Google or Microsoft Ads campaign or cleaning wasted spend from search term reports."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Negative Keyword Brainstormer
@@ -45,3 +48,5 @@ Target length: 200 to 420 words.
 - Treating the list as final without reviewing search terms.
 - Blocking competitor names without a deliberate decision.
 - Missing details (negative keyword brainstormer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

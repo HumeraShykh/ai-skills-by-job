@@ -1,6 +1,9 @@
 ---
 name: executive-summary-condenser
 description: "Condenses a long report, proposal or research document into a one-page executive summary with the purpose, key findings, recommendations, decisions needed and risks, keeping the source's meaning and figures. Use when a busy decision-maker needs the core message quickly or a long document needs a front-page summary."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Executive Summary Condenser
@@ -48,3 +51,5 @@ Target length: 200 to 400 words.
 - Dropping caveats that change how findings should be read.
 - Using internal jargon the audience may not know.
 - Missing details (executive summary condenser): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

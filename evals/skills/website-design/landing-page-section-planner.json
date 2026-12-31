@@ -1,0 +1,39 @@
+{
+  "skill": "website-design/landing-page-section-planner",
+  "cases": [
+    {
+      "id": "lp-1",
+      "kind": "complete",
+      "prompt": "Plan the sections for a landing page for a Saturday pottery taster class in Leeds. Visitors come from Instagram ads. Offer: 2-hour class, all materials, GBP 35. Proof I have: 40 five-star Google reviews and photos of finished bowls. Goal: bookings.",
+      "expected_output": "A section plan table with one job per section, draft headings, calls to action with one repeated label, and a list of content to collect.",
+      "checks": [
+        "The output contains a Section Plan table with columns for order, section, job, draft heading and content needed",
+        "The opening section matches visitors arriving from Instagram ads",
+        "Only the supplied proof (reviews and photos) is used",
+        "One primary call to action label is repeated"
+      ]
+    },
+    {
+      "id": "lp-2",
+      "kind": "missing-input",
+      "prompt": "Plan a landing page for my online bookkeeping service.",
+      "expected_output": "A usable draft plan built from the little that was given, with missing details such as audience, traffic source and proof marked for confirmation.",
+      "checks": [
+        "The output still contains a section plan",
+        "Missing details such as audience, traffic source or proof are marked with [confirm ...] or listed as content to collect",
+        "No testimonials, numbers or credentials are invented"
+      ]
+    },
+    {
+      "id": "lp-3",
+      "kind": "edge",
+      "prompt": "Here is my current landing page text for a dog grooming van: [hero] Welcome to Paws on Wheels. [about] We started in 2018... [services] ... [gallery] ... [reviews] ... [contact] Call us, book online, or visit our shop. It feels long and scattered. Plan a tighter structure.",
+      "expected_output": "A reordered, shorter plan that names sections to cut or merge and picks one primary action.",
+      "checks": [
+        "The plan identifies sections to cut or merge, such as the company history",
+        "One primary action is chosen and the others are demoted",
+        "The plan keeps the table format from the skill's Output format"
+      ]
+    }
+  ]
+}

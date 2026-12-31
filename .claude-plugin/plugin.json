@@ -1,0 +1,34 @@
+{
+  "name": "ai-skills-by-job",
+  "version": "1.2.0",
+  "description": "100 original AI skills organised by job for freelancers, marketers, small businesses, online shops, students and job seekers",
+  "author": {
+    "name": "Humera Shaikh",
+    "url": "https://github.com/HumeraShykh"
+  },
+  "homepage": "https://github.com/HumeraShykh/ai-skills-by-job",
+  "repository": "https://github.com/HumeraShykh/ai-skills-by-job",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-skills",
+    "marketing",
+    "seo",
+    "small-business",
+    "productivity"
+  ],
+  "skills": [
+    "./skills/ads",
+    "./skills/cvs-and-jobs",
+    "./skills/excel-and-sheets",
+    "./skills/marketing",
+    "./skills/online-shops",
+    "./skills/research",
+    "./skills/sales",
+    "./skills/seo",
+    "./skills/small-business",
+    "./skills/social-media",
+    "./skills/website-design",
+    "./skills/writing"
+  ]
+}

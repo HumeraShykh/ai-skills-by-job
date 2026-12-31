@@ -1,6 +1,9 @@
 ---
 name: podcast-show-notes-writer
 description: "Turns a podcast transcript, outline or recording notes into clear episode show notes with a summary, key takeaways, chapter timestamps, guest details, resources and links. Use when publishing an episode to podcast platforms or a website and you want notes that help listeners find and revisit key moments."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Podcast Show Notes Writer
@@ -47,3 +50,6 @@ Target length: 200 to 420 words.
 - Adding links that were not provided without marking them.
 - Making notes too long to scan.
 - Missing details (podcast show notes writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [YouTube Description and Chapters](../youtube-description-and-chapters/SKILL.md) (for a YouTube video description).

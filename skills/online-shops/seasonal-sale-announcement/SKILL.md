@@ -1,6 +1,9 @@
 ---
 name: seasonal-sale-announcement
 description: "Writes honest promotional copy for a seasonal or storewide sale across an announcement bar, launch email and short social caption, with clear dates, discounts and exclusions and without fake countdowns. Use when announcing a genuine holiday, clearance or anniversary sale."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Seasonal Sale Announcement
@@ -45,3 +48,5 @@ Target length: 200 to 420 words.
 - Exaggerating discounts.
 - Writing misleading sale claims.
 - Missing details (seasonal sale announcement): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

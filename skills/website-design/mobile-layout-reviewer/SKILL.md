@@ -1,18 +1,21 @@
 ---
 name: mobile-layout-reviewer
 description: "Reviews a webpage layout for small-screen problems such as cramped tap targets, hidden content, overflowing tables and heavy media, with fixes by priority. Use when adapting a desktop design for phones or when mobile visitors leave without acting."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Mobile Layout Reviewer
 
 ## When to use
-- A desktop layout is being adapted for phones and needs review before launch.
-- Mobile visitors leave quickly or rarely tap the button.
-- A client sends mobile screenshots and asks what to fix first.
+- A desktop layout is being adapted for phones and needs review.
+- Mobile visitors leave quickly or rarely tap buttons.
+- A client sends mobile screenshots and asks what to fix.
 
 ## Inputs to ask for
-1. Mobile screenshots or a description of the layout at phone width.
-2. The page's main action and the most important content.
+1. Mobile screenshots or a description of the phone-width layout.
+2. The page's main action and most important content.
 3. Known issues, such as complaints or analytics notes.
 4. Platform constraints, such as a theme limiting layout changes.
 
@@ -47,3 +50,5 @@ Target length: 220 to 400 words.
 - Recommending tiny text or tightly packed links to fit more on screen.
 - Blaming mobile visitors instead of describing layout problems.
 - Missing details (mobile layout reviewer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

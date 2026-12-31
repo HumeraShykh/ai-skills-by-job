@@ -1,6 +1,9 @@
 ---
 name: ad-to-landing-page-matcher
 description: "Audits how well a paid ad and its landing page match in promise, offer, wording, audience, visuals and call to action, and recommends specific fixes to either side. Use when checking message consistency before launching ads or when visitors click ads but leave the landing page quickly."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Ad-to-Landing-Page Matcher
@@ -45,3 +48,6 @@ Target length: 200 to 420 words.
 - Ignoring differences in price or conditions.
 - Promising conversion improvements.
 - Missing details (ad to landing page matcher): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Landing Page Section Planner](../../website-design/landing-page-section-planner/SKILL.md) (to plan the landing page sections).

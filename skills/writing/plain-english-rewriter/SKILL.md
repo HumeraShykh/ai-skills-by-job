@@ -1,6 +1,9 @@
 ---
 name: plain-english-rewriter
 description: "Rewrites dense, jargon-heavy or stiff text into clear everyday English, keeping every fact, condition and obligation intact and listing the main changes. Use when simplifying policies, technical notes, reports, forms or emails for a general audience."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Plain English Rewriter
@@ -46,3 +49,6 @@ Target length: 180 to 400 words.
 - Talking down to readers with overly casual wording.
 - Replacing precise technical terms that readers need to know.
 - Missing details (plain english rewriter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Proofread and Tighten](../proofread-and-tighten/SKILL.md) (for grammar and wordiness in a finished draft); [Return Policy Plain Rewriter](../../online-shops/return-policy-plain-rewriter/SKILL.md) (for shop policies that must keep every condition).

@@ -1,6 +1,9 @@
 ---
 name: content-refresh-auditor
 description: "Reviews an older published article and produces a prioritised update plan that fixes outdated facts, fills reader gaps, improves structure and lists claims to re-verify. Use when an aging blog post or guide needs updating rather than being rewritten from scratch."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Content Refresh Auditor
@@ -45,3 +48,5 @@ Target length: 220 to 420 words.
 - Giving generic advice unrelated to the article.
 - Promising traffic improvements.
 - Missing details (content refresh auditor): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

@@ -1,6 +1,9 @@
 ---
 name: re-engagement-email-writer
 description: "Drafts a polite two-email check-in for inactive subscribers or past customers, offering a clear choice to stay, update preferences or leave, with subject lines and timing. Use when reconnecting with quiet contacts or cleaning a list while respecting consent and unsubscribes."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Re-Engagement Email Writer
@@ -45,3 +48,6 @@ Target length: 220 to 420 words.
 - Hiding the unsubscribe link.
 - Using fake deadlines to force a response.
 - Missing details (re engagement email writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Onboarding Email Sequence](../onboarding-email-sequence/SKILL.md) (for new sign-ups); [Abandoned Cart Email Series](../../online-shops/abandoned-cart-email-series/SKILL.md) (for shoppers who left items in a cart).

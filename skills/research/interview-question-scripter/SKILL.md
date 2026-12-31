@@ -1,6 +1,9 @@
 ---
 name: interview-question-scripter
 description: "Writes a neutral, open-ended interview script for user, customer or research interviews, with warm-up, core and closing questions, follow-up probes and notes on questions to avoid. Use when preparing discovery interviews for a product, service, community project or study and you want honest experiences rather than opinions shaped by the questions."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Interview Question Scripter
@@ -46,3 +49,6 @@ Target length: 250 to 450 words.
 - Pitching the product during discovery interviews.
 - Collecting sensitive personal details that are not needed.
 - Missing details (interview question scripter): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)
+Related skills: [Customer Testimonial Interviewer](../../marketing/customer-testimonial-interviewer/SKILL.md) (for testimonial interviews and quote polishing).

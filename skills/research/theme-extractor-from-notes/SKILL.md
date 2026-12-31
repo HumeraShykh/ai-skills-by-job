@@ -1,6 +1,9 @@
 ---
 name: theme-extractor-from-notes
 description: "Groups messy interview transcripts, survey responses or feedback notes into clear themes supported by exact quotes and counts, separating strong patterns from isolated comments. Use when synthesising qualitative feedback after interviews, surveys, workshops or customer conversations."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Theme Extractor from Notes
@@ -47,3 +50,6 @@ Target length: 220 to 420 words.
 - Treating counts from small samples as general conclusions.
 - Dropping comments that do not fit expectations.
 - Missing details (theme extractor from notes): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)
+Related skills: [Customer Review Miner](../customer-review-miner/SKILL.md) (for pasted customer reviews).

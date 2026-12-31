@@ -1,6 +1,9 @@
 ---
 name: carousel-slide-outliner
 description: "Breaks a practical topic into a swipeable carousel of 6 to 10 slides for LinkedIn or Instagram, with a cover hook, one idea per slide, short copy, visual cues and a closing slide. Use when turning a guide, checklist, lesson or comparison into slides people can read quickly."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Carousel Slide Outliner
@@ -45,3 +48,6 @@ Target length: 220 to 420 words.
 - Adding several calls to action.
 - Using low-contrast text.
 - Missing details (carousel slide outliner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [LinkedIn Story Post Writer](../linkedin-story-post-writer/SKILL.md) (for a single LinkedIn post).

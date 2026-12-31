@@ -1,6 +1,9 @@
 ---
 name: service-proposal-outliner
 description: "Structures a clear client proposal with project goals, deliverables, scope boundaries, timeline, pricing table, assumptions and next steps, using only agreed details and flagging gaps. Use when turning a discovery call into a written proposal that clients can review and approve."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Service Proposal Outliner
@@ -52,3 +55,5 @@ Target length: 250 to 500 words.
 - Promising outcomes beyond the work.
 - Using legal terms without review.
 - Missing details (service proposal outliner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

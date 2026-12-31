@@ -1,14 +1,17 @@
 ---
 name: navigation-menu-architect
 description: "Organizes a website top menu, dropdowns, mobile menu and footer links around how visitors look for information, with plain labels and a clear primary action. Use when a menu feels crowded, visitors cannot find key pages, or a new site structure is being planned."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Navigation Menu Architect
 
 ## When to use
 - A top menu has grown crowded as pages were added.
-- Visitors or clients say they cannot find services, prices or contact details.
-- A new site needs its page hierarchy and menu planned before design.
+- Visitors or clients cannot find services, prices or contact details.
+- A new site needs its hierarchy and menu planned before design.
 
 ## Inputs to ask for
 1. A list of existing or planned pages.
@@ -48,3 +51,5 @@ Target length: 220 to 400 words.
 - Dropping pages from the menu without saying where they move.
 - Copying a competitor's menu without checking the site's own pages.
 - Missing details (navigation menu architect): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

@@ -30,6 +30,29 @@ A practical, open-source library of ready-to-use AI Agent Skills in the Claude S
 2. **Claude.ai:** Zip the skill folder and upload it as a custom skill, following Anthropic's official guide: [Use skills in Claude (Claude Help Center)](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
 3. **Any other AI (ChatGPT, Gemini and others):** Open the skill's `SKILL.md`, copy the full contents, and paste them at the start of a new chat.
 
+## Install Options
+
+| Method | Command | Result in testing |
+| :--- | :--- | :--- |
+| Claude Code plugin | `/plugin marketplace add HumeraShykh/ai-skills-by-job` then `/plugin install ai-skills-by-job@ai-skills-by-job` | Manifests pass `claude plugin validate`. A local copy of this repository was added as a marketplace and installed with Claude Code 2.1.358, which loaded all 100 skills. Installing from GitHub works only after this version is on `main`. |
+| Skills CLI | `npx skills add HumeraShykh/ai-skills-by-job` | The CLI (version 1.13.1) found all 100 skills in the nested category folders and copied each skill folder, including `example.md`, into the agent's skills directory. |
+| GitHub CLI | `gh skill install HumeraShykh/ai-skills-by-job --agent claude-code --all` | `gh skill preview` found a skill by name in the published repository. `gh skill install --from-local` copied all 100 skill folders into `.claude/skills/` or `.agents/skills/`. |
+| Manual copy | Copy a skill folder into `~/.claude/skills/` | Claude Code 2.1.358 loaded all 100 skills placed in a project's `.claude/skills/` folder. |
+
+Notes:
+
+- The plugin manifest lists the 12 category folders, because Claude Code looks for skills one level below each listed folder. Without that list, a plugin install would find no skills.
+- `gh skill install` adds a `metadata.local-path` entry to the installed copy's frontmatter. The files in this repository are not changed.
+- To install one skill with the Skills CLI, add `--skill meeting-notes-to-action-items`. To choose the agent, add `-a claude-code`, `-a codex`, `-a cursor`, `-a gemini-cli` or `-a opencode`.
+
+### Compatibility
+
+| Agent | Status |
+| :--- | :--- |
+| Claude Code | Verified: skills installed by the plugin, the Skills CLI and manual copy were loaded by Claude Code 2.1.358. |
+| Codex, Cursor, Gemini CLI, OpenCode | The Skills CLI copied all 100 skills into the shared `.agents/skills/` folder used by these agents. The agents themselves were not run here. |
+| Claude.ai, ChatGPT, Gemini apps | Use the zip upload or copy-and-paste steps above. Not tested in this round. |
+
 ## Browse by Role
 
 <p align="center">
@@ -201,7 +224,7 @@ If a skill saves you time, a star helps you find this repository again and helps
 
 Released under the [MIT License](LICENSE). Free to use, adapt and share for personal or commercial work.
 
-Created and maintained by **Humera Shaikh**. Contributions and pull requests are welcome.
+Created and maintained by **Humera Shaikh**. Contributions and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

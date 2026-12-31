@@ -1,6 +1,9 @@
 ---
 name: size-and-fit-guide-builder
 description: "Creates a practical sizing table, plain measurement instructions and between-sizes guidance for clothing, footwear or wearable accessories, using the store's actual measurements and flagging gaps. Use when launching apparel or wearable products to help shoppers choose the right size."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Size and Fit Guide Builder
@@ -46,3 +49,5 @@ Target length: 180 to 420 words.
 - Giving unclear measurement instructions.
 - Promising fewer returns.
 - Missing details (size and fit guide builder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

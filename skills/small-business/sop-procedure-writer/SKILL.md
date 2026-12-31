@@ -1,6 +1,9 @@
 ---
 name: sop-procedure-writer
 description: "Turns a repeatable business routine into a clear standard operating procedure with purpose, owner, trigger, tools, numbered steps, quality checks and troubleshooting, written so a new team member can follow it. Use when documenting recurring tasks so staff or contractors can complete them consistently."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # SOP Procedure Writer
@@ -48,3 +51,5 @@ Target length: 220 to 450 words.
 - Leaving out decision points.
 - Including passwords in the procedure.
 - Missing details (sop procedure writer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

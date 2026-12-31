@@ -1,0 +1,5 @@
+# Release packages built by scripts/package_release.py
+release-zips/
+
+# Python cache
+__pycache__/

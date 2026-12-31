@@ -1,6 +1,9 @@
 ---
 name: contractor-handoff-checklist
 description: "Builds a clear delegation brief for handing a defined project or recurring task to a freelancer, virtual assistant or contractor, covering context, deliverables, access, deadlines, quality standards, communication and review steps. Use when delegating work so the contractor has full context and fewer back-and-forth questions."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Contractor Handoff Checklist
@@ -48,3 +51,5 @@ Target length: 220 to 420 words.
 - Leaving review steps undefined.
 - Overloading the brief with unrelated background.
 - Missing details (contractor handoff checklist): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

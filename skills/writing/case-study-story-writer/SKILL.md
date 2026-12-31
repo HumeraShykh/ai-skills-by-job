@@ -1,13 +1,16 @@
 ---
 name: case-study-story-writer
 description: "Turns raw client project notes into a clear challenge, approach and outcome case study, using only supplied facts, with results and a slot for an approved client quote. Use when showcasing real client work on a website, portfolio, proposal or sales deck."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Case Study Story Writer
 
 ## When to use
-- A finished client project should become a portfolio or website case study.
-- Project notes exist but the story of the problem, work and outcome is unclear.
+- A finished client project should become a portfolio case study.
+- Project notes exist but the story of problem, work and outcome is unclear.
 - A proposal needs a short, factual example of similar past work.
 
 ## Inputs to ask for
@@ -50,3 +53,5 @@ Target length: 250 to 450 words.
 - Describing the work as a list of services without the client's problem.
 - Using dramatic language that overstates the outcome.
 - Missing details (case study story writer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

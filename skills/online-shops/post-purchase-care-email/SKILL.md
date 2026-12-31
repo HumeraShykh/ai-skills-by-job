@@ -1,6 +1,9 @@
 ---
 name: post-purchase-care-email
 description: "Drafts a warm post-purchase email, such as an order confirmation follow-up or delivery-day care guide, that helps customers use and care for their item, sets expectations and reduces avoidable support questions. Use when improving the experience after purchase for first-time buyers."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Post-Purchase Care Email
@@ -44,3 +47,6 @@ Target length: 180 to 400 words.
 - Leaving out support contact.
 - Overloading the email with promotions.
 - Missing details (post purchase care email): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Onboarding Email Sequence](../../marketing/onboarding-email-sequence/SKILL.md) (for a welcome sequence for new sign-ups).

@@ -1,6 +1,9 @@
 ---
 name: vendor-comparison-scorecard
 description: "Builds a weighted comparison table to evaluate two to five software tools, freelancers or service providers against agreed criteria, using supplied facts and marking gaps. Use when choosing a tool, supplier or contractor and the options are hard to compare fairly."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Vendor Comparison Scorecard
@@ -46,3 +49,5 @@ Target length: 220 to 420 words.
 - Treating small score differences as decisive.
 - Ignoring must-have requirements.
 - Missing details (vendor comparison scorecard): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

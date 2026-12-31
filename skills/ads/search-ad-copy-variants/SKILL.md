@@ -1,6 +1,9 @@
 ---
 name: search-ad-copy-variants
 description: "Writes responsive search ad assets for Google Ads or Microsoft Advertising, with headlines up to 30 characters and descriptions up to 90 characters, varied across benefits, features, proof and calls to action, with character counts. Use when launching a new ad group or refreshing search ad copy for a specific keyword theme."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Search Ad Copy Variants
@@ -45,3 +48,6 @@ Target length: 200 to 420 words.
 - Using unsupported superlatives.
 - Pinning many headlines, which limits combinations.
 - Missing details (search ad copy variants): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Paid Social Ad Angles](../paid-social-ad-angles/SKILL.md) (for paid social ads on Meta, LinkedIn or Pinterest).

@@ -1,6 +1,9 @@
 ---
 name: kpi-summary-tab-builder
 description: "Designs a one-page summary tab that pulls key totals, comparisons and trends from raw spreadsheet tabs, with clear metric definitions, formulas and layout. Use when a manager, client or founder wants one overview page instead of digging through raw rows."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # KPI Summary Tab Builder
@@ -48,3 +51,5 @@ Target length: 220 to 420 words.
 - Mixing metrics with different time periods without labelling them.
 - Presenting targets or benchmarks the user did not provide.
 - Missing details (kpi summary tab builder): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

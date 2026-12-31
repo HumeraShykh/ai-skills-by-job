@@ -1,6 +1,9 @@
 ---
 name: quarterly-goal-planner
 description: "Breaks a small business or solo founder's top two or three quarterly priorities into milestones, weekly habits, simple progress measures and review points, checking that the plan fits available time. Use when starting a new quarter to turn broad ambitions into a realistic 12-week plan."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Quarterly Goal Planner
@@ -47,3 +50,5 @@ Target length: 220 to 420 words.
 - Ignoring time and resource limits.
 - Promising business results.
 - Missing details (quarterly goal planner): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

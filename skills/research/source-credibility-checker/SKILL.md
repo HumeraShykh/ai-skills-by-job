@@ -1,6 +1,9 @@
 ---
 name: source-credibility-checker
 description: "Evaluates a pasted article, statistic, report or claim for source authority, recency, evidence, possible bias and missing context, and suggests how to verify it with primary sources. Use when fact-checking material before citing it in an article, report, lesson or presentation."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Source Credibility Checker
@@ -46,3 +49,5 @@ Target length: 200 to 400 words.
 - Ignoring dates on topics that change quickly.
 - Treating popularity as proof of accuracy.
 - Missing details (source credibility checker): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

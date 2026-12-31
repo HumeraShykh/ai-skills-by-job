@@ -1,6 +1,9 @@
 ---
 name: press-announcement-drafter
 description: "Drafts a factual press announcement in standard release structure, with a clear headline, lead paragraph, supporting details, quotes supplied by the organisation and media contact details. Use when sharing a launch, partnership, event, appointment or milestone with journalists, local outlets or community listings."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Press Announcement Drafter
@@ -50,3 +53,5 @@ Target length: 250 to 450 words.
 - Burying the news below background information.
 - Adding superlatives that cannot be supported.
 - Missing details (press announcement drafter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

@@ -1,20 +1,23 @@
 ---
 name: faq-section-builder
 description: "Turns scattered customer questions into a clear, scannable website FAQ section, with direct answers, sensible grouping and flagged gaps where a policy is missing. Use when a product or service page needs an FAQ block, support keeps answering the same questions, or an existing FAQ sounds long or defensive."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # FAQ Section Builder
 
 ## When to use
-- The same questions arrive by email or DM every week and the page does not answer them.
+- The same questions arrive by email or DM weekly and the page does not answer them.
 - A product, service or booking page needs a short FAQ near the decision point.
 - An existing FAQ has long, vague or defensive answers that hide the policy.
 
 ## Inputs to ask for
 1. The business and the page where the FAQ will appear.
-2. 5 to 12 real customer questions, or notes on common doubts.
+2. 5 to 12 real customer questions or notes on common doubts.
 3. Known policies: prices, timelines, refunds, delivery areas, support hours.
-4. The action visitors should take after reading.
+4. The action visitors should take afterwards.
 
 ## Steps
 1. Rewrite each question in the words a customer would type, and merge duplicates.
@@ -47,3 +50,5 @@ Target length: 220 to 420 words.
 - Softening a limitation until customers cannot tell the policy.
 - Inventing a support channel the business does not offer.
 - Missing details (faq section builder): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

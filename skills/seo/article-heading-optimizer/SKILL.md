@@ -1,6 +1,9 @@
 ---
 name: article-heading-optimizer
 description: "Structures or reorganises an article's H1, H2 and H3 headings so readers can skim, each section covers one clear subtopic, and the heading order follows a logical hierarchy. Use when outlining a new article or fixing a draft with vague, repetitive or out-of-order headings."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Article Heading Optimizer
@@ -45,3 +48,6 @@ Target length: 200 to 400 words.
 - Adding headings for sections with little content.
 - Changing heading levels only for visual size.
 - Missing details (article heading optimizer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Title and Meta Writer](../title-and-meta-writer/SKILL.md) (for the title tag and meta description); [Blog Post Outline Builder](../../writing/blog-post-outline-builder/SKILL.md) (to plan a new article from scratch).

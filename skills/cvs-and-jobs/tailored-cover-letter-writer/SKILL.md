@@ -1,6 +1,9 @@
 ---
 name: tailored-cover-letter-writer
 description: "Drafts a concise, genuine cover letter tailored to a specific job posting, connecting two or three real experiences to the role's main requirements and explaining motivation, with notes on details to personalise. Use when applying for a role where a short cover letter helps show fit or explain a career change."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Tailored Cover Letter Writer
@@ -44,3 +47,6 @@ Target length: 220 to 450 words.
 - Repeating the CV line by line.
 - Using overly formal or stiff language.
 - Missing details (tailored cover letter writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Resume Bullet Improver](../resume-bullet-improver/SKILL.md) (to strengthen resume bullets); [Job Description Decoder](../job-description-decoder/SKILL.md) (to break down the job posting first).

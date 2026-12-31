@@ -1,6 +1,9 @@
 ---
 name: star-interview-story-builder
 description: "Structures real work, volunteer or academic experiences into concise Situation, Task, Action and Result interview stories of about 60 to 90 seconds, with follow-up prompts and notes on details to confirm. Use when preparing for behavioural interview questions such as describing a time you solved a problem or handled conflict."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # STAR Interview Story Builder
@@ -45,3 +48,5 @@ Target length: 200 to 420 words.
 - Using we without explaining your own actions.
 - Memorising a script word for word.
 - Missing details (star interview story builder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

@@ -1,20 +1,23 @@
 ---
 name: form-friction-reducer
 description: "Audits a contact, signup, quote or booking form field by field, decides which fields to keep, merge, make optional or move later, and rewrites labels and errors. Use when visitors open a form but few submit it, or when planning a new form that should stay short."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Form Friction Reducer
 
 ## When to use
-- A form gets visits but few submissions, and may ask too much.
-- A new quote, booking or signup form should be as short as possible.
-- Users report confusing labels, unclear errors or unexpected required fields.
+- A form gets visits but few submissions and may ask too much.
+- A new quote, booking or signup form should be short.
+- Users report confusing labels, unclear errors or unexpected requirements.
 
 ## Inputs to ask for
-1. The form's purpose and what happens after submission.
-2. Current fields, which are required, and any helper text.
-3. Who fills it in and on which device.
-4. Fields required by law, payment, delivery or a connected tool.
+1. The form's purpose and what happens after submitting.
+2. Current fields, required fields and any helper text.
+3. Who fills it in, and on which device.
+4. Fields required by law, payment, delivery or connected tools.
 
 ## Steps
 1. Name the action the submission enables; fields not needed for it are removal candidates.
@@ -47,3 +50,5 @@ Target length: 220 to 400 words.
 - Using placeholder text as the only label.
 - Adding account creation to a simple contact form.
 - Missing details (form friction reducer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

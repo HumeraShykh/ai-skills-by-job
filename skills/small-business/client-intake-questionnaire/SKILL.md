@@ -1,6 +1,9 @@
 ---
 name: client-intake-questionnaire
 description: "Creates a focused, client-friendly onboarding questionnaire that gathers goals, scope details, assets, preferences, contacts and approvals before project work begins, with question types and notes on what to ask later. Use when welcoming a newly signed client so kickoff conversations are productive and fewer details are missed."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Client Intake Questionnaire
@@ -45,3 +48,5 @@ Target length: 220 to 450 words.
 - Requesting passwords through a questionnaire.
 - Leaving asset and access needs until later.
 - Missing details (client intake questionnaire): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

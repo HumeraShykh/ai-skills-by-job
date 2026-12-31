@@ -1,6 +1,9 @@
 ---
 name: product-description-writer
 description: "Writes clear, scannable online store product descriptions that combine practical benefits, accurate specifications, materials, sizing and care details, using only supplied product facts. Use when listing new products or improving descriptions that are vague, copied from suppliers or missing key details."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Product Description Writer
@@ -47,3 +50,6 @@ Target length: 180 to 420 words.
 - Using hype words.
 - Leaving out sizing or care details.
 - Missing details (product description writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Category Page Intro Writer](../category-page-intro-writer/SKILL.md) (for category or collection pages); [Product Bundle Namer and Pitch](../product-bundle-namer-and-pitch/SKILL.md) (for kits and bundles).

@@ -1,6 +1,9 @@
 ---
 name: return-policy-plain-rewriter
 description: "Rewrites an online store's shipping, exchange or return policy into clear, scannable, customer-friendly English, keeping every condition and deadline exactly as written and flagging unclear points for the owner. Use when turning dense policy text into readable store pages; it is not legal advice."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Return Policy Plain Rewriter
@@ -43,3 +46,6 @@ Target length: 200 to 450 words.
 - Giving legal advice.
 - Adding conditions not in the original.
 - Missing details (return policy plain rewriter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Plain English Rewriter](../../writing/plain-english-rewriter/SKILL.md) (for other dense or jargon-heavy text).

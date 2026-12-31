@@ -1,6 +1,9 @@
 ---
 name: local-business-profile-writer
 description: "Writes an accurate business description, service list, product notes and question-and-answer entries for local listings, within common character limits and without keyword stuffing. Use when setting up or refreshing a local shop, studio or service listing on platforms such as Google Business Profile."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Local Business Profile Writer
@@ -46,3 +49,5 @@ Target length: 220 to 420 words.
 - Inventing services, awards or reviews.
 - Writing fake questions and answers posed as customers.
 - Missing details (local business profile writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

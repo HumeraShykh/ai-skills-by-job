@@ -1,0 +1,39 @@
+{
+  "skill": "excel-and-sheets/formula-builder-and-explainer",
+  "cases": [
+    {
+      "id": "fb-1",
+      "kind": "complete",
+      "prompt": "Google Sheets: column B has order dates, column D has amounts, column E has status. I want the total amount for orders marked Paid in March 2026. Data starts at row 2.",
+      "expected_output": "A formula using SUMIFS with date bounds, plus a plain explanation of each part and notes on blanks.",
+      "checks": [
+        "The formula uses SUMIFS or an equivalent conditional sum",
+        "The date range covers 1 March 2026 to 31 March 2026",
+        "Each part of the formula is explained",
+        "The explanation says how blank cells are handled"
+      ]
+    },
+    {
+      "id": "fb-2",
+      "kind": "missing-input",
+      "prompt": "I need a formula that shows how many days are left until each deadline.",
+      "expected_output": "A draft formula with an assumed column, stating the assumption and marking the missing column and app for confirmation.",
+      "checks": [
+        "A formula is still provided",
+        "The assumed deadline column or spreadsheet app is marked with [confirm ...]",
+        "The formula handles blank deadline cells or says how they are handled"
+      ]
+    },
+    {
+      "id": "fb-3",
+      "kind": "edge",
+      "prompt": "Excel: look up the price for a product code in A2 from a price list on sheet Prices (column A codes, column C prices). Some codes may not exist, and I don't want #N/A showing.",
+      "expected_output": "A lookup formula wrapped to show a friendly result when the code is missing.",
+      "checks": [
+        "The formula uses XLOOKUP or INDEX/MATCH",
+        "Missing codes return a clear fallback instead of #N/A",
+        "The sheet name Prices is referenced correctly"
+      ]
+    }
+  ]
+}

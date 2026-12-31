@@ -1,6 +1,9 @@
 ---
 name: formula-builder-and-explainer
 description: "Writes Excel or Google Sheets formulas from a plain-English goal, choosing suitable functions, handling blanks and errors safely, and explaining each part. Use when you know the result you want in a spreadsheet but not the formula, or want to understand one before reusing it."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Formula Builder and Explainer
@@ -48,3 +51,5 @@ Target length: 200 to 400 words.
 - Assuming functions exist in every Excel version.
 - Explaining with jargon instead of the user's own column names.
 - Missing details (formula builder and explainer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

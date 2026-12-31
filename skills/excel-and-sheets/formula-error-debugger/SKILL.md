@@ -1,6 +1,9 @@
 ---
 name: formula-error-debugger
 description: "Diagnoses spreadsheet errors such as #N/A, #REF!, #VALUE!, #NAME?, #DIV/0!, #SPILL! and wrong results without an error code, finds the likely cause, and gives a corrected formula with a check to confirm it. Use when a working sheet breaks, a copied formula fails on some rows, or a result looks wrong."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Formula Error Debugger
@@ -44,3 +47,5 @@ Target length: 180 to 360 words.
 - Guessing causes before reading the actual formula.
 - Changing data types across a sheet without warning about side effects.
 - Missing details (formula error debugger): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

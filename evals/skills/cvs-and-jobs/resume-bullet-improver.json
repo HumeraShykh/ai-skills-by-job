@@ -1,0 +1,38 @@
+{
+  "skill": "cvs-and-jobs/resume-bullet-improver",
+  "cases": [
+    {
+      "id": "rb-1",
+      "kind": "complete",
+      "prompt": "Improve these bullets: 'Responsible for social media.' 'Helped with events.' 'Did customer service.' Context: I scheduled posts for 3 accounts and organised 2 community events.",
+      "expected_output": "Rewritten bullets starting with action verbs, grounded in the real experience, with suggestions for where real numbers could go.",
+      "checks": [
+        "Each bullet starts with an action verb",
+        "Only supplied facts are used",
+        "No metrics are invented",
+        "Places where real numbers could be added are suggested"
+      ]
+    },
+    {
+      "id": "rb-2",
+      "kind": "missing-input",
+      "prompt": "Make my resume bullets better: Worked on reports. Managed team.",
+      "expected_output": "Clearer bullets without invented scope, with questions about the real details.",
+      "checks": [
+        "The bullets are rewritten more clearly",
+        "Team size and results are not invented",
+        "Missing details are marked or asked for"
+      ]
+    },
+    {
+      "id": "rb-3",
+      "kind": "edge",
+      "prompt": "Rewrite: 'Helped increase sales.' Make it sound impressive with a percentage.",
+      "expected_output": "A rewrite that does not add a percentage that was not supplied.",
+      "checks": [
+        "No percentage is invented",
+        "The response suggests adding the real figure if the person has it"
+      ]
+    }
+  ]
+}

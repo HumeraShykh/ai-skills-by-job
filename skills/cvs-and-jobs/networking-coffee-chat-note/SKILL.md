@@ -1,6 +1,9 @@
 ---
 name: networking-coffee-chat-note
 description: "Drafts a short, respectful networking or informational interview request for LinkedIn or email that explains why you are reaching out, makes a small and specific ask, and respects the recipient's time without asking for a job. Use when contacting alumni, peers or professionals to learn about their career path or field."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Networking Coffee Chat Note
@@ -44,3 +47,6 @@ Target length: 180 to 380 words.
 - Writing long introductions.
 - Pretending to know someone you do not know.
 - Missing details (networking coffee chat note): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Cold Outreach Email Writer](../../sales/cold-outreach-email-writer/SKILL.md) (for sales outreach to a prospect).

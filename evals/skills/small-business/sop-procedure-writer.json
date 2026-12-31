@@ -1,0 +1,39 @@
+{
+  "skill": "small-business/sop-procedure-writer",
+  "cases": [
+    {
+      "id": "sop-1",
+      "kind": "complete",
+      "prompt": "Write an SOP for closing our small cafe: count the till, record cash, clean the espresso machine, switch off equipment, set the alarm, lock up. Owner: shift supervisor. Trigger: end of the last shift.",
+      "expected_output": "An SOP with purpose, owner, trigger, tools, numbered steps, quality checks and troubleshooting.",
+      "checks": [
+        "The SOP names the shift supervisor as owner and the end of the last shift as trigger",
+        "Steps are numbered and in a sensible order",
+        "Quality checks are included",
+        "No steps involving unstated systems are presented as fact"
+      ]
+    },
+    {
+      "id": "sop-2",
+      "kind": "missing-input",
+      "prompt": "Make an SOP for onboarding a new client.",
+      "expected_output": "A draft SOP with business-specific details marked for confirmation.",
+      "checks": [
+        "A draft SOP is produced",
+        "Unknown details such as owner, tools or business type are marked with [confirm ...]",
+        "No specific tools are stated as fact"
+      ]
+    },
+    {
+      "id": "sop-3",
+      "kind": "edge",
+      "prompt": "SOP: we sometimes refund customers. If they have a receipt we refund to the card, if not we give store credit, unless the manager says otherwise. Manager is away on Fridays.",
+      "expected_output": "An SOP that keeps each condition and exception, including the Friday case.",
+      "checks": [
+        "Both refund conditions are kept",
+        "The manager exception is kept",
+        "The Friday gap is flagged as something to confirm"
+      ]
+    }
+  ]
+}

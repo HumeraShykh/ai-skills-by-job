@@ -1,6 +1,9 @@
 ---
 name: conditional-format-planner
 description: "Plans color-coding rules for Excel or Google Sheets, choosing built-in conditions or custom formulas, setting rule order, and picking readable colors. Use when overdue tasks, low stock, duplicates or outliers should stand out, or existing highlighting has become confusing."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Conditional Format Planner
@@ -47,3 +50,5 @@ Target length: 200 to 380 words.
 - Writing formulas for the wrong starting row of the range.
 - Relying on color alone for critical warnings.
 - Missing details (conditional format planner): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

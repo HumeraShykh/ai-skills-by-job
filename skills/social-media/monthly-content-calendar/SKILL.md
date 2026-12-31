@@ -1,6 +1,9 @@
 ---
 name: monthly-content-calendar
 description: "Plans four weeks of realistic social media posts across chosen platforms and content themes, with specific post ideas, formats, goals and dates, balanced between helpful, personal and promotional content. Use when you want a steady publishing rhythm without planning from scratch every week."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Monthly Content Calendar
@@ -46,3 +49,6 @@ Target length: 250 to 500 words.
 - Using vague ideas such as motivational post.
 - Ignoring platform format differences.
 - Missing details (monthly content calendar): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Content Repurposing Planner](../../marketing/content-repurposing-planner/SKILL.md) (to turn one long piece into several posts).

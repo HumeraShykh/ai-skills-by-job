@@ -1,6 +1,9 @@
 ---
 name: product-bundle-namer-and-pitch
 description: "Creates clear bundle names, a short pitch, contents list and transparent value explanation for product kits, sets and gift boxes, using real prices and contents. Use when grouping complementary products into bundles or seasonal gift sets for an online shop."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Product Bundle Namer and Pitch
@@ -45,3 +48,5 @@ Target length: 150 to 380 words.
 - Making unsupported claims.
 - Creating bundles of unrelated products.
 - Missing details (product bundle namer and pitch): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

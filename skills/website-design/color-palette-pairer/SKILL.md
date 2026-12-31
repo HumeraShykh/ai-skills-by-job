@@ -1,20 +1,23 @@
 ---
 name: color-palette-pairer
 description: "Builds a website color system with hex codes, usage roles, contrast ratios and rules for hover, focus and status states. Use when choosing colors for a new site or rebrand, or when buttons, links or text are hard to read."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Color Palette Pairer
 
 ## When to use
 - A new site or rebrand needs a small, consistent color set.
-- Buttons, links or text may be hard to read with low vision.
-- A page uses too many colors and needs a simpler system.
+- Buttons, links or text may be hard to read.
+- A page uses too many colors and needs simplifying.
 
 ## Inputs to ask for
 1. The business type and the feeling the site should give.
 2. Existing brand or logo colors to keep.
 3. Key elements: backgrounds, text, buttons, links, alerts.
-4. Colors to avoid, such as a competitor's color.
+4. Colors to avoid, such as competitors' colors.
 
 ## Steps
 1. Keep an existing brand color as the primary; otherwise propose one that fits the requested feeling.
@@ -47,3 +50,5 @@ Target length: 250 to 430 words.
 - Adding a new color for every section instead of reusing roles.
 - Choosing status colors that look alike for color-blind visitors.
 - Missing details (color palette pairer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

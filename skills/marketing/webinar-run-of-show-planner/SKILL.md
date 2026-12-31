@@ -1,6 +1,9 @@
 ---
 name: webinar-run-of-show-planner
 description: "Plans a timed run of show for a 30 to 60 minute webinar or online workshop, with segments, speakers, audience interaction, technical checks, Q&A buffer and follow-up tasks. Use when preparing a live online session and you want hosts, speakers and helpers to know exactly what happens and when."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Webinar Run-of-Show Planner
@@ -48,3 +51,5 @@ Target length: 250 to 450 words.
 - Leaving handovers between speakers unplanned.
 - Ending without a clear next step.
 - Missing details (webinar run of show planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

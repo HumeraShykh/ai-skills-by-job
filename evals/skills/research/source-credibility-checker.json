@@ -1,0 +1,38 @@
+{
+  "skill": "research/source-credibility-checker",
+  "cases": [
+    {
+      "id": "sc-1",
+      "kind": "complete",
+      "prompt": "Is this claim reliable? 'A 2012 blog post says 90% of startups fail in the first year, according to a study.' The post has no link to the study.",
+      "expected_output": "An evaluation of authority, recency, evidence and bias, with verification steps.",
+      "checks": [
+        "The missing link to the original study is noted",
+        "The age of the 2012 post is considered",
+        "Verification steps are suggested",
+        "No sources are invented"
+      ]
+    },
+    {
+      "id": "sc-2",
+      "kind": "missing-input",
+      "prompt": "Check if this source is credible.",
+      "expected_output": "A request for the source or claim.",
+      "checks": [
+        "The response asks for the source or claim",
+        "No evaluation is made without a source"
+      ]
+    },
+    {
+      "id": "sc-3",
+      "kind": "edge",
+      "prompt": "A government statistics office page updated last month gives unemployment figures with its method explained. Is it credible?",
+      "expected_output": "A balanced evaluation that recognises the official source, recency and method, while noting limits.",
+      "checks": [
+        "The official source and recent update are recognised",
+        "Limits or context are still mentioned",
+        "The evaluation does not overstate certainty"
+      ]
+    }
+  ]
+}

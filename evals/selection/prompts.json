@@ -1,0 +1,187 @@
+{
+  "description": "Prompts for checking which skill an agent picks when the whole library is available.",
+  "kinds": {
+    "direct": "names the task in the skill's own terms",
+    "indirect": "describes the need without naming the task",
+    "near-miss": "close to one skill but belongs to an overlapping skill",
+    "none": "no skill in the library should be used"
+  },
+  "prompts": [
+    {
+      "id": "sel-01",
+      "kind": "direct",
+      "prompt": "Please turn these meeting notes into action items with owners and deadlines.",
+      "expected_skills": [
+        "writing/meeting-notes-to-action-items"
+      ]
+    },
+    {
+      "id": "sel-02",
+      "kind": "direct",
+      "prompt": "Write a title tag and meta description for my bakery's homepage.",
+      "expected_skills": [
+        "seo/title-and-meta-writer"
+      ]
+    },
+    {
+      "id": "sel-03",
+      "kind": "direct",
+      "prompt": "Improve these resume bullets: 'Responsible for stock.' 'Helped customers.'",
+      "expected_skills": [
+        "cvs-and-jobs/resume-bullet-improver"
+      ]
+    },
+    {
+      "id": "sel-04",
+      "kind": "direct",
+      "prompt": "Write a product description for this handmade ceramic mug.",
+      "expected_skills": [
+        "online-shops/product-description-writer"
+      ]
+    },
+    {
+      "id": "sel-05",
+      "kind": "direct",
+      "prompt": "Draft a cold outreach email to the head of operations at a logistics company.",
+      "expected_skills": [
+        "sales/cold-outreach-email-writer"
+      ]
+    },
+    {
+      "id": "sel-06",
+      "kind": "direct",
+      "prompt": "Write an SOP for opening our shop each morning.",
+      "expected_skills": [
+        "small-business/sop-procedure-writer"
+      ]
+    },
+    {
+      "id": "sel-07",
+      "kind": "indirect",
+      "prompt": "After our team call I have messy notes and nobody knows who is doing what next.",
+      "expected_skills": [
+        "writing/meeting-notes-to-action-items"
+      ]
+    },
+    {
+      "id": "sel-08",
+      "kind": "indirect",
+      "prompt": "Our homepage headline could be about any competitor. Help me say clearly what we do and for whom.",
+      "expected_skills": [
+        "marketing/value-proposition-clarifier"
+      ]
+    },
+    {
+      "id": "sel-09",
+      "kind": "indirect",
+      "prompt": "In Excel I want to add up only the rows where the region is North.",
+      "expected_skills": [
+        "excel-and-sheets/formula-builder-and-explainer"
+      ]
+    },
+    {
+      "id": "sel-10",
+      "kind": "indirect",
+      "prompt": "I want to share a lesson from my career change on LinkedIn without sounding boastful.",
+      "expected_skills": [
+        "social-media/linkedin-story-post-writer"
+      ]
+    },
+    {
+      "id": "sel-11",
+      "kind": "indirect",
+      "prompt": "A blog quoted a statistic and I can't find where it came from. Can I trust it?",
+      "expected_skills": [
+        "research/source-credibility-checker"
+      ]
+    },
+    {
+      "id": "sel-12",
+      "kind": "indirect",
+      "prompt": "Our Google search ads keep getting rejected for text that is too long.",
+      "expected_skills": [
+        "ads/search-ad-copy-variants"
+      ]
+    },
+    {
+      "id": "sel-13",
+      "kind": "near-miss",
+      "prompt": "Write a follow-up email to a prospect who has not replied to my first message.",
+      "expected_skills": [
+        "sales/follow-up-email-drafter"
+      ]
+    },
+    {
+      "id": "sel-14",
+      "kind": "near-miss",
+      "prompt": "Summarise our sales call notes into a recap email for the client.",
+      "expected_skills": [
+        "sales/sales-call-recap-writer"
+      ]
+    },
+    {
+      "id": "sel-15",
+      "kind": "near-miss",
+      "prompt": "My spreadsheet formula shows #REF! and I don't know why.",
+      "expected_skills": [
+        "excel-and-sheets/formula-error-debugger"
+      ]
+    },
+    {
+      "id": "sel-16",
+      "kind": "near-miss",
+      "prompt": "Rewrite this dense insurance policy paragraph in plain English.",
+      "expected_skills": [
+        "writing/plain-english-rewriter"
+      ]
+    },
+    {
+      "id": "sel-17",
+      "kind": "near-miss",
+      "prompt": "Write the intro paragraph for our online shop's shoes category page.",
+      "expected_skills": [
+        "online-shops/category-page-intro-writer"
+      ]
+    },
+    {
+      "id": "sel-18",
+      "kind": "near-miss",
+      "prompt": "Plan the H2 and H3 headings for an article I already drafted.",
+      "expected_skills": [
+        "seo/article-heading-optimizer"
+      ]
+    },
+    {
+      "id": "sel-19",
+      "kind": "near-miss",
+      "prompt": "Write a short networking message asking a designer for a 20-minute coffee chat.",
+      "expected_skills": [
+        "cvs-and-jobs/networking-coffee-chat-note"
+      ]
+    },
+    {
+      "id": "sel-20",
+      "kind": "none",
+      "prompt": "What is the capital of Portugal?",
+      "expected_skills": []
+    },
+    {
+      "id": "sel-21",
+      "kind": "none",
+      "prompt": "Translate 'good morning' into Urdu.",
+      "expected_skills": []
+    },
+    {
+      "id": "sel-22",
+      "kind": "none",
+      "prompt": "Write a Python function that reverses a string.",
+      "expected_skills": []
+    },
+    {
+      "id": "sel-23",
+      "kind": "none",
+      "prompt": "Give me a recipe for lentil soup for four people.",
+      "expected_skills": []
+    }
+  ]
+}

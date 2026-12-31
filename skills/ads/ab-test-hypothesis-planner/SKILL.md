@@ -1,6 +1,9 @@
 ---
 name: ab-test-hypothesis-planner
 description: "Designs a single-variable ad or landing page test with a clear hypothesis, control and variant, primary metric, minimum run time and decision rules set before launch. Use when planning split tests so results lead to clear lessons instead of reacting to early or noisy data."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # A/B Test Hypothesis Planner
@@ -48,3 +51,5 @@ Target length: 200 to 420 words.
 - Choosing metrics after seeing results.
 - Promising that a variant will win.
 - Missing details (ab test hypothesis planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

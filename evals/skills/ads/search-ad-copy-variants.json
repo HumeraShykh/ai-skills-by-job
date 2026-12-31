@@ -1,0 +1,37 @@
+{
+  "skill": "ads/search-ad-copy-variants",
+  "cases": [
+    {
+      "id": "sa-1",
+      "kind": "complete",
+      "prompt": "Write responsive search ad assets for a family-run bike repair shop in York. Same-day repairs, free safety check, open Sundays. Landing page: yorkbikes.example/repairs.",
+      "expected_output": "Headlines up to 30 characters and descriptions up to 90 characters, with character counts.",
+      "checks": [
+        "Every headline is 30 characters or fewer",
+        "Every description is 90 characters or fewer",
+        "Character counts are shown",
+        "Only supplied facts are used"
+      ]
+    },
+    {
+      "id": "sa-2",
+      "kind": "missing-input",
+      "prompt": "Write some Google Ads copy for my business.",
+      "expected_output": "A request for the business and offer, or a draft with marked gaps.",
+      "checks": [
+        "The response asks for or marks the missing business and offer",
+        "No business details are invented"
+      ]
+    },
+    {
+      "id": "sa-3",
+      "kind": "edge",
+      "prompt": "Headline idea: 'Best Emergency Plumber In The Whole City - Call Now For Amazing Deals'. Make variants.",
+      "expected_output": "Variants within limits that avoid unsupported superlatives.",
+      "checks": [
+        "Headlines stay within 30 characters",
+        "Unsupported superlatives are dropped or flagged"
+      ]
+    }
+  ]
+}

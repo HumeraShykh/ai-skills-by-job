@@ -1,6 +1,9 @@
 ---
 name: customer-review-miner
 description: "Analyses pasted customer reviews for your own or comparable products to find recurring praise, complaints, feature requests and exact customer wording, with counts and representative quotes. Use when improving a product or listing, writing FAQ or product copy, or understanding returns and complaints."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Customer Review Miner
@@ -47,3 +50,6 @@ Target length: 220 to 420 words.
 - Ignoring negative reviews that conflict with expectations.
 - Collecting reviews in ways that break a site's terms.
 - Missing details (customer review miner): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)
+Related skills: [Theme Extractor from Notes](../theme-extractor-from-notes/SKILL.md) (for interview transcripts, survey responses or feedback notes).

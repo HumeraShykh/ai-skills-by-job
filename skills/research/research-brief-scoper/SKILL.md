@@ -1,6 +1,9 @@
 ---
 name: research-brief-scoper
 description: "Defines research questions, scope boundaries, methods, participants, timeline and deliverables before a study or desk-research project begins, and flags decisions still needed. Use when starting a user study, market check, community survey or academic project so the work stays focused and realistic."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Research Brief Scoper
@@ -50,3 +53,5 @@ Target length: 220 to 420 words.
 - Planning more participants than time allows.
 - Leaving deliverables undefined.
 - Missing details (research brief scoper): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

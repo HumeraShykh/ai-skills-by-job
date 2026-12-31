@@ -1,6 +1,9 @@
 ---
 name: market-sizing-estimator
 description: "Walks through a transparent bottom-up estimate of how many customers a niche could include and how many a small business might realistically reach, labelling every assumption, source and range. Use when sizing a market for a business plan, grant application, pitch or product decision without inflated top-down claims."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Market Sizing Estimator
@@ -47,3 +50,5 @@ Target length: 220 to 420 words.
 - Ignoring capacity limits.
 - Presenting estimates as certain demand.
 - Missing details (market sizing estimator): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

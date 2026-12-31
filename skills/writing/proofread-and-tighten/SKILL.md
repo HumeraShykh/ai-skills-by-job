@@ -1,6 +1,9 @@
 ---
 name: proofread-and-tighten
 description: "Edits a finished draft for grammar, spelling, punctuation, repetition, weak phrasing and wordiness while keeping the author's voice and meaning, and lists the changes made. Use when doing a final polish before sending an important email, essay, article or web page."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Proofread and Tighten
@@ -46,3 +49,6 @@ Target length: 200 to 450 words.
 - Changing facts or figures without flagging them.
 - Mixing UK and US spelling.
 - Missing details (proofread and tighten): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Plain English Rewriter](../plain-english-rewriter/SKILL.md) (to simplify jargon for a general audience); [Tone and Style Matcher](../tone-and-style-matcher/SKILL.md) (to match a target voice).

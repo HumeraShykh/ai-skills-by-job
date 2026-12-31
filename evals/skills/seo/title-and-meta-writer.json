@@ -1,0 +1,38 @@
+{
+  "skill": "seo/title-and-meta-writer",
+  "cases": [
+    {
+      "id": "tm-1",
+      "kind": "complete",
+      "prompt": "Write a title tag and meta description for a page about beginner guitar lessons in Bristol, in person and online, first lesson free. Target keyword: beginner guitar lessons Bristol.",
+      "expected_output": "Title and meta description options with character counts, within common limits.",
+      "checks": [
+        "Each title option is within about 60 characters and shows its character count",
+        "Each meta description is within about 155 to 160 characters and shows its count",
+        "The target keyword appears naturally",
+        "No clickbait or keyword stuffing"
+      ]
+    },
+    {
+      "id": "tm-2",
+      "kind": "missing-input",
+      "prompt": "Can you write meta tags for my page?",
+      "expected_output": "A request or draft that marks the page topic and keyword as missing.",
+      "checks": [
+        "The response asks for or marks the missing page topic",
+        "No page content is invented"
+      ]
+    },
+    {
+      "id": "tm-3",
+      "kind": "edge",
+      "prompt": "Title for: 'Our Complete Professional Award-Winning Emergency Plumbing and Heating Repair and Installation Services Across Greater Manchester and Surrounding Areas'.",
+      "expected_output": "A shortened title that keeps the main service and area within the length limit.",
+      "checks": [
+        "The title fits within about 60 characters",
+        "The main service and location are kept",
+        "Promotional filler such as award-winning is dropped or flagged"
+      ]
+    }
+  ]
+}

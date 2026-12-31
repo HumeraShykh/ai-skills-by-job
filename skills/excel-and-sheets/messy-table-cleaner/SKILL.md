@@ -1,6 +1,9 @@
 ---
 name: messy-table-cleaner
 description: "Gives step-by-step cleanup rules, helper formulas and checks for fixing inconsistent dates, extra spaces, mixed casing, split columns, mixed units and duplicate rows in a spreadsheet. Use when preparing a raw CSV export, form responses or a shared list for reporting, lookups or mail merge."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Messy Table Cleaner
@@ -48,3 +51,5 @@ Target length: 220 to 420 words.
 - Deleting duplicates that are actually separate records.
 - Assuming day-first or month-first dates without checking.
 - Missing details (messy table cleaner): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

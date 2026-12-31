@@ -1,6 +1,9 @@
 ---
 name: paid-social-ad-angles
 description: "Develops four genuinely different paid social ad angles for Meta, LinkedIn or Pinterest, each with a message angle, primary text, headline, visual concept and call to action, based on real audience motivations. Use when building a new batch of ad creatives to test different messages rather than small wording changes."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Paid Social Ad Angles
@@ -45,3 +48,6 @@ Target length: 250 to 450 words.
 - Using personal attribute language that platforms prohibit.
 - Promising performance results.
 - Missing details (paid social ad angles): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Search Ad Copy Variants](../search-ad-copy-variants/SKILL.md) (for search ads); [Ad-to-Landing-Page Matcher](../ad-to-landing-page-matcher/SKILL.md) (to check the ad matches its landing page).

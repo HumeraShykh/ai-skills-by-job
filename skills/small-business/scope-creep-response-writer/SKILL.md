@@ -1,6 +1,9 @@
 ---
 name: scope-creep-response-writer
 description: "Drafts a polite, firm reply when a client asks for work outside the agreed project scope, restating what was agreed, explaining the impact and offering options such as an add-on quote, a swap or a later phase. Use when extra requests build up during a project and you want to protect scope while keeping the relationship positive."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Scope Creep Response Writer
@@ -44,3 +47,5 @@ Target length: 180 to 400 words.
 - Inventing costs or timelines.
 - Leaving the next step unclear.
 - Missing details (scope creep response writer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

@@ -1,0 +1,39 @@
+{
+  "skill": "writing/meeting-notes-to-action-items",
+  "cases": [
+    {
+      "id": "mn-1",
+      "kind": "complete",
+      "prompt": "Meeting 3 November 2026, library volunteer team. Notes: agreed to move the book sale to 12 December. Sam will print posters by Friday. Someone should email the local paper, no one volunteered. Rina suggested a raffle but we did not decide. Tom to book the hall next week.",
+      "expected_output": "Summary, decisions, action table with owners and dates, open questions, items to confirm.",
+      "checks": [
+        "The book sale date decision is listed as a decision",
+        "The raffle is listed as an open question, not a decision",
+        "The email to the local paper is marked Unassigned",
+        "Relative dates such as Friday are converted using 3 November 2026"
+      ]
+    },
+    {
+      "id": "mn-2",
+      "kind": "missing-input",
+      "prompt": "Turn these notes into action items: talked about the website, budget is tight, need new photos, launch maybe in spring.",
+      "expected_output": "A recap that lists the photo task as unassigned with no date, and marks missing meeting date and owners for confirmation.",
+      "checks": [
+        "The output follows the recap format with an action table",
+        "No owner or deadline is invented for the photos",
+        "Missing details such as the meeting date are listed under items to confirm"
+      ]
+    },
+    {
+      "id": "mn-3",
+      "kind": "edge",
+      "prompt": "Notes from a call, no date given: Ali: let's aim to send the draft by Monday. Jo: fine by me. Ali will also check the budget.",
+      "expected_output": "Monday stays as a relative date and is flagged because the meeting date is unknown.",
+      "checks": [
+        "Monday is not converted into a calendar date",
+        "The missing meeting date is flagged",
+        "Ali is recorded as owner of the draft and the budget check"
+      ]
+    }
+  ]
+}

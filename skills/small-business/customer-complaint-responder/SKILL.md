@@ -1,6 +1,9 @@
 ---
 name: customer-complaint-responder
 description: "Drafts a calm, empathetic reply to an unhappy customer email, review or message, acknowledging the issue, apologising appropriately, explaining the resolution or next step and keeping goodwill, with notes on internal follow-up. Use when responding to mistakes, delays, damaged items or service problems."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Customer Complaint Responder
@@ -45,3 +48,5 @@ Target length: 180 to 400 words.
 - Admitting legal liability in ways that need professional review.
 - Using generic apologies that ignore the issue.
 - Missing details (customer complaint responder): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

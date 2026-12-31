@@ -1,6 +1,9 @@
 ---
 name: internal-link-planner
 description: "Suggests useful internal links between a website's existing pages, with descriptive anchor text, placement and priority, and flags orphan pages and links that compete with each other. Use when auditing a blog or small-business site where related pages are not connected or important pages are hard to reach."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Internal Link Planner
@@ -45,3 +48,6 @@ Target length: 200 to 400 words.
 - Linking unrelated pages.
 - Overloading pages with links.
 - Missing details (internal link planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Topic Cluster Mapper](../topic-cluster-mapper/SKILL.md) (to plan a pillar and supporting articles).

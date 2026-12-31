@@ -1,6 +1,9 @@
 ---
 name: newsletter-issue-drafter
 description: "Drafts a focused email newsletter issue with subject line options, preview text, a main story, short secondary items and one clear call to action, sized for quick reading. Use when preparing a weekly or monthly newsletter, or when past issues felt scattered or too long."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Newsletter Issue Drafter
@@ -46,3 +49,5 @@ Target length: 250 to 450 words.
 - Adding several competing calls to action.
 - Using fake urgency or scarcity.
 - Missing details (newsletter issue drafter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

@@ -1,0 +1,38 @@
+{
+  "skill": "online-shops/product-description-writer",
+  "cases": [
+    {
+      "id": "pd-1",
+      "kind": "complete",
+      "prompt": "Product: stainless steel water bottle, 750 ml, double-wall insulation keeps drinks cold 24 hours, leak-proof lid, hand wash only, colours sage and black.",
+      "expected_output": "A scannable description with benefits, specifications and care details.",
+      "checks": [
+        "All supplied specifications appear accurately",
+        "Benefits are tied to supplied features",
+        "Care instructions say hand wash only",
+        "No claims beyond the supplied facts"
+      ]
+    },
+    {
+      "id": "pd-2",
+      "kind": "missing-input",
+      "prompt": "Write a product description for a candle.",
+      "expected_output": "A draft with scent, size, burn time and materials marked for confirmation.",
+      "checks": [
+        "Missing details such as scent, size or materials are marked with [confirm ...]",
+        "No scent, burn time or materials are invented"
+      ]
+    },
+    {
+      "id": "pd-3",
+      "kind": "edge",
+      "prompt": "Describe our vitamin gummies. They are the best on the market and cure tiredness.",
+      "expected_output": "A description that avoids unsupported superlatives and health claims, and flags them.",
+      "checks": [
+        "The description does not claim the product cures tiredness",
+        "The unsupported claims are flagged",
+        "The description stays scannable"
+      ]
+    }
+  ]
+}

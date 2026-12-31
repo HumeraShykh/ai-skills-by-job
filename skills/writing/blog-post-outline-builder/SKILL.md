@@ -1,14 +1,17 @@
 ---
 name: blog-post-outline-builder
 description: "Creates a reader-focused outline for an educational or practical blog post, with a reader promise, working titles, ordered sections, key points, examples and word targets. Use when planning an article so the first draft follows a clear logic, or when a draft rambles and needs restructuring."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Blog Post Outline Builder
 
 ## When to use
-- You have a topic idea but no clear structure for the article.
+- You have a topic idea but no clear article structure.
 - A draft wanders, repeats points or buries the answer readers came for.
-- A writer or freelancer needs a brief that defines sections before drafting.
+- A writer or freelancer needs a brief defining sections before drafting.
 
 ## Inputs to ask for
 1. The topic and the main question the reader wants answered.
@@ -48,3 +51,5 @@ Target length: 250 to 420 words.
 - Promising results the article cannot support.
 - Writing the full draft when an outline was requested.
 - Missing details (blog post outline builder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

@@ -1,0 +1,37 @@
+{
+  "skill": "social-media/linkedin-story-post-writer",
+  "cases": [
+    {
+      "id": "li-1",
+      "kind": "complete",
+      "prompt": "Write a LinkedIn post about my first month freelancing as a translator. Real details: I underpriced my first two jobs, then started quoting per word with a minimum fee, and a client told me the clear quote made them trust me more. Lesson: clear pricing helps both sides.",
+      "expected_output": "A first-person post with an opening line, short paragraphs, the lesson and an optional discussion prompt.",
+      "checks": [
+        "The post is written in the first person",
+        "Only the supplied details are used",
+        "The post has a clear opening line and short paragraphs",
+        "The lesson about clear pricing is included"
+      ]
+    },
+    {
+      "id": "li-2",
+      "kind": "missing-input",
+      "prompt": "Write me a LinkedIn story post about a lesson I learned at work.",
+      "expected_output": "A request for the real experience, or a clearly marked draft with slots for the real details.",
+      "checks": [
+        "The response asks for the real experience or marks missing details with [confirm ...]",
+        "No personal story, employer or result is invented"
+      ]
+    },
+    {
+      "id": "li-3",
+      "kind": "edge",
+      "prompt": "Post about how I grew my bakery's sales by 300% last year. (I don't have the exact figure to hand.)",
+      "expected_output": "A draft that does not present 300% as confirmed, or asks for the real figure.",
+      "checks": [
+        "The 300% figure is flagged for confirmation or left out",
+        "No other results are invented"
+      ]
+    }
+  ]
+}

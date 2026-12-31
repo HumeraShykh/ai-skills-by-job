@@ -1,6 +1,9 @@
 ---
 name: linkedin-headline-and-about
 description: "Writes a clear LinkedIn headline within the 220-character limit and a natural first-person About section aligned with a target role or freelance specialty, using only real experience. Use when refreshing a LinkedIn profile for a job search, promotion, career change or finding clients."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # LinkedIn Headline and About
@@ -44,3 +47,6 @@ Target length: 200 to 420 words.
 - Writing in third person unless requested.
 - Keyword stuffing.
 - Missing details (linkedin headline and about): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Social Bio and Profile Writer](../../social-media/social-bio-and-profile-writer/SKILL.md) (for short bios on other platforms).

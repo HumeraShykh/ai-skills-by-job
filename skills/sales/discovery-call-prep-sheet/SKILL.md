@@ -1,6 +1,9 @@
 ---
 name: discovery-call-prep-sheet
 description: "Prepares a one-page briefing, timed call agenda and tailored open-ended discovery questions before a sales or client consultation call, with qualification criteria and notes prompts. Use when getting ready for an intro or discovery call so you listen well, understand needs and judge fit fairly."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Discovery Call Prep Sheet
@@ -46,3 +49,6 @@ Target length: 220 to 420 words.
 - Assuming budget or timeline without asking.
 - Ignoring signs of poor fit.
 - Missing details (discovery call prep sheet): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Account Research Snapshot](../account-research-snapshot/SKILL.md) (for a one-page briefing on the company).

@@ -1,6 +1,9 @@
 ---
 name: abandoned-cart-email-series
 description: "Writes a respectful two or three email abandoned cart reminder series that helps shoppers return to their cart, answers common hesitations and avoids fake scarcity, guilt or pressure. Use when setting up automated cart recovery emails in an online store platform or email tool."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Abandoned Cart Email Series
@@ -43,3 +46,6 @@ Target length: 250 to 480 words.
 - Sending too many reminders.
 - Guilt-tripping shoppers.
 - Missing details (abandoned cart email series): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Post-Purchase Care Email](../post-purchase-care-email/SKILL.md) (for emails after the order); [Re-Engagement Email Writer](../../marketing/re-engagement-email-writer/SKILL.md) (for inactive subscribers or past customers).

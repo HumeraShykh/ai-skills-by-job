@@ -1,18 +1,21 @@
 ---
 name: website-brief-writer
 description: "Turns rough business ideas into a structured website project brief a designer or freelancer can quote and build from, covering goals, audiences, pages, content and open questions. Use when requesting quotes or kicking off a website build or redesign."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Website Brief Writer
 
 ## When to use
 - You need quotes from designers and want each to price the same scope.
-- A website project is starting and the goals and pages are still unwritten.
-- A redesign is planned but problems with the current site are unwritten.
+- A website project is starting and goals and pages are unwritten.
+- A redesign is planned but current site problems are unwritten.
 
 ## Inputs to ask for
 1. The business, its offer, and the main goal of the website.
-2. Target audiences and what they should do on the site.
+2. Target audiences and what they should do there.
 3. Current website link and known problems, for a redesign.
 4. Pages, features, content, budget and deadline, as far as known.
 
@@ -51,3 +54,5 @@ Target length: 250 to 430 words.
 - Leaving out who provides text and images.
 - Adding unmentioned features without marking them as suggestions.
 - Missing details (website brief writer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

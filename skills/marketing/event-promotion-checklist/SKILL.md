@@ -1,6 +1,9 @@
 ---
 name: event-promotion-checklist
 description: "Builds a week-by-week promotion plan for a workshop, meetup, webinar or live event across email, social media, partners and community channels, with tasks, owners, dates and reminder points. Use when promoting an event two to six weeks ahead so promotion is steady rather than rushed at the end."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Event Promotion Checklist
@@ -47,3 +50,5 @@ Target length: 220 to 420 words.
 - Claiming limited places when capacity is not limited.
 - Planning channels the audience does not use.
 - Missing details (event promotion checklist): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

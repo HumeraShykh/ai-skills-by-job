@@ -1,6 +1,9 @@
 ---
 name: schema-markup-generator
 description: "Generates valid JSON-LD structured data for common page types such as Article, FAQPage, LocalBusiness, Product, Event or BreadcrumbList, using only details visible on the page, and explains how to test it. Use when adding structured data so search engines can read key page details accurately."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Schema Markup Generator
@@ -46,3 +49,5 @@ Target length: 200 to 420 words.
 - Promising rich results.
 - Using a schema type that does not fit the page.
 - Missing details (schema markup generator): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

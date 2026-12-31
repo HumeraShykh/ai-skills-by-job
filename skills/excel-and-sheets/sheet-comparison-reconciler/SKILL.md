@@ -1,6 +1,9 @@
 ---
 name: sheet-comparison-reconciler
 description: "Shows how to compare two spreadsheet lists or exports to find missing rows, new entries, duplicates and mismatched values, using matching keys, helper columns and lookups. Use when reconciling invoices against bank exports, comparing inventory counts, or merging two contact lists."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Sheet Comparison Reconciler
@@ -21,7 +24,7 @@ description: "Shows how to compare two spreadsheet lists or exports to find miss
 2. Clean keys before matching: trim spaces, align casing, and check for leading zeros lost from IDs.
 3. Check each list for duplicate keys, because duplicates cause double matches.
 4. Find rows in list A missing from list B, and rows in list B missing from list A, using COUNTIF or XLOOKUP helper columns.
-5. For matched rows, compare the values that should agree, allowing a small tolerance for rounding where appropriate.
+5. For matched rows, compare the values that should agree, allowing a small tolerance for rounding.
 6. Label each row with a status: Matched, Missing in B, Missing in A, or Value mismatch.
 7. Summarize counts by status so the size of the difference is clear.
 8. List follow-up actions for each status without changing the source lists.
@@ -48,3 +51,5 @@ Target length: 200 to 400 words.
 - Treating small rounding differences as mismatches without tolerance.
 - Deleting unmatched rows before they are reviewed.
 - Missing details (sheet comparison reconciler): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

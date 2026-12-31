@@ -1,6 +1,9 @@
 ---
 name: content-repurposing-planner
 description: "Plans how to turn one long-form article, podcast, webinar or video into several platform-native pieces, choosing formats by audience and channel, with angles, source sections and a production order. Use when you want more use from work you already created without posting the same text everywhere."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Content Repurposing Planner
@@ -46,3 +49,5 @@ Target length: 220 to 420 words.
 - Taking quotes out of context.
 - Promising reach or engagement results.
 - Missing details (content repurposing planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

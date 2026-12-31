@@ -1,0 +1,16 @@
+{
+  "name": "ai-skills-by-job",
+  "owner": {
+    "name": "Humera Shaikh",
+    "url": "https://github.com/HumeraShykh"
+  },
+  "metadata": {
+    "description": "100 original AI skills organised by job for freelancers, marketers, small businesses, online shops, students and job seekers"
+  },
+  "plugins": [
+    {
+      "name": "ai-skills-by-job",
+      "source": "./"
+    }
+  ]
+}

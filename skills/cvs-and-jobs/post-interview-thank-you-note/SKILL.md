@@ -1,6 +1,9 @@
 ---
 name: post-interview-thank-you-note
 description: "Writes a specific, genuine post-interview thank-you email that references real topics discussed, briefly reinforces fit and confirms interest, with a short version for quick sending. Use when following up within a day after a phone screen, panel interview or final-round conversation."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Post-Interview Thank-You Note
@@ -44,3 +47,5 @@ Target length: 150 to 350 words.
 - Inventing discussion points.
 - Sounding overly eager or pushy.
 - Missing details (post interview thank you note): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

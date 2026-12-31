@@ -1,6 +1,9 @@
 ---
 name: meeting-agenda-builder
 description: "Creates a time-boxed meeting agenda with a clear purpose, desired outcomes, pre-reads, topic owners, decision points and time for next steps. Use when preparing a team, client or project meeting so discussion stays focused and ends with clear actions."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Meeting Agenda Builder
@@ -45,3 +48,5 @@ Target length: 180 to 400 words.
 - Skipping pre-reads for decision topics.
 - Ending without actions.
 - Missing details (meeting agenda builder): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

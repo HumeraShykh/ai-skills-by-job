@@ -1,6 +1,9 @@
 ---
 name: career-gap-explainer
 description: "Helps explain a career break, layoff, caregiving period, health recovery or freelance transition calmly and confidently for a CV, cover letter, LinkedIn and interview answers, using the person's real situation and without oversharing. Use when returning to work or changing careers and you want a short, honest explanation."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Career Gap Explainer
@@ -46,3 +49,5 @@ Target length: 180 to 400 words.
 - Using apologetic wording.
 - Hiding dates in misleading ways.
 - Missing details (career gap explainer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

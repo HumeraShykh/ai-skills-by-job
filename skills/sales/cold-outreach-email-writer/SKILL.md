@@ -1,6 +1,9 @@
 ---
 name: cold-outreach-email-writer
 description: "Drafts a short, respectful first-touch B2B outreach email built on one relevant, verifiable observation about the recipient, with a clear reason for writing and a low-pressure question, plus a subject line and follow-up option. Use when contacting a researched prospect or potential partner individually, not for bulk sending."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Cold Outreach Email Writer
@@ -46,3 +49,6 @@ Target length: 180 to 380 words.
 - Making exaggerated claims.
 - Adding false familiarity or fake replies.
 - Missing details (cold outreach email writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Follow-Up Email Drafter](../follow-up-email-drafter/SKILL.md) (after the first email gets no reply); [Networking Coffee Chat Note](../../cvs-and-jobs/networking-coffee-chat-note/SKILL.md) (for networking or informational chat requests).

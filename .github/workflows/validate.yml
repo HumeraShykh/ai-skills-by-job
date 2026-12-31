@@ -1,0 +1,25 @@
+name: Validate skills
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the skill validator
+        run: python3 scripts/validate.py .
+      - name: Check the eval files
+        run: python3 scripts/check_evals.py .
+      - name: Build the release zips
+        run: python3 scripts/package_release.py .

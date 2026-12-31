@@ -1,20 +1,23 @@
 ---
 name: meeting-notes-to-action-items
 description: "Extracts decisions, action items, owners, deadlines and open questions from rough meeting notes or transcripts, marking anything that was not agreed instead of guessing. Use when sending a recap after a team or client call so everyone agrees on what was decided and who does what next."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Meeting Notes to Action Items
 
 ## When to use
-- A meeting has ended and participants need a clear recap of decisions and next steps.
-- Rough notes or a transcript mix discussion, decisions and tasks together.
-- Actions were mentioned without a clear owner or deadline and need to be flagged.
+- A meeting has ended and participants need a recap of decisions and next steps.
+- Rough notes or a transcript mix discussion, decisions and tasks.
+- Actions were mentioned without a clear owner or deadline and need flagging.
 
 ## Inputs to ask for
 1. The meeting notes or transcript.
 2. Meeting date, purpose and attendees.
 3. Any known owners, deadlines or decisions confirmed after the meeting.
-4. Preferred recap format or audience, if relevant.
+4. Preferred recap format or audience.
 
 ## Steps
 1. Read the notes once to separate discussion from decisions, actions and questions.
@@ -48,3 +51,5 @@ Target length: 180 to 380 words.
 - Leaving relative dates unconverted when the meeting date is known.
 - Including long discussion details that hide the actions.
 - Missing details (meeting notes to action items): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

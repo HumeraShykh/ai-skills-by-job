@@ -1,6 +1,9 @@
 ---
 name: topic-cluster-mapper
 description: "Organises one pillar page and several supporting articles around a core subject, assigning each page a search intent, scope and internal linking role, and orders them into a realistic publishing plan. Use when planning a focused content roadmap instead of publishing disconnected posts."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Topic Cluster Mapper
@@ -46,3 +49,6 @@ Target length: 220 to 420 words.
 - Planning more content than the team can produce.
 - Promising ranking results.
 - Missing details (topic cluster mapper): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Internal Link Planner](../internal-link-planner/SKILL.md) (to plan links between existing pages); [Search Intent Classifier](../search-intent-classifier/SKILL.md) (to group keywords by intent first).

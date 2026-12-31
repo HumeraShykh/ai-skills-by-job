@@ -1,6 +1,9 @@
 ---
 name: job-description-decoder
 description: "Breaks down a pasted job posting into likely must-have requirements, nice-to-haves, role priorities, keywords to reflect honestly in an application and questions to ask in interviews. Use when deciding whether to apply or tailoring a CV and cover letter to a specific role."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Job Description Decoder
@@ -44,3 +47,5 @@ Target length: 220 to 450 words.
 - Ignoring gaps.
 - Guessing company details not in the posting.
 - Missing details (job description decoder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

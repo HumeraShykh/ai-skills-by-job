@@ -1,6 +1,9 @@
 ---
 name: value-proposition-clarifier
 description: "Sharpens what a product or service does, who it helps, the problem it solves and how it differs from common alternatives, producing clear statements, a homepage headline and supporting points. Use when a homepage headline, bio or elevator pitch sounds vague, generic or full of jargon."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Value Proposition Clarifier
@@ -48,3 +51,5 @@ Target length: 200 to 400 words.
 - Writing for everyone instead of a clear customer.
 - Describing features without the customer benefit.
 - Missing details (value proposition clarifier): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

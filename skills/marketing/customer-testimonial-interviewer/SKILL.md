@@ -1,6 +1,9 @@
 ---
 name: customer-testimonial-interviewer
 description: "Prepares short, neutral interview questions for willing customers and turns their real replies into clear, permission-ready quotes and a short testimonial, without adding claims they did not make. Use when collecting authentic customer feedback for a website, proposal, case study or portfolio."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Customer Testimonial Interviewer
@@ -47,3 +50,6 @@ Target length: 200 to 420 words.
 - Editing quotes so heavily that the meaning changes.
 - Offering rewards in exchange for positive reviews.
 - Missing details (customer testimonial interviewer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Interview Question Scripter](../../research/interview-question-scripter/SKILL.md) (for broader user or research interviews).

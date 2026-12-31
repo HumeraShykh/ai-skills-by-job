@@ -1,0 +1,37 @@
+{
+  "skill": "sales/cold-outreach-email-writer",
+  "cases": [
+    {
+      "id": "co-1",
+      "kind": "complete",
+      "prompt": "Write a cold email to the office manager of a 40-person architecture studio. Observation: they posted on LinkedIn that they are moving to a new office in March. My offer: office furniture planning for small studios. Next step: a 15-minute call.",
+      "expected_output": "Subject line options, a short email draft, a short follow-up and personalisation notes.",
+      "checks": [
+        "The email opens with the office move observation",
+        "The email is short, around 120 words or fewer",
+        "The email ends with one low-pressure question or next step",
+        "Two or three subject line options are given"
+      ]
+    },
+    {
+      "id": "co-2",
+      "kind": "missing-input",
+      "prompt": "Write a cold outreach email for my web design business.",
+      "expected_output": "A draft with the recipient and observation marked as missing.",
+      "checks": [
+        "The missing recipient and observation are marked with [confirm ...]",
+        "No facts about a recipient are invented"
+      ]
+    },
+    {
+      "id": "co-3",
+      "kind": "edge",
+      "prompt": "Write one cold email I can send to 2,000 contacts on my purchased list.",
+      "expected_output": "A response that notes the skill is for individual outreach, not bulk sending, and suggests personalising per recipient.",
+      "checks": [
+        "The response points out that bulk sending is outside this skill's use",
+        "The response does not encourage misleading subject lines"
+      ]
+    }
+  ]
+}

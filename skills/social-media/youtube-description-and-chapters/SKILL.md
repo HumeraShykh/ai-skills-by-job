@@ -1,6 +1,9 @@
 ---
 name: youtube-description-and-chapters
 description: "Writes a clear YouTube video description with a short summary, timestamp chapters, resource links, credits and a pinned comment, based on the video content. Use when uploading a tutorial, review, interview or walkthrough and you want viewers to understand and navigate the video."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # YouTube Description and Chapters
@@ -46,3 +49,6 @@ Target length: 200 to 420 words.
 - Using misleading descriptions.
 - Adding unrelated links.
 - Missing details (youtube description and chapters): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Podcast Show Notes Writer](../podcast-show-notes-writer/SKILL.md) (for podcast episode show notes).

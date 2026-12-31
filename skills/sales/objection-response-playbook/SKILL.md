@@ -1,6 +1,9 @@
 ---
 name: objection-response-playbook
 description: "Prepares calm, honest responses to common buyer objections such as price, timing, trust, internal approval or doing it in-house, with clarifying questions, response options and notes on when to accept a no. Use when preparing yourself or a small sales team to handle hesitation constructively."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Objection Response Playbook
@@ -43,3 +46,5 @@ Target length: 220 to 450 words.
 - Arguing with the prospect.
 - Treating every objection as something to overcome.
 - Missing details (objection response playbook): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

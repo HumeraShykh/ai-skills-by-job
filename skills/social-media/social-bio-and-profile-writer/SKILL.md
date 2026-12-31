@@ -1,6 +1,9 @@
 ---
 name: social-bio-and-profile-writer
 description: "Writes clear profile bios within platform character limits for Instagram, TikTok, X, LinkedIn or YouTube, stating who you are, who you help and what to do next. Use when launching or refreshing a social profile, or when a bio is vague, crowded or missing a clear next step."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Social Bio and Profile Writer
@@ -44,3 +47,6 @@ Target length: 150 to 380 words.
 - Claiming credentials not supplied.
 - Overloading bios with emojis.
 - Missing details (social bio and profile writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [LinkedIn Headline and About](../../cvs-and-jobs/linkedin-headline-and-about/SKILL.md) (for a LinkedIn headline and About section).

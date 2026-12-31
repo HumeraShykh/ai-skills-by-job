@@ -1,6 +1,9 @@
 ---
 name: pivot-table-setup-guide
 description: "Designs the rows, columns, values, filters, grouping and calculated fields for an Excel or Google Sheets pivot table that answers a specific business question, and explains how to build it. Use when a long data table needs a clear summary without complex formulas."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Pivot Table Setup Guide
@@ -48,3 +51,5 @@ Target length: 200 to 400 words.
 - Grouping by day when the question asks about months.
 - Adding calculated fields that duplicate existing columns.
 - Missing details (pivot table setup guide): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

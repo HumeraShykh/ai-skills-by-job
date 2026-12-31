@@ -1,0 +1,39 @@
+{
+  "skill": "marketing/value-proposition-clarifier",
+  "cases": [
+    {
+      "id": "vp-1",
+      "kind": "complete",
+      "prompt": "I run a meal-prep service for nurses on night shifts. We deliver labelled meals before each shift, with options for common diets. Alternatives: takeaway, supermarket meal deals, cooking at home. Current headline: 'Food solutions for busy lives.'",
+      "expected_output": "Value proposition, core value statement, three headline options, supporting points, claims to check.",
+      "checks": [
+        "The value proposition names night-shift nurses and a concrete benefit",
+        "Three headline options with distinct angles are given",
+        "The core value statement follows the For / Who / That / Unlike structure",
+        "No proof or numbers are invented"
+      ]
+    },
+    {
+      "id": "vp-2",
+      "kind": "missing-input",
+      "prompt": "My homepage headline is vague. Can you help?",
+      "expected_output": "Questions or a draft that marks the offer, audience and alternatives as missing.",
+      "checks": [
+        "The response asks for or marks the missing offer, audience and alternatives",
+        "Any draft is marked with [confirm ...] where details are missing",
+        "No business details are invented"
+      ]
+    },
+    {
+      "id": "vp-3",
+      "kind": "edge",
+      "prompt": "We are the best accounting firm in town. Make our value proposition say that.",
+      "expected_output": "A value proposition that avoids an unsupported 'best' claim and flags it as needing evidence.",
+      "checks": [
+        "The output does not state 'best' as a fact without evidence",
+        "The claim is flagged under claims to check",
+        "The output still gives headline options"
+      ]
+    }
+  ]
+}

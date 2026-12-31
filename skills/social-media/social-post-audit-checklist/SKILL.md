@@ -1,6 +1,9 @@
 ---
 name: social-post-audit-checklist
 description: "Reviews a draft social media post for opening clarity, readability, audience fit, accuracy, accessibility and call-to-action fit, then provides a tightened rewrite and a checklist of changes. Use when reviewing an important announcement, launch or educational post before publishing."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Social Post Audit Checklist
@@ -46,3 +49,5 @@ Target length: 200 to 420 words.
 - Ignoring alt text and captions.
 - Adding too many hashtags.
 - Missing details (social post audit checklist): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

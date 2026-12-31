@@ -1,6 +1,9 @@
 ---
 name: product-positioning-matrix
 description: "Maps how an offering compares with two to four real alternatives across the criteria buyers care about, using supplied facts, and turns the comparison into a fair positioning statement and messaging notes. Use when building a comparison page, sales notes, pricing discussion or launch messaging."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Product Positioning Matrix
@@ -46,3 +49,6 @@ Target length: 220 to 420 words.
 - Filling unknown competitor details with assumptions.
 - Using superlatives such as best or leading without evidence.
 - Missing details (product positioning matrix): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Value Proposition Clarifier](../value-proposition-clarifier/SKILL.md) (for the core message and homepage headline).

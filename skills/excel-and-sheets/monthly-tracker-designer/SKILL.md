@@ -1,12 +1,15 @@
 ---
 name: monthly-tracker-designer
 description: "Blueprints a reusable spreadsheet tracker with tabs, columns, data types, dropdowns, validation, summary formulas and simple formatting for projects, budgets, inventory or habits. Use when building a new tracker or replacing a messy one that several people update."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Monthly Tracker Designer
 
 ## When to use
-- You need a new tracker for projects, spending, stock or habits with a clear structure.
+- You need a new tracker for projects, spending, stock or habits.
 - An existing tracker has inconsistent entries because columns and choices were undefined.
 - Several people update the same sheet and need shared rules.
 
@@ -48,3 +51,5 @@ Target length: 220 to 420 words.
 - Mixing several record types in one log without a type column.
 - Using heavy colors that make the tracker harder to read.
 - Missing details (monthly tracker designer): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

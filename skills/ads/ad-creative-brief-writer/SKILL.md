@@ -1,6 +1,9 @@
 ---
 name: ad-creative-brief-writer
 description: "Writes a one-page production brief for a designer or video editor creating paid ad assets, covering audience, single message, hook, format specs, message hierarchy, brand rules and deliverables. Use when handing off ad concepts so the creative team understands the goal and produces usable assets with fewer revision rounds."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Ad Creative Brief Writer
@@ -48,3 +51,5 @@ Target length: 220 to 420 words.
 - Leaving out placement specs.
 - Asking designers to copy other brands' ads.
 - Missing details (ad creative brief writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

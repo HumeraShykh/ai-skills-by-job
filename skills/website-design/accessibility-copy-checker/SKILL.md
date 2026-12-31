@@ -1,6 +1,9 @@
 ---
 name: accessibility-copy-checker
 description: "Reviews webpage text, headings, link labels, form labels and image alt text for screen-reader clarity, with a rewrite for each problem. Use when a page draft or client homepage needs an accessibility copy review before publishing."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Accessibility Copy Checker
@@ -12,7 +15,7 @@ description: "Reviews webpage text, headings, link labels, form labels and image
 
 ## Inputs to ask for
 1. The page text, HTML snippet or layout description.
-2. Each image, what it shows, and its current alt text if known.
+2. Each image, what it shows and its current alt text.
 3. The page's main purpose and audience.
 4. Constraints, such as a CMS locking heading levels.
 
@@ -47,3 +50,5 @@ Target length: 250 to 420 words.
 - Reporting issues without a paste-ready replacement.
 - Giving decorative icons long descriptions.
 - Missing details (accessibility copy checker): list them; still draft from supplied facts; mark gaps [confirm ...].
+
+Example: [example.md](example.md)

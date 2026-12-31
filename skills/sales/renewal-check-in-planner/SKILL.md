@@ -1,6 +1,9 @@
 ---
 name: renewal-check-in-planner
 description: "Prepares a value review agenda, summary of work delivered and check-in email 30 to 60 days before a client retainer or contract renewal, using real records and open questions about future needs. Use when keeping renewals clear, transparent and based on work actually delivered."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Renewal Check-In Planner
@@ -47,3 +50,5 @@ Target length: 220 to 420 words.
 - Pressuring the client to renew.
 - Hiding price changes until the last moment.
 - Missing details (renewal check in planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)

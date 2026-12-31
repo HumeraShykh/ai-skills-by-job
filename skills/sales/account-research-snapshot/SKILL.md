@@ -1,6 +1,9 @@
 ---
 name: account-research-snapshot
 description: "Organises pasted public facts about a target company, such as website copy, news, job postings and public profiles, into a one-page pre-call briefing with likely priorities, relevant observations and open questions. Use when preparing tailored outreach or a sales or partnership call."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Account Research Snapshot
@@ -47,3 +50,6 @@ Target length: 220 to 420 words.
 - Using information gathered against a site's terms.
 - Writing generic briefings that ignore the supplied facts.
 - Missing details (account research snapshot): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Discovery Call Prep Sheet](../discovery-call-prep-sheet/SKILL.md) (to prepare the call agenda and questions); [Cold Outreach Email Writer](../cold-outreach-email-writer/SKILL.md) (to write the first email).

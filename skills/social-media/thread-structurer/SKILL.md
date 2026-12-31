@@ -1,6 +1,9 @@
 ---
 name: thread-structurer
 description: "Turns a complex idea, mini-guide or breakdown into a readable thread of 5 to 10 posts for X, Threads or Bluesky, with a clear first post, logical pacing, per-post character limits and a closing post. Use when a topic needs more room than one post but should stay easy to follow."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Thread Structurer
@@ -44,3 +47,6 @@ Target length: 200 to 450 words.
 - Exceeding character limits.
 - Ending without a summary.
 - Missing details (thread structurer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [LinkedIn Story Post Writer](../linkedin-story-post-writer/SKILL.md) (for a single LinkedIn post).

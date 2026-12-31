@@ -1,6 +1,9 @@
 ---
 name: category-page-intro-writer
 description: "Writes concise, helpful intro copy and optional buying guidance for online store category and collection pages, explaining the range, helping shoppers choose and keeping products visible. Use when launching or improving a collection page so shoppers quickly understand what is available."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # Category Page Intro Writer
@@ -44,3 +47,6 @@ Target length: 150 to 380 words.
 - Making unsupported claims.
 - Repeating product descriptions.
 - Missing details (category page intro writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.
+
+Example: [example.md](example.md)
+Related skills: [Product Description Writer](../product-description-writer/SKILL.md) (for individual product pages).

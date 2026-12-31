@@ -229,6 +229,19 @@ Created and maintained by **Humera Shaikh**. Contributions and pull requests are
 ---
 
 <p align="center">
-  <sub>© Humera Shaikh · MIT License · Not affiliated with Anthropic.<br>
-  Icons by <a href="https://lucide.dev">Lucide</a> (ISC License).</sub>
+  <a href="https://humerashykh.github.io/ai-skills-by-job/">Live Site</a> ·
+  <a href="#install-options">Install</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="LICENSE">License</a> ·
+  <a href="https://github.com/HumeraShykh/ai-skills-by-job/issues">Report an issue</a>
+</p>
+
+<p align="center">
+  Made by <a href="https://github.com/HumeraShykh"><strong>Humera Shaikh</strong></a>
+</p>
+
+<p align="center">
+  <sub>© 2026 Humera Shaikh · <a href="LICENSE">MIT License</a> · Not affiliated with Anthropic.<br>
+  Icons by <a href="https://lucide.dev">Lucide</a> (ISC License) · v1.2.0</sub>
 </p>

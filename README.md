@@ -127,6 +127,14 @@ The full index of all 100 skills is in [CATEGORIES.md](CATEGORIES.md).
   <img src="assets/overview.png" alt="Collection overview: 12 role cards listing example skills, with the one rule: Copy one folder. Get expert results." width="720">
 </p>
 
+## Live Showcase Site
+
+Browse all 100 skills on the [AI Skills by Job showcase site](https://humerashykh.github.io/ai-skills-by-job/): a curved, slowly drifting carousel of the most popular skills, a searchable list of every skill, and one-click "Copy SKILL.md" buttons for each role.
+
+<p align="center">
+  <a href="https://humerashykh.github.io/ai-skills-by-job/"><img src="assets/site-preview.png" alt="Showcase site: curved 3D carousel of the most popular skills with Copy SKILL.md and GitHub buttons" width="820"></a>
+</p>
+
 ## Most Popular Skills
 
 1. **[Meeting Notes to Action Items](skills/writing/meeting-notes-to-action-items/SKILL.md)** — Extracts decisions, owners, and deadlines from rough meeting notes.

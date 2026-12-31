@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Writing — 10 original Claude Skills">
+  <defs>
+    <clipPath id="hClip"><rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="24"/></clipPath>
+    <pattern id="hDots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.4" fill="#E6E2D6"/>
+    </pattern>
+    <linearGradient id="hDotFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="hDotMask"><rect width="1200" height="400" fill="url(#hDotFade)"/></mask>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#141413" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <style>
+    .leftIn { animation: leftFade 0.7s cubic-bezier(.22,1,.36,1) both; }
+    .iconDraw * {
+      stroke-dasharray: 80;
+      stroke-dashoffset: 80;
+      animation: drawIcon 1.1s ease-out 0.15s forwards;
+    }
+    .sideCard {
+      animation: cardLift 0.8s cubic-bezier(.22,1,.36,1) 0.25s both, cardFloat 6s ease-in-out 1.2s infinite;
+    }
+    @keyframes leftFade {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes drawIcon {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes cardLift {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cardFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .leftIn, .sideCard { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .iconDraw * { animation: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <g clip-path="url(#hClip)">
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="24" fill="#FAF9F5"/>
+    <rect width="1200" height="400" fill="url(#hDots)" mask="url(#hDotMask)"/>
+
+    <g class="leftIn">
+      <!-- Breadcrumb -->
+      <circle cx="85" cy="76" r="21" fill="#D97757"/>
+      <text x="85" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#141413">03</text>
+      <text x="120" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.8" fill="#5E5D59">AI SKILLS BY JOB  /  ROLE 03</text>
+
+      <!-- Icon box + Title -->
+      <rect x="64" y="124" width="84" height="84" rx="22" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g class="iconDraw" transform="translate(83,143) scale(1.9167)"><g fill="none" stroke="#B85C3E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></g></g>
+      <g transform="translate(170,190)" fill="#141413"><path d="M402 0 5 1490H392L540 828Q562 727 581.5 626.5Q601 526 619.5 426.0Q638 326 655 225H577Q597 326 616.5 426.0Q636 526 657.5 626.5Q679 727 703 828L862 1490H1219L1378 828Q1401 727 1422.5 626.5Q1444 526 1464.0 426.0Q1484 326 1504 225H1424Q1442 326 1460.5 426.0Q1479 526 1498.5 626.5Q1518 727 1540 828L1688 1490H2076L1678 0H1280L1089 753Q1068 838 1045.5 950.0Q1023 1062 989 1214H1091Q1057 1062 1035.0 950.0Q1013 838 991 753L801 0Z" transform="translate(0.00,0) scale(0.032227,-0.032227)"/>
+<path d="M96 0V1056H429V870H432Q461 971 522.5 1015.5Q584 1060 690 1060Q718 1060 740.5 1059.5Q763 1059 784 1058V774Q765 775 725.5 776.0Q686 777 648 777Q587 777 540.0 749.5Q493 722 466.5 669.0Q440 616 440 541V0Z" transform="translate(64.95,0) scale(0.032227,-0.032227)"/>
+<path d="M96 0V1056H440V0ZM267 1159Q184 1159 131.0 1208.0Q78 1257 78 1333Q78 1409 131.0 1457.5Q184 1506 267 1506Q350 1506 403.5 1457.5Q457 1409 457 1333Q457 1257 403.5 1208.0Q350 1159 267 1159Z" transform="translate(88.81,0) scale(0.032227,-0.032227)"/>
+<path d="M761 1056V790H19V1056ZM199 1344H544V355Q544 304 564.0 285.0Q584 266 642 266Q668 266 706.0 266.0Q744 266 761 266V0Q734 0 679.0 0.0Q624 0 566 0Q376 0 287.5 71.5Q199 143 199 297Z" transform="translate(103.98,0) scale(0.032227,-0.032227)"/>
+<path d="M96 0V1056H440V0ZM267 1159Q184 1159 131.0 1208.0Q78 1257 78 1333Q78 1409 131.0 1457.5Q184 1506 267 1506Q350 1506 403.5 1457.5Q457 1409 457 1333Q457 1257 403.5 1208.0Q350 1159 267 1159Z" transform="translate(127.74,0) scale(0.032227,-0.032227)"/>
+<path d="M440 574V0H96V1056H436V773H385Q434 913 527.0 996.0Q620 1079 772 1079Q887 1079 968.0 1029.5Q1049 980 1092.0 887.0Q1135 794 1135 664V0H791V592Q791 686 746.0 735.5Q701 785 619 785Q565 785 524.5 762.0Q484 739 462.0 692.5Q440 646 440 574Z" transform="translate(142.90,0) scale(0.032227,-0.032227)"/>
+<path d="M617 -432Q454 -432 346.0 -387.0Q238 -342 179.0 -262.5Q120 -183 104 -82H433Q442 -114 467.0 -138.0Q492 -162 530.0 -175.0Q568 -188 617 -188Q713 -188 763.0 -134.5Q813 -81 813 24V187H812Q784 125 739.5 85.0Q695 45 636.5 26.0Q578 7 509 7Q371 7 268.0 75.5Q165 144 108.5 264.0Q52 384 52 539Q52 696 110.0 818.0Q168 940 270.0 1009.5Q372 1079 506 1079Q575 1079 631.5 1059.5Q688 1040 734.0 1002.0Q780 964 812 908H813V1056H1155V58Q1155 -114 1089.5 -222.0Q1024 -330 903.0 -381.0Q782 -432 617 -432ZM605 277Q671 277 720.0 310.0Q769 343 796.5 403.5Q824 464 824 545Q824 626 796.5 686.0Q769 746 720.0 779.0Q671 812 605 812Q543 812 496.5 780.0Q450 748 425.5 688.0Q401 628 401 545Q401 461 425.5 401.0Q450 341 496.5 309.0Q543 277 605 277Z" transform="translate(180.46,0) scale(0.032227,-0.032227)"/></g>
+
+      <!-- Blurb -->
+      <text x="64" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#5E5D59">Blog outlines, newsletters, case studies, guides</text><text x="64" y="283" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#5E5D59">and tighter copy.</text>
+
+      <!-- Pills -->
+      <rect x="64.0" y="314" width="116.4" height="34" rx="17" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/><text x="122.2" y="336.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413">10 skills</text><rect x="190.4" y="314" width="202.8" height="34" rx="17" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/><text x="291.8" y="336.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413">10 worked examples</text><rect x="403.2" y="314" width="231.6" height="34" rx="17" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/><text x="519.0" y="336.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413">SKILL.md + example.md</text>
+    </g>
+
+    <!-- Right folder card -->
+    <g class="sideCard" filter="url(#cardShadow)">
+      <path d="M786 74 Q786 56 800 56 L888 56 Q900 56 906 70 L910 80 L786 80 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <rect x="802" y="67" width="40" height="5" rx="2.5" fill="#D97757"/>
+      <rect x="786" y="78" width="350" height="266" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <rect x="787" y="77" width="122" height="6" fill="#F0EEE6"/>
+      <text x="812" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3" fill="#5E5D59">INSIDE THIS FOLDER</text>
+      
+      <g transform="translate(812,135) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <rect x="3" y="4" width="6" height="6" rx="1" /></g></g>
+      <text x="842" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Meeting Notes to Actions</text>
+      <g transform="translate(812,169) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16" />
+  <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" />
+  <path d="M9 20h6" /></g></g>
+      <text x="842" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Plain English Rewriter</text>
+      <g transform="translate(812,203) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></g></g>
+      <text x="842" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Blog Outline Builder</text>
+      <g transform="translate(812,237) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3" />
+  <path d="M8.12 8.12 12 12" />
+  <path d="M20 4 8.12 15.88" />
+  <circle cx="6" cy="18" r="3" />
+  <path d="M14.8 14.8 20 20" /></g></g>
+      <text x="842" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Proofread and Tighten</text>
+      <line x1="812" y1="292" x2="1110" y2="292" stroke="#E3E0D6" stroke-width="1.5"/>
+      <text x="812" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#5E5D59">and 6 more skills</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="24" fill="none" stroke="#E3E0D6" stroke-width="1.5"/>
+</svg>

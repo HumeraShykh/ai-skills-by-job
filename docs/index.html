@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Skills by Job — 100 Original Claude Skills</title>
+  <meta name="description" content="100 original Claude Skills sorted across 12 job categories, each with SKILL.md instructions and a complete worked example. Free and MIT licensed.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23D97757%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22800%22 fill=%22%23141413%22>AI</text></svg>">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2" /></svg></span>
+        <span>AI Skills by Job</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#popular">Popular</a>
+        <a href="#categories">Roles</a>
+        <a href="#quick-start">Quick Start</a>
+        <a class="nav-cta" href="https://github.com/HumeraShykh/ai-skills-by-job" target="_blank" rel="noopener">View on GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Claude Skills Format · 12 Roles · 100 Worked Examples</span>
+        </div>
+        <h1 id="hero-title">AI Skills <span class="accent">by Job</span></h1>
+        <p class="hero-sub">100 original Claude Skills, organised by role. Copy one folder, get expert results. Free to use under the MIT License.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#categories">Browse Skills <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" /></svg></a>
+          <a class="btn btn-secondary" href="https://github.com/HumeraShykh/ai-skills-by-job" target="_blank" rel="noopener">View on GitHub <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6" />
+  <path d="M10 14 21 3" />
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg></a>
+        </div>
+        <div class="hero-stats" aria-label="Library statistics">
+          <div class="stat-card">
+            <span class="stat-num" data-count-to="100">100</span>
+            <span class="stat-label">Skills</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count-to="12">12</span>
+            <span class="stat-label">Roles</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count-to="100">100</span>
+            <span class="stat-label">Examples</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-section" id="search" aria-label="Search skills">
+      <div class="container">
+        <label class="sr-only" for="skill-search">Search all 100 skills</label>
+        <div class="search-box">
+          <span class="search-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></svg></span>
+          <input id="skill-search" class="search-input" type="search" placeholder="Search 100 skills by name, role, or task (e.g. cold outreach, resume, formula)..." autocomplete="off">
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button>
+        </div>
+        <div id="search-meta" class="search-meta" aria-live="polite"></div>
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="popular" aria-labelledby="popular-heading" aria-roledescription="carousel">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="popular-heading">Most Popular Skills</h2>
+            <p>Ten practical starting points across writing, spreadsheets, resumes, outreach and marketing.</p>
+          </div>
+          <div class="slider-controls">
+            <button id="slider-prev" class="icon-btn" type="button" aria-label="Previous slide"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
+            <button id="slider-next" class="icon-btn" type="button" aria-label="Next slide"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
+          </div>
+        </div>
+        <div id="slider-viewport" class="slider-viewport" tabindex="0" aria-label="Popular skills slider">
+          <div id="slider-track" class="slider-track">
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="1 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">01</span>
+                  <span class="pill">Writing</span>
+                </div>
+                <h3>Meeting Notes to Action Items</h3>
+                <p>Extracts decisions, owners, and deadlines from rough meeting notes.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="writing/meeting-notes-to-action-items">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/writing/meeting-notes-to-action-items/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="2 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">02</span>
+                  <span class="pill">Excel &amp; Sheets</span>
+                </div>
+                <h3>Formula Builder and Explainer</h3>
+                <p>Writes Excel or Google Sheets formulas from plain-English goals and explains each part.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="excel-and-sheets/formula-builder-and-explainer">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/excel-and-sheets/formula-builder-and-explainer/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="3 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">03</span>
+                  <span class="pill">CVs &amp; Jobs</span>
+                </div>
+                <h3>Resume Bullet Improver</h3>
+                <p>Rewrites vague job duties into clear action-and-outcome resume bullets using your real facts.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="cvs-and-jobs/resume-bullet-improver">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/cvs-and-jobs/resume-bullet-improver/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="4 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">04</span>
+                  <span class="pill">Website Design</span>
+                </div>
+                <h3>Landing Page Section Planner</h3>
+                <p>Plans a section-by-section content outline for a single landing page before design starts.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="website-design/landing-page-section-planner">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/website-design/landing-page-section-planner/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="5 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">05</span>
+                  <span class="pill">Small Business</span>
+                </div>
+                <h3>SOP Procedure Writer</h3>
+                <p>Turns a repeatable business routine into a clean Standard Operating Procedure.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="small-business/sop-procedure-writer">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/small-business/sop-procedure-writer/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="6 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">06</span>
+                  <span class="pill">Writing</span>
+                </div>
+                <h3>Plain English Rewriter</h3>
+                <p>Rewrites dense, jargon-heavy paragraphs into clear, everyday English.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="writing/plain-english-rewriter">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/writing/plain-english-rewriter/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="7 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">07</span>
+                  <span class="pill">Online Shops</span>
+                </div>
+                <h3>Product Description Writer</h3>
+                <p>Writes scannable ecommerce product descriptions with practical benefits, specs, and care details.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="online-shops/product-description-writer">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/online-shops/product-description-writer/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="8 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">08</span>
+                  <span class="pill">Sales</span>
+                </div>
+                <h3>Service Proposal Outliner</h3>
+                <p>Structures a clear client proposal with scope, explicit exclusions, timeline, and pricing.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="sales/service-proposal-outliner">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/sales/service-proposal-outliner/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="9 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">09</span>
+                  <span class="pill">SEO</span>
+                </div>
+                <h3>Search Intent Classifier</h3>
+                <p>Groups a keyword list by search intent and suggests the right page format for each query.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="seo/search-intent-classifier">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/seo/search-intent-classifier/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="10 of 10">
+            <article class="pop-card">
+              <div>
+                <div class="skill-card-top">
+                  <span class="pop-rank">10</span>
+                  <span class="pill">Social Media</span>
+                </div>
+                <h3>LinkedIn Story Post Writer</h3>
+                <p>Drafts grounded, first-person LinkedIn posts built around real lessons and workflows.</p>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-copy-skill="social-media/linkedin-story-post-writer">Copy SKILL.md</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/skills/social-media/linkedin-story-post-writer/SKILL.md" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+          </div>
+          </div>
+        </div>
+        <div id="slider-dots" class="slider-dots" role="tablist" aria-label="Choose a slide"></div>
+      </div>
+    </section>
+
+    <section class="section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="categories-heading">Browse by Role</h2>
+            <p>Select any role folder to inspect every skill inside, copy its SKILL.md, or open it on GitHub.</p>
+          </div>
+        </div>
+        <div class="cat-grid">
+        <button type="button" class="folder-btn" data-category="website-design" aria-label="Open Website Design skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">01</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="7" x="3" y="3" rx="1" />
+  <rect width="9" height="7" x="3" y="14" rx="1" />
+  <rect width="5" height="7" x="16" y="14" rx="1" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Website Design</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Landing pages, navigation, color palettes, mobile layouts and briefs.</p>
+            <ul class="folder-examples"><li>Landing Page Planner</li><li>Navigation Architect</li><li>Color Palette Pairer</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="excel-and-sheets" aria-label="Open Excel &amp; Sheets skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">02</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Excel &amp; Sheets</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Formulas, error fixes, data cleanup, pivot tables and KPI summaries.</p>
+            <ul class="folder-examples"><li>Formula Builder</li><li>Formula Error Debugger</li><li>Messy Table Cleaner</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="writing" aria-label="Open Writing skills (10 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">03</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 21h8" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Writing</h3>
+              <span class="count-pill">10 skills</span>
+            </div>
+            <p class="folder-blurb">Blog outlines, newsletters, case studies, guides and tighter copy.</p>
+            <ul class="folder-examples"><li>Meeting Notes to Actions</li><li>Plain English Rewriter</li><li>Blog Outline Builder</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="marketing" aria-label="Open Marketing skills (10 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">04</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+  <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+  <path d="M8 6v8" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Marketing</h3>
+              <span class="count-pill">10 skills</span>
+            </div>
+            <p class="folder-blurb">Value propositions, buyer profiles, webinars, referrals and email sequences.</p>
+            <ul class="folder-examples"><li>Value Proposition Clarifier</li><li>Customer Profile Builder</li><li>Referral Program Planner</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="research" aria-label="Open Research skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">05</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Research</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Interview scripts, theme extraction, source checks and vendor scorecards.</p>
+            <ul class="folder-examples"><li>Interview Scripter</li><li>Theme Extractor</li><li>Source Credibility Checker</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="seo" aria-label="Open SEO skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">06</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>SEO</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Search intent, titles and metas, internal links, topic clusters and schema.</p>
+            <ul class="folder-examples"><li>Search Intent Classifier</li><li>Title and Meta Writer</li><li>Internal Link Planner</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="social-media" aria-label="Open Social Media skills (10 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">07</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3" />
+  <circle cx="6" cy="12" r="3" />
+  <circle cx="18" cy="19" r="3" />
+  <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+  <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Social Media</h3>
+              <span class="count-pill">10 skills</span>
+            </div>
+            <p class="folder-blurb">LinkedIn posts, short video scripts, carousels, threads and content calendars.</p>
+            <ul class="folder-examples"><li>LinkedIn Story Posts</li><li>Short Video Scripts</li><li>Carousel Outliner</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="ads" aria-label="Open Ads skills (6 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">08</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Ads</h3>
+              <span class="count-pill">6 skills</span>
+            </div>
+            <p class="folder-blurb">Search ad copy, paid social angles, negative keywords and A/B test plans.</p>
+            <ul class="folder-examples"><li>Search Ad Copy Variants</li><li>Paid Social Ad Angles</li><li>Negative Keywords</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="sales" aria-label="Open Sales skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">09</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Sales</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Discovery calls, outreach, follow-ups, proposals and renewal check-ins.</p>
+            <ul class="folder-examples"><li>Discovery Call Prep</li><li>Cold Outreach Emails</li><li>Follow-Up Drafter</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="small-business" aria-label="Open Small Business skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">10</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+  <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" />
+  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Small Business</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">SOPs, client intake, scope replies, invoice reminders and quarterly goals.</p>
+            <ul class="folder-examples"><li>SOP Procedure Writer</li><li>Invoice Reminder Sequence</li><li>Scope Creep Replies</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="online-shops" aria-label="Open Online Shops skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">11</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0" />
+  <path d="M3.103 6.034h17.794" />
+  <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>Online Shops</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Product descriptions, size guides, bundles, care emails and return policies.</p>
+            <ul class="folder-examples"><li>Product Descriptions</li><li>Size and Fit Guides</li><li>Bundle Namer and Pitch</li></ul>
+          </div>
+        </button>
+        <button type="button" class="folder-btn" data-category="cvs-and-jobs" aria-label="Open CVs &amp; Jobs skills (8 skills)">
+          <span class="folder-tab" aria-hidden="true"></span>
+          <div class="folder-body">
+            <div class="folder-top">
+              <span class="folder-num">12</span>
+              <span class="folder-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+  <rect width="20" height="14" x="2" y="6" rx="2" /></svg></span>
+            </div>
+            <div class="folder-title-row">
+              <h3>CVs &amp; Jobs</h3>
+              <span class="count-pill">8 skills</span>
+            </div>
+            <p class="folder-blurb">Resume bullets, cover letters, STAR stories, LinkedIn profiles and thank-you notes.</p>
+            <ul class="folder-examples"><li>Resume Bullet Improver</li><li>Cover Letter Writer</li><li>STAR Story Builder</li></ul>
+          </div>
+        </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="quick-start" aria-labelledby="quickstart-heading">
+      <div class="container">
+        <div class="start-grid">
+          <div class="one-rule-card reveal">
+            <span class="one-rule-label">The One Rule</span>
+            <h2>Copy one folder.<br>Get expert results.</h2>
+            <ol class="one-rule-steps">
+              <li><span class="step-dot">1</span><span>Pick a skill folder</span></li>
+              <li><span class="step-dot">2</span><span>Copy it into your AI tool</span></li>
+              <li><span class="step-dot">3</span><span>Describe your task</span></li>
+            </ol>
+          </div>
+          <div class="quickstart-card reveal">
+            <h2 id="quickstart-heading">Start Here in 60 Seconds</h2>
+            <ol class="qs-list">
+              <li class="qs-item">
+                <span class="qs-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" /></svg></span>
+                <div>
+                  <h3>Claude Code</h3>
+                  <p>Copy any skill folder into <code>~/.claude/skills/</code> for all projects, or <code>.claude/skills/</code> inside one project.</p>
+                </div>
+              </li>
+              <li class="qs-item">
+                <span class="qs-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" />
+  <path d="m17 8-5-5-5 5" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /></svg></span>
+                <div>
+                  <h3>Claude.ai</h3>
+                  <p>Zip a skill folder and upload it as a custom skill using Anthropic's official skills guide.</p>
+                </div>
+              </li>
+              <li class="qs-item">
+                <span class="qs-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /></svg></span>
+                <div>
+                  <h3>Any Other AI</h3>
+                  <p>Click <strong>Copy SKILL.md</strong> on any skill above and paste it at the start of a new chat in ChatGPT, Gemini, or another assistant.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Humera Shaikh · <a href="https://github.com/HumeraShykh/ai-skills-by-job/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a> · Not affiliated with Anthropic.</p>
+      <p>Icons by <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> (ISC License).</p>
+    </div>
+  </footer>
+
+  <div id="cat-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div class="modal-title-wrap">
+          <span id="modal-icon" class="folder-icon" aria-hidden="true"></span>
+          <div>
+            <h2 id="modal-title">Category</h2>
+            <p id="modal-sub" class="modal-sub"></p>
+          </div>
+        </div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="Close panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

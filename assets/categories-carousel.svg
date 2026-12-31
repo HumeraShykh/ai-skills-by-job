@@ -1,0 +1,597 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="Horizontal carousel cycling through all 12 job categories in AI Skills by Job">
+  <defs>
+    <clipPath id="outerClip"><rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="22"/></clipPath>
+    <clipPath id="trackClip"><rect x="16" y="14" width="1168" height="244" rx="14"/></clipPath>
+    <linearGradient id="edgeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF9F5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FAF9F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF9F5" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FAF9F5" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .track { animation: slideTrack 30s cubic-bezier(.45,.05,.55,.95) infinite; }
+    @keyframes slideTrack {
+  0.000%, 6.500% { transform: translateX(0px); }
+  8.333%, 14.833% { transform: translateX(-392px); }
+  16.667%, 23.167% { transform: translateX(-784px); }
+  25.000%, 31.500% { transform: translateX(-1176px); }
+  33.333%, 39.833% { transform: translateX(-1568px); }
+  41.667%, 48.167% { transform: translateX(-1960px); }
+  50.000%, 56.500% { transform: translateX(-2352px); }
+  58.333%, 64.833% { transform: translateX(-2744px); }
+  66.667%, 73.167% { transform: translateX(-3136px); }
+  75.000%, 81.500% { transform: translateX(-3528px); }
+  83.333%, 89.833% { transform: translateX(-3920px); }
+  91.667%, 98.167% { transform: translateX(-4312px); }
+  100% { transform: translateX(-4704px); }
+    }
+    @keyframes dot0 { 0%, 7.08% { fill:#D97757; } 8.33%, 99.9% { fill:#D8D4C8; } 100% { fill:#D97757; } } .d0 { animation: dot0 30s linear infinite; } @keyframes dot1 { 0%, 7.83% { fill:#D8D4C8; } 8.33%, 15.42% { fill:#D97757; } 16.67%, 100% { fill:#D8D4C8; } } .d1 { animation: dot1 30s linear infinite; } @keyframes dot2 { 0%, 16.17% { fill:#D8D4C8; } 16.67%, 23.75% { fill:#D97757; } 25.00%, 100% { fill:#D8D4C8; } } .d2 { animation: dot2 30s linear infinite; } @keyframes dot3 { 0%, 24.50% { fill:#D8D4C8; } 25.00%, 32.08% { fill:#D97757; } 33.33%, 100% { fill:#D8D4C8; } } .d3 { animation: dot3 30s linear infinite; } @keyframes dot4 { 0%, 32.83% { fill:#D8D4C8; } 33.33%, 40.42% { fill:#D97757; } 41.67%, 100% { fill:#D8D4C8; } } .d4 { animation: dot4 30s linear infinite; } @keyframes dot5 { 0%, 41.17% { fill:#D8D4C8; } 41.67%, 48.75% { fill:#D97757; } 50.00%, 100% { fill:#D8D4C8; } } .d5 { animation: dot5 30s linear infinite; } @keyframes dot6 { 0%, 49.50% { fill:#D8D4C8; } 50.00%, 57.08% { fill:#D97757; } 58.33%, 100% { fill:#D8D4C8; } } .d6 { animation: dot6 30s linear infinite; } @keyframes dot7 { 0%, 57.83% { fill:#D8D4C8; } 58.33%, 65.42% { fill:#D97757; } 66.67%, 100% { fill:#D8D4C8; } } .d7 { animation: dot7 30s linear infinite; } @keyframes dot8 { 0%, 66.17% { fill:#D8D4C8; } 66.67%, 73.75% { fill:#D97757; } 75.00%, 100% { fill:#D8D4C8; } } .d8 { animation: dot8 30s linear infinite; } @keyframes dot9 { 0%, 74.50% { fill:#D8D4C8; } 75.00%, 82.08% { fill:#D97757; } 83.33%, 100% { fill:#D8D4C8; } } .d9 { animation: dot9 30s linear infinite; } @keyframes dot10 { 0%, 82.83% { fill:#D8D4C8; } 83.33%, 90.42% { fill:#D97757; } 91.67%, 100% { fill:#D8D4C8; } } .d10 { animation: dot10 30s linear infinite; } @keyframes dot11 { 0%, 91.17% { fill:#D8D4C8; } 91.67%, 98.75% { fill:#D97757; } 100.00%, 100% { fill:#D8D4C8; } } .d11 { animation: dot11 30s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .track { animation: none !important; transform: translateX(0) !important; }
+    }
+  </style>
+  <g clip-path="url(#outerClip)">
+    <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="22" fill="#FAF9F5"/>
+    <g clip-path="url(#trackClip)">
+      <g class="track">
+        
+      <g>
+        <!-- Folder tab -->
+        <path d="M24 42 Q24 26 38 26 L120 26 Q132 26 138 40 L142 48 L24 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="40" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="24" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="25" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="62" cy="82" r="18" fill="#D97757"/>
+        <text x="62" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">01</text>
+        <rect x="328" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(338,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="7" x="3" y="3" rx="1" />
+  <rect width="9" height="7" x="3" y="14" rx="1" />
+  <rect width="5" height="7" x="16" y="14" rx="1" /></g></g>
+        <!-- Title + count -->
+        <text x="46" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Website Design</text>
+        <rect x="300" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="336" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="46" y1="139" x2="370" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(46,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M9 21V9" /></g></g>
+        <text x="70" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Landing Page Planner</text>
+        <g transform="translate(46,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></g></g>
+        <text x="70" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Navigation Architect</text>
+        <g transform="translate(46,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></g></g>
+        <text x="70" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Color Palette Pairer</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M416 42 Q416 26 430 26 L512 26 Q524 26 530 40 L534 48 L416 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="432" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="416" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="417" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="454" cy="82" r="18" fill="#D97757"/>
+        <text x="454" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">02</text>
+        <rect x="720" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(730,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" /></g></g>
+        <!-- Title + count -->
+        <text x="438" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Excel &amp; Sheets</text>
+        <rect x="692" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="728" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="438" y1="139" x2="762" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(438,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 13h2" />
+  <path d="M14 13h2" />
+  <path d="M8 17h2" />
+  <path d="M14 17h2" /></g></g>
+        <text x="462" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Formula Builder</text>
+        <g transform="translate(438,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-9" />
+  <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
+  <path d="M14.12 3.88 16 2" />
+  <path d="M21 21a4 4 0 0 0-3.81-4" />
+  <path d="M21 5a4 4 0 0 1-3.55 3.97" />
+  <path d="M22 13h-4" />
+  <path d="M3 21a4 4 0 0 1 3.81-4" />
+  <path d="M3 5a4 4 0 0 0 3.55 3.97" />
+  <path d="M6 13H2" />
+  <path d="m8 2 1.88 1.88" />
+  <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" /></g></g>
+        <text x="462" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Formula Error Debugger</text>
+        <g transform="translate(438,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m16 22-1-4" />
+  <path d="M19 14a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2h-3a1 1 0 0 1-1-1V4a2 2 0 0 0-4 0v5a1 1 0 0 1-1 1H6a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" />
+  <path d="M19 14H5l-1.973 6.767A1 1 0 0 0 4 22h16a1 1 0 0 0 .973-1.233z" />
+  <path d="m8 22 1-4" /></g></g>
+        <text x="462" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Messy Table Cleaner</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M808 42 Q808 26 822 26 L904 26 Q916 26 922 40 L926 48 L808 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="824" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="808" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="809" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="846" cy="82" r="18" fill="#D97757"/>
+        <text x="846" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">03</text>
+        <rect x="1112" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(1122,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></g></g>
+        <!-- Title + count -->
+        <text x="830" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Writing</text>
+        <rect x="1084" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="1120" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">10 skills</text>
+        <line x1="830" y1="139" x2="1154" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(830,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <rect x="3" y="4" width="6" height="6" rx="1" /></g></g>
+        <text x="854" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Meeting Notes to Actions</text>
+        <g transform="translate(830,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16" />
+  <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" />
+  <path d="M9 20h6" /></g></g>
+        <text x="854" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Plain English Rewriter</text>
+        <g transform="translate(830,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></g></g>
+        <text x="854" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Blog Outline Builder</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M1200 42 Q1200 26 1214 26 L1296 26 Q1308 26 1314 40 L1318 48 L1200 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="1216" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="1200" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="1201" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="1238" cy="82" r="18" fill="#D97757"/>
+        <text x="1238" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">04</text>
+        <rect x="1504" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(1514,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+  <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+  <path d="M8 6v8" /></g></g>
+        <!-- Title + count -->
+        <text x="1222" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Marketing</text>
+        <rect x="1476" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="1512" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">10 skills</text>
+        <line x1="1222" y1="139" x2="1546" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(1222,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" /></g></g>
+        <text x="1246" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Value Proposition Clarifier</text>
+        <g transform="translate(1222,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22v-1a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v1" />
+  <path d="M22 16v-1a3 3 0 0 0-3-3h-4" />
+  <circle cx="16" cy="5" r="3" />
+  <circle cx="8" cy="11" r="3" /></g></g>
+        <text x="1246" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Customer Profile Builder</text>
+        <g transform="translate(1222,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" />
+  <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" />
+  <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" />
+  <rect x="3" y="7" width="18" height="4" rx="1" /></g></g>
+        <text x="1246" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Referral Program Planner</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M1592 42 Q1592 26 1606 26 L1688 26 Q1700 26 1706 40 L1710 48 L1592 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="1608" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="1592" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="1593" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="1630" cy="82" r="18" fill="#D97757"/>
+        <text x="1630" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">05</text>
+        <rect x="1896" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(1906,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></g></g>
+        <!-- Title + count -->
+        <text x="1614" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Research</text>
+        <rect x="1868" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="1904" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="1614" y1="139" x2="1938" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(1614,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19v3" />
+  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+  <rect x="9" y="2" width="6" height="13" rx="3" /></g></g>
+        <text x="1638" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Interview Scripter</text>
+        <g transform="translate(1614,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g></g>
+        <text x="1638" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Theme Extractor</text>
+        <g transform="translate(1614,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g></g>
+        <text x="1638" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Source Credibility Checker</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M1984 42 Q1984 26 1998 26 L2080 26 Q2092 26 2098 40 L2102 48 L1984 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="2000" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="1984" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="1985" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="2022" cy="82" r="18" fill="#D97757"/>
+        <text x="2022" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">06</text>
+        <rect x="2288" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(2298,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" /></g></g>
+        <!-- Title + count -->
+        <text x="2006" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">SEO</text>
+        <rect x="2260" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="2296" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="2006" y1="139" x2="2330" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(2006,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  <circle cx="12" cy="12" r="3" />
+  <path d="m16 16-1.9-1.9" /></g></g>
+        <text x="2030" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Search Intent Classifier</text>
+        <g transform="translate(2006,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V4" />
+  <path d="M6 12h12" />
+  <path d="M6 20V4" /></g></g>
+        <text x="2030" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Title and Meta Writer</text>
+        <g transform="translate(2006,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" /></g></g>
+        <text x="2030" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Internal Link Planner</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M2376 42 Q2376 26 2390 26 L2472 26 Q2484 26 2490 40 L2494 48 L2376 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="2392" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="2376" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="2377" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="2414" cy="82" r="18" fill="#D97757"/>
+        <text x="2414" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">07</text>
+        <rect x="2680" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(2690,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3" />
+  <circle cx="6" cy="12" r="3" />
+  <circle cx="18" cy="19" r="3" />
+  <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+  <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></g></g>
+        <!-- Title + count -->
+        <text x="2398" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Social Media</text>
+        <rect x="2652" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="2688" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">10 skills</text>
+        <line x1="2398" y1="139" x2="2722" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(2398,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14a2 2 0 0 0 2-2V8h-2" />
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+  <path d="M8 14a2 2 0 0 0 2-2V8H8" /></g></g>
+        <text x="2422" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">LinkedIn Story Posts</text>
+        <g transform="translate(2398,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+  <rect x="2" y="6" width="14" height="12" rx="2" /></g></g>
+        <text x="2422" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Short Video Scripts</text>
+        <g transform="translate(2398,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M9 3v18" />
+  <path d="M15 3v18" /></g></g>
+        <text x="2422" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Carousel Outliner</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M2768 42 Q2768 26 2782 26 L2864 26 Q2876 26 2882 40 L2886 48 L2768 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="2784" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="2768" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="2769" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="2806" cy="82" r="18" fill="#D97757"/>
+        <text x="2806" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">08</text>
+        <rect x="3072" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(3082,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" /></g></g>
+        <!-- Title + count -->
+        <text x="2790" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Ads</text>
+        <rect x="3044" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="3080" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">6 skills</text>
+        <line x1="2790" y1="139" x2="3114" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(2790,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g></g>
+        <text x="2814" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Search Ad Copy Variants</text>
+        <g transform="translate(2790,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+  <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+  <path d="M8 6v8" /></g></g>
+        <text x="2814" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Paid Social Ad Angles</text>
+        <g transform="translate(2790,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <line x1="22" x2="18" y1="12" y2="12" />
+  <line x1="6" x2="2" y1="12" y2="12" />
+  <line x1="12" x2="12" y1="6" y2="2" />
+  <line x1="12" x2="12" y1="22" y2="18" /></g></g>
+        <text x="2814" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Negative Keywords</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M3160 42 Q3160 26 3174 26 L3256 26 Q3268 26 3274 40 L3278 48 L3160 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="3176" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="3160" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="3161" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="3198" cy="82" r="18" fill="#D97757"/>
+        <text x="3198" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">09</text>
+        <rect x="3464" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(3474,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" /></g></g>
+        <!-- Title + count -->
+        <text x="3182" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Sales</text>
+        <rect x="3436" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="3472" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="3182" y1="139" x2="3506" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(3182,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></g></g>
+        <text x="3206" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Discovery Call Prep</text>
+        <g transform="translate(3182,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" /></g></g>
+        <text x="3206" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Cold Outreach Emails</text>
+        <g transform="translate(3182,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M20 18v-2a4 4 0 0 0-4-4H4" />
+  <path d="m9 17-5-5 5-5" /></g></g>
+        <text x="3206" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Follow-Up Drafter</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M3552 42 Q3552 26 3566 26 L3648 26 Q3660 26 3666 40 L3670 48 L3552 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="3568" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="3552" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="3553" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="3590" cy="82" r="18" fill="#D97757"/>
+        <text x="3590" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">10</text>
+        <rect x="3856" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(3866,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+  <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" />
+  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></g></g>
+        <!-- Title + count -->
+        <text x="3574" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Small Business</text>
+        <rect x="3828" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="3864" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="3574" y1="139" x2="3898" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(3574,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  <path d="M12 11h4" />
+  <path d="M12 16h4" />
+  <path d="M8 11h.01" />
+  <path d="M8 16h.01" /></g></g>
+        <text x="3598" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">SOP Procedure Writer</text>
+        <g transform="translate(3574,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V7" />
+  <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" />
+  <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></g></g>
+        <text x="3598" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Invoice Reminder Sequence</text>
+        <g transform="translate(3574,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+  <path d="M12 15h.01" />
+  <path d="M12 7v4" /></g></g>
+        <text x="3598" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Scope Creep Replies</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M3944 42 Q3944 26 3958 26 L4040 26 Q4052 26 4058 40 L4062 48 L3944 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="3960" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="3944" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="3945" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="3982" cy="82" r="18" fill="#D97757"/>
+        <text x="3982" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">11</text>
+        <rect x="4248" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(4258,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a4 4 0 0 1-8 0" />
+  <path d="M3.103 6.034h17.794" />
+  <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" /></g></g>
+        <!-- Title + count -->
+        <text x="3966" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Online Shops</text>
+        <rect x="4220" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="4256" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="3966" y1="139" x2="4290" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(3966,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+  <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></g></g>
+        <text x="3990" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Product Descriptions</text>
+        <g transform="translate(3966,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+  <path d="m14.5 12.5 2-2" />
+  <path d="m11.5 9.5 2-2" />
+  <path d="m8.5 6.5 2-2" />
+  <path d="m17.5 15.5 2-2" /></g></g>
+        <text x="3990" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Size and Fit Guides</text>
+        <g transform="translate(3966,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z" />
+  <path d="m7 16.5-4.74-2.85" />
+  <path d="m7 16.5 5-3" />
+  <path d="M7 16.5v5.17" />
+  <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z" />
+  <path d="m17 16.5-5-3" />
+  <path d="m17 16.5 4.74-2.85" />
+  <path d="M17 16.5v5.17" />
+  <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z" />
+  <path d="M12 8 7.26 5.15" />
+  <path d="m12 8 4.74-2.85" />
+  <path d="M12 13.5V8" /></g></g>
+        <text x="3990" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Bundle Namer and Pitch</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M4336 42 Q4336 26 4350 26 L4432 26 Q4444 26 4450 40 L4454 48 L4336 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="4352" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="4336" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="4337" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="4374" cy="82" r="18" fill="#D97757"/>
+        <text x="4374" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">12</text>
+        <rect x="4640" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(4650,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+  <rect width="20" height="14" x="2" y="6" rx="2" /></g></g>
+        <!-- Title + count -->
+        <text x="4358" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">CVs &amp; Jobs</text>
+        <rect x="4612" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="4648" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="4358" y1="139" x2="4682" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(4358,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M16 22a4 4 0 0 0-8 0" />
+  <circle cx="12" cy="15" r="3" /></g></g>
+        <text x="4382" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Resume Bullet Improver</text>
+        <g transform="translate(4358,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z" /></g></g>
+        <text x="4382" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Cover Letter Writer</text>
+        <g transform="translate(4358,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g></g>
+        <text x="4382" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">STAR Story Builder</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M4728 42 Q4728 26 4742 26 L4824 26 Q4836 26 4842 40 L4846 48 L4728 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="4744" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="4728" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="4729" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="4766" cy="82" r="18" fill="#D97757"/>
+        <text x="4766" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">01</text>
+        <rect x="5032" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(5042,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="7" x="3" y="3" rx="1" />
+  <rect width="9" height="7" x="3" y="14" rx="1" />
+  <rect width="5" height="7" x="16" y="14" rx="1" /></g></g>
+        <!-- Title + count -->
+        <text x="4750" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Website Design</text>
+        <rect x="5004" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="5040" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="4750" y1="139" x2="5074" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(4750,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M9 21V9" /></g></g>
+        <text x="4774" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Landing Page Planner</text>
+        <g transform="translate(4750,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></g></g>
+        <text x="4774" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Navigation Architect</text>
+        <g transform="translate(4750,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></g></g>
+        <text x="4774" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Color Palette Pairer</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M5120 42 Q5120 26 5134 26 L5216 26 Q5228 26 5234 40 L5238 48 L5120 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="5136" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="5120" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="5121" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="5158" cy="82" r="18" fill="#D97757"/>
+        <text x="5158" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">02</text>
+        <rect x="5424" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(5434,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" /></g></g>
+        <!-- Title + count -->
+        <text x="5142" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Excel &amp; Sheets</text>
+        <rect x="5396" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="5432" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">8 skills</text>
+        <line x1="5142" y1="139" x2="5466" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(5142,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 13h2" />
+  <path d="M14 13h2" />
+  <path d="M8 17h2" />
+  <path d="M14 17h2" /></g></g>
+        <text x="5166" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Formula Builder</text>
+        <g transform="translate(5142,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-9" />
+  <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
+  <path d="M14.12 3.88 16 2" />
+  <path d="M21 21a4 4 0 0 0-3.81-4" />
+  <path d="M21 5a4 4 0 0 1-3.55 3.97" />
+  <path d="M22 13h-4" />
+  <path d="M3 21a4 4 0 0 1 3.81-4" />
+  <path d="M3 5a4 4 0 0 0 3.55 3.97" />
+  <path d="M6 13H2" />
+  <path d="m8 2 1.88 1.88" />
+  <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" /></g></g>
+        <text x="5166" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Formula Error Debugger</text>
+        <g transform="translate(5142,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m16 22-1-4" />
+  <path d="M19 14a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2h-3a1 1 0 0 1-1-1V4a2 2 0 0 0-4 0v5a1 1 0 0 1-1 1H6a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" />
+  <path d="M19 14H5l-1.973 6.767A1 1 0 0 0 4 22h16a1 1 0 0 0 .973-1.233z" />
+  <path d="m8 22 1-4" /></g></g>
+        <text x="5166" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Messy Table Cleaner</text>
+      </g>
+      <g>
+        <!-- Folder tab -->
+        <path d="M5512 42 Q5512 26 5526 26 L5608 26 Q5620 26 5626 40 L5630 48 L5512 48 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="5528" y="35" width="32" height="4" rx="2" fill="#D97757"/>
+        <!-- Main folder body -->
+        <rect x="5512" y="46" width="368" height="204" rx="18" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+        <rect x="5513" y="45" width="116" height="6" fill="#F0EEE6"/>
+        <!-- Badge + icon -->
+        <circle cx="5550" cy="82" r="18" fill="#D97757"/>
+        <text x="5550" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#141413">03</text>
+        <rect x="5816" y="62" width="44" height="44" rx="13" fill="#FAF9F5" stroke="#E3E0D6" stroke-width="1.5"/>
+        <g transform="translate(5826,72) scale(1.0)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></g></g>
+        <!-- Title + count -->
+        <text x="5534" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#141413">Writing</text>
+        <rect x="5788" y="108" width="72" height="24" rx="12" fill="#7A8B6F" fill-opacity="0.22"/>
+        <text x="5824" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141413">10 skills</text>
+        <line x1="5534" y1="139" x2="5858" y2="139" stroke="#E3E0D6" stroke-width="1.5"/>
+        
+        <g transform="translate(5534,145) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <rect x="3" y="4" width="6" height="6" rx="1" /></g></g>
+        <text x="5558" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Meeting Notes to Actions</text>
+        <g transform="translate(5534,173) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16" />
+  <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" />
+  <path d="M9 20h6" /></g></g>
+        <text x="5558" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Plain English Rewriter</text>
+        <g transform="translate(5534,201) scale(0.68)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></g></g>
+        <text x="5558" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#141413">Blog Outline Builder</text>
+      </g>
+      </g>
+      <rect x="16" y="14" width="20" height="244" fill="url(#edgeL)"/>
+      <rect x="1164" y="14" width="20" height="244" fill="url(#edgeR)"/>
+    </g>
+    <circle class="d0" cx="501.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d1" cx="519.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d2" cx="537.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d3" cx="555.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d4" cx="573.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d5" cx="591.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d6" cx="609.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d7" cx="627.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d8" cx="645.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d9" cx="663.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d10" cx="681.0" cy="270" r="4" fill="#D8D4C8"/><circle class="d11" cx="699.0" cy="270" r="4" fill="#D8D4C8"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="22" fill="none" stroke="#E3E0D6" stroke-width="1.5"/>
+</svg>

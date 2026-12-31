@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="../../assets/categories/online-shops.png" alt="Online Shops: 8 Claude Skills in AI Skills by Job" width="100%">
+  <picture>
+    <source srcset="../../assets/categories/online-shops-animated.svg" type="image/svg+xml">
+    <img src="../../assets/categories/online-shops.png" alt="Online Shops: 8 Claude Skills in AI Skills by Job" width="100%">
+  </picture>
 </p>
 
 # Online Shops

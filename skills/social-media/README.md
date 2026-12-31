@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="../../assets/categories/social-media.png" alt="Social Media: 10 Claude Skills in AI Skills by Job" width="100%">
+  <picture>
+    <source srcset="../../assets/categories/social-media-animated.svg" type="image/svg+xml">
+    <img src="../../assets/categories/social-media.png" alt="Social Media: 10 Claude Skills in AI Skills by Job" width="100%">
+  </picture>
 </p>
 
 # Social Media

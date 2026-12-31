@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="../../assets/categories/excel-and-sheets.png" alt="Excel & Sheets: 8 Claude Skills in AI Skills by Job" width="100%">
+  <picture>
+    <source srcset="../../assets/categories/excel-and-sheets-animated.svg" type="image/svg+xml">
+    <img src="../../assets/categories/excel-and-sheets.png" alt="Excel & Sheets: 8 Claude Skills in AI Skills by Job" width="100%">
+  </picture>
 </p>
 
 # Excel & Sheets

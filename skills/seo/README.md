@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="../../assets/categories/seo.png" alt="SEO: 8 Claude Skills in AI Skills by Job" width="100%">
+  <picture>
+    <source srcset="../../assets/categories/seo-animated.svg" type="image/svg+xml">
+    <img src="../../assets/categories/seo.png" alt="SEO: 8 Claude Skills in AI Skills by Job" width="100%">
+  </picture>
 </p>
 
 # SEO

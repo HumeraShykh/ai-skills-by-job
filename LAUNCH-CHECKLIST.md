@@ -11,6 +11,7 @@ Use this checklist after you create and push the `ai-skills-by-job` repository t
   `ai-skills`, `claude-skills`, `prompt-engineering`, `chatgpt-prompts`, `ai-agents`, `freelancing`, `marketing`, `seo`, `productivity`, `small-business`
 - **Social Preview Image:** Go to **Settings > General > Social preview > Edit > Upload an image** and upload `assets/banner.png` (`1280×640`).
 - **LinkedIn Image:** Attach `assets/overview.png` (`1080×1350`, portrait) to the LinkedIn launch posts. It shows all 12 roles and example skills on one playbook-style card grid.
+- **GitHub Pages (Live Showcase):** Enable GitHub Pages from `/docs` after pushing (Settings > Pages, Source: Deploy from a branch, branch `main`, folder `/docs`, click Save — see [GitHub Pages docs](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)).
 - **Demo GIF:** `assets/demo.gif` is embedded in the README under "Start Here in 60 Seconds". It can also be attached to launch posts as a short animated preview.
 - **Category Headers:** Each category folder has its own `README.md` with a header image from `assets/categories/`. No extra GitHub setting is needed.
 - **Pin on Profile:** Open your GitHub profile page, click **Customize your pins**, and pin `ai-skills-by-job` so visitors see it immediately.

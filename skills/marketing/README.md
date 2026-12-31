@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="../../assets/categories/marketing.png" alt="Marketing: 10 Claude Skills in AI Skills by Job" width="100%">
+  <picture>
+    <source srcset="../../assets/categories/marketing-animated.svg" type="image/svg+xml">
+    <img src="../../assets/categories/marketing.png" alt="Marketing: 10 Claude Skills in AI Skills by Job" width="100%">
+  </picture>
 </p>
 
 # Marketing

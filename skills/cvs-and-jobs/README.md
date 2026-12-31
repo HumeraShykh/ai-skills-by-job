@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="../../assets/categories/cvs-and-jobs.png" alt="CVs & Jobs: 8 Claude Skills in AI Skills by Job" width="100%">
+  <picture>
+    <source srcset="../../assets/categories/cvs-and-jobs-animated.svg" type="image/svg+xml">
+    <img src="../../assets/categories/cvs-and-jobs.png" alt="CVs & Jobs: 8 Claude Skills in AI Skills by Job" width="100%">
+  </picture>
 </p>
 
 # CVs & Jobs

@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="AI Skills by Job: 100 original Claude Skills, organised by role. Free to use." width="100%">
+  <picture>
+    <source srcset="assets/banner-animated.svg" type="image/svg+xml">
+    <img src="assets/banner.png" alt="AI Skills by Job: 100 original Claude Skills, organised by role. Free to use." width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -12,6 +15,7 @@
   <img src="https://img.shields.io/badge/Skills-100-D97757?labelColor=141413" alt="Skills: 100">
   <img src="https://img.shields.io/badge/Categories-12-D97757?labelColor=141413" alt="Categories: 12">
   <img src="https://img.shields.io/badge/PRs-welcome-D97757?labelColor=141413" alt="PRs: welcome">
+  <a href="https://humerashykh.github.io/ai-skills-by-job/"><img src="https://img.shields.io/badge/Live_Site-Browse_Skills-D97757?style=flat-square&labelColor=141413" alt="Live Site: Browse Skills"></a>
 </p>
 
 A practical, open-source library of ready-to-use AI Agent Skills in the Claude Skills format, built for freelancers, marketers, small-business owners, online shop owners, students and job seekers. Each skill is a folder with clear instructions (`SKILL.md`) and a complete worked example (`example.md`).
@@ -27,6 +31,10 @@ A practical, open-source library of ready-to-use AI Agent Skills in the Claude S
 3. **Any other AI (ChatGPT, Gemini and others):** Open the skill's `SKILL.md`, copy the full contents, and paste them at the start of a new chat.
 
 ## Browse by Role
+
+<p align="center">
+  <img src="assets/categories-carousel.svg" alt="Animated horizontal carousel cycling through all 12 job categories in AI Skills by Job" width="100%">
+</p>
 
 <table>
  <tr>

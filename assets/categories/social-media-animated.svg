@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Social Media — 10 original Claude Skills">
+  <defs>
+    <clipPath id="hClip"><rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="24"/></clipPath>
+    <pattern id="hDots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.4" fill="#E6E2D6"/>
+    </pattern>
+    <linearGradient id="hDotFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="hDotMask"><rect width="1200" height="400" fill="url(#hDotFade)"/></mask>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#141413" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <style>
+    .leftIn { animation: leftFade 0.7s cubic-bezier(.22,1,.36,1) both; }
+    .iconDraw * {
+      stroke-dasharray: 80;
+      stroke-dashoffset: 80;
+      animation: drawIcon 1.1s ease-out 0.15s forwards;
+    }
+    .sideCard {
+      animation: cardLift 0.8s cubic-bezier(.22,1,.36,1) 0.25s both, cardFloat 6s ease-in-out 1.2s infinite;
+    }
+    @keyframes leftFade {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes drawIcon {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes cardLift {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cardFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .leftIn, .sideCard { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .iconDraw * { animation: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <g clip-path="url(#hClip)">
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="24" fill="#FAF9F5"/>
+    <rect width="1200" height="400" fill="url(#hDots)" mask="url(#hDotMask)"/>
+
+    <g class="leftIn">
+      <!-- Breadcrumb -->
+      <circle cx="85" cy="76" r="21" fill="#D97757"/>
+      <text x="85" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#141413">07</text>
+      <text x="120" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.8" fill="#5E5D59">AI SKILLS BY JOB  /  ROLE 07</text>
+
+      <!-- Icon box + Title -->
+      <rect x="64" y="124" width="84" height="84" rx="22" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g class="iconDraw" transform="translate(83,143) scale(1.9167)"><g fill="none" stroke="#B85C3E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3" />
+  <circle cx="6" cy="12" r="3" />
+  <circle cx="18" cy="19" r="3" />
+  <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+  <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></g></g>
+      <g transform="translate(170,190)" fill="#141413"><path d="M689 -24Q491 -24 352.0 36.5Q213 97 140.0 212.5Q67 328 67 492H410Q412 421 447.0 370.0Q482 319 544.5 292.0Q607 265 692 265Q769 265 825.5 285.0Q882 305 913.5 341.5Q945 378 945 427Q945 469 918.5 500.5Q892 532 835.5 555.5Q779 579 689 598L536 629Q318 674 207.0 780.5Q96 887 96 1050Q96 1189 169.5 1293.0Q243 1397 375.0 1455.5Q507 1514 682 1514Q861 1514 990.0 1455.5Q1119 1397 1190.5 1288.0Q1262 1179 1267 1026H934Q927 1119 860.5 1172.0Q794 1225 687 1225Q620 1225 567.5 1205.0Q515 1185 485.5 1149.5Q456 1114 456 1067Q456 1026 481.0 996.5Q506 967 559.0 945.0Q612 923 697 906L828 880Q952 855 1041.5 817.5Q1131 780 1188.5 728.0Q1246 676 1273.5 607.5Q1301 539 1301 453Q1301 303 1228.0 196.5Q1155 90 1018.0 33.0Q881 -24 689 -24Z" transform="translate(0.00,0) scale(0.032227,-0.032227)"/>
+<path d="M608 -24Q443 -24 317.5 44.0Q192 112 122.0 236.0Q52 360 52 528Q52 695 122.0 819.0Q192 943 317.5 1011.5Q443 1080 608 1080Q774 1080 898.5 1011.5Q1023 943 1093.0 819.0Q1163 695 1163 528Q1163 360 1093.0 236.0Q1023 112 898.5 44.0Q774 -24 608 -24ZM608 250Q668 250 714.5 282.5Q761 315 788.0 377.0Q815 439 815 528Q815 617 788.0 679.0Q761 741 714.5 773.5Q668 806 608 806Q548 806 501.0 773.5Q454 741 427.5 679.0Q401 617 401 528Q401 439 427.5 377.0Q454 315 501.0 282.5Q548 250 608 250Z" transform="translate(41.97,0) scale(0.032227,-0.032227)"/>
+<path d="M598 -24Q435 -24 312.0 45.5Q189 115 120.5 239.0Q52 363 52 528Q52 692 120.5 816.5Q189 941 312.0 1010.5Q435 1080 598 1080Q708 1080 800.5 1048.0Q893 1016 961.5 957.5Q1030 899 1070.0 818.5Q1110 738 1116 641H784Q780 678 766.0 709.0Q752 740 728.5 762.0Q705 784 674.0 795.5Q643 807 605 807Q541 807 495.0 773.5Q449 740 425.0 677.0Q401 614 401 528Q401 442 425.0 379.0Q449 316 495.0 282.5Q541 249 605 249Q643 249 674.0 260.5Q705 272 727.5 294.5Q750 317 764.0 348.5Q778 380 783 418H1116Q1113 321 1074.0 240.5Q1035 160 966.0 100.5Q897 41 803.5 8.5Q710 -24 598 -24Z" transform="translate(79.02,0) scale(0.032227,-0.032227)"/>
+<path d="M96 0V1056H440V0ZM267 1159Q184 1159 131.0 1208.0Q78 1257 78 1333Q78 1409 131.0 1457.5Q184 1506 267 1506Q350 1506 403.5 1457.5Q457 1409 457 1333Q457 1257 403.5 1208.0Q350 1159 267 1159Z" transform="translate(114.42,0) scale(0.032227,-0.032227)"/>
+<path d="M419 -18Q313 -18 231.5 16.5Q150 51 103.5 120.5Q57 190 57 295Q57 384 89.0 444.5Q121 505 177.5 543.0Q234 581 308.5 600.5Q383 620 467 627Q561 635 618.0 644.5Q675 654 700.0 671.5Q725 689 725 721V726Q725 758 707.0 781.5Q689 805 656.0 818.5Q623 832 578 832Q530 832 495.0 817.5Q460 803 440.0 776.5Q420 750 416 714H96Q104 829 163.0 910.5Q222 992 329.5 1035.5Q437 1079 590 1079Q705 1079 793.5 1054.5Q882 1030 943.0 982.5Q1004 935 1035.0 866.5Q1066 798 1066 711V0H730V148H726Q694 91 651.0 54.5Q608 18 551.0 0.0Q494 -18 419 -18ZM524 207Q581 207 627.5 229.0Q674 251 701.0 289.5Q728 328 728 380V476Q714 470 695.0 464.0Q676 458 652.5 453.0Q629 448 601.0 443.0Q573 438 541 432Q495 425 459.5 410.0Q424 395 403.5 370.5Q383 346 383 311Q383 278 401.0 255.0Q419 232 450.5 219.5Q482 207 524 207Z" transform="translate(129.58,0) scale(0.032227,-0.032227)"/>
+<path d="M440 1490V0H96V1490Z" transform="translate(164.91,0) scale(0.032227,-0.032227)"/>
+<path d="M96 0V1490H628L820 905Q836 852 858.0 775.0Q880 698 903.0 613.5Q926 529 946.0 452.0Q966 375 978 323H887Q899 375 918.5 452.0Q938 529 961.0 613.5Q984 698 1005.5 775.0Q1027 852 1042 905L1232 1490H1765V0H1412V645Q1412 695 1414.0 770.0Q1416 845 1418.5 932.0Q1421 1019 1423.5 1108.0Q1426 1197 1426 1276H1468Q1446 1193 1421.0 1103.0Q1396 1013 1372.5 926.5Q1349 840 1328.0 767.5Q1307 695 1291 645L1077 0H786L568 645Q553 695 531.0 767.5Q509 840 485.0 926.5Q461 1013 435.5 1103.0Q410 1193 387 1276H435Q436 1197 438.0 1108.0Q440 1019 442.5 932.0Q445 845 447.0 770.0Q449 695 449 645V0Z" transform="translate(191.14,0) scale(0.032227,-0.032227)"/>
+<path d="M596 -24Q434 -24 311.5 46.5Q189 117 120.5 242.0Q52 367 52 528Q52 689 120.5 814.0Q189 939 310.0 1009.5Q431 1080 587 1080Q706 1080 804.0 1040.5Q902 1001 973.5 928.0Q1045 855 1084.0 755.5Q1123 656 1123 536V443H164V649H962L804 607Q804 675 779.0 724.0Q754 773 707.5 799.5Q661 826 596 826Q531 826 484.5 799.5Q438 773 412.5 724.0Q387 675 387 607V455Q387 385 413.5 332.5Q440 280 489.5 252.0Q539 224 608 224Q659 224 699.0 238.0Q739 252 766.0 278.0Q793 304 806 338H1115Q1096 232 1023.0 150.5Q950 69 839.5 22.5Q729 -24 596 -24Z" transform="translate(249.01,0) scale(0.032227,-0.032227)"/>
+<path d="M509 -23Q371 -23 268.0 45.5Q165 114 108.5 238.5Q52 363 52 530Q52 692 110.0 816.0Q168 940 270.0 1009.5Q372 1079 506 1079Q575 1079 631.0 1061.0Q687 1043 731.5 1006.5Q776 970 809 914H810V1490H1155V0H814V163H813Q786 101 741.0 59.5Q696 18 637.0 -2.5Q578 -23 509 -23ZM605 252Q671 252 720.0 286.5Q769 321 796.5 383.0Q824 445 824 530Q824 614 796.5 675.5Q769 737 720.0 771.0Q671 805 605 805Q543 805 496.5 772.0Q450 739 425.5 677.5Q401 616 401 530Q401 443 425.5 381.0Q450 319 496.5 285.5Q543 252 605 252Z" transform="translate(284.63,0) scale(0.032227,-0.032227)"/>
+<path d="M96 0V1056H440V0ZM267 1159Q184 1159 131.0 1208.0Q78 1257 78 1333Q78 1409 131.0 1457.5Q184 1506 267 1506Q350 1506 403.5 1457.5Q457 1409 457 1333Q457 1257 403.5 1208.0Q350 1159 267 1159Z" transform="translate(322.83,0) scale(0.032227,-0.032227)"/>
+<path d="M419 -18Q313 -18 231.5 16.5Q150 51 103.5 120.5Q57 190 57 295Q57 384 89.0 444.5Q121 505 177.5 543.0Q234 581 308.5 600.5Q383 620 467 627Q561 635 618.0 644.5Q675 654 700.0 671.5Q725 689 725 721V726Q725 758 707.0 781.5Q689 805 656.0 818.5Q623 832 578 832Q530 832 495.0 817.5Q460 803 440.0 776.5Q420 750 416 714H96Q104 829 163.0 910.5Q222 992 329.5 1035.5Q437 1079 590 1079Q705 1079 793.5 1054.5Q882 1030 943.0 982.5Q1004 935 1035.0 866.5Q1066 798 1066 711V0H730V148H726Q694 91 651.0 54.5Q608 18 551.0 0.0Q494 -18 419 -18ZM524 207Q581 207 627.5 229.0Q674 251 701.0 289.5Q728 328 728 380V476Q714 470 695.0 464.0Q676 458 652.5 453.0Q629 448 601.0 443.0Q573 438 541 432Q495 425 459.5 410.0Q424 395 403.5 370.5Q383 346 383 311Q383 278 401.0 255.0Q419 232 450.5 219.5Q482 207 524 207Z" transform="translate(338.00,0) scale(0.032227,-0.032227)"/></g>
+
+      <!-- Blurb -->
+      <text x="64" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#5E5D59">LinkedIn posts, short video scripts, carousels,</text><text x="64" y="283" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#5E5D59">threads and content calendars.</text>
+
+      <!-- Pills -->
+      <rect x="64.0" y="314" width="116.4" height="34" rx="17" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/><text x="122.2" y="336.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413">10 skills</text><rect x="190.4" y="314" width="202.8" height="34" rx="17" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/><text x="291.8" y="336.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413">10 worked examples</text><rect x="403.2" y="314" width="231.6" height="34" rx="17" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/><text x="519.0" y="336.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413">SKILL.md + example.md</text>
+    </g>
+
+    <!-- Right folder card -->
+    <g class="sideCard" filter="url(#cardShadow)">
+      <path d="M786 74 Q786 56 800 56 L888 56 Q900 56 906 70 L910 80 L786 80 Z" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <rect x="802" y="67" width="40" height="5" rx="2.5" fill="#D97757"/>
+      <rect x="786" y="78" width="350" height="266" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <rect x="787" y="77" width="122" height="6" fill="#F0EEE6"/>
+      <text x="812" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3" fill="#5E5D59">INSIDE THIS FOLDER</text>
+      
+      <g transform="translate(812,135) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14a2 2 0 0 0 2-2V8h-2" />
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+  <path d="M8 14a2 2 0 0 0 2-2V8H8" /></g></g>
+      <text x="842" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">LinkedIn Story Posts</text>
+      <g transform="translate(812,169) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+  <rect x="2" y="6" width="14" height="12" rx="2" /></g></g>
+      <text x="842" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Short Video Scripts</text>
+      <g transform="translate(812,203) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M9 3v18" />
+  <path d="M15 3v18" /></g></g>
+      <text x="842" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Carousel Outliner</text>
+      <g transform="translate(812,237) scale(0.8)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M8 13h.01" />
+  <path d="M12 13h.01" />
+  <path d="M16 13h.01" />
+  <path d="M8 17h.01" />
+  <path d="M12 17h.01" />
+  <path d="M16 17h.01" /></g></g>
+      <text x="842" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#141413">Monthly Content Calendar</text>
+      <line x1="812" y1="292" x2="1110" y2="292" stroke="#E3E0D6" stroke-width="1.5"/>
+      <text x="812" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#5E5D59">and 6 more skills</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="24" fill="none" stroke="#E3E0D6" stroke-width="1.5"/>
+</svg>

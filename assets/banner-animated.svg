@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="AI Skills by Job — 100 original Claude Skills across 12 roles">
+  <defs>
+    <clipPath id="cardClip"><rect x="0.75" y="0.75" width="1278.5" height="638.5" rx="28"/></clipPath>
+    <pattern id="dotPat" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.5" fill="#E6E2D6"/>
+    </pattern>
+    <linearGradient id="dotFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0.55"/>
+    </linearGradient>
+    <mask id="dotMask"><rect width="1280" height="640" fill="url(#dotFade)"/></mask>
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#FAF9F5" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .eyebrow { animation: fadeUp 12s cubic-bezier(.22,1,.36,1) 0s infinite both; }
+    .titleMain { animation: fadeUp 12s cubic-bezier(.22,1,.36,1) 0.12s infinite both; }
+    .titleAccentStroke path {
+      fill: none;
+      stroke: #B85C3E;
+      stroke-width: 2.8;
+      vector-effect: non-scaling-stroke;
+      stroke-dasharray: 600;
+      stroke-dashoffset: 600;
+      animation: drawAccent 12s ease-out 0.35s infinite both;
+    }
+    .titleAccentFill {
+      fill: #B85C3E;
+      animation: fillAccent 12s ease-out 0.35s infinite both;
+    }
+    .sub { animation: fadeUp 12s cubic-bezier(.22,1,.36,1) 0.65s infinite both; }
+    .rule { transform-origin: 640px 350px; animation: ruleIn 12s cubic-bezier(.22,1,.36,1) 0.80s infinite both; }
+    .shimmer { animation: shimmerSweep 6s ease-in-out 3.2s infinite; }
+    .ch0 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 0.95s infinite both; } .ch1 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.03s infinite both; } .ch2 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.11s infinite both; } .ch3 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.19s infinite both; } .ch4 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.27s infinite both; } .ch5 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.35s infinite both; } .ch6 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.43s infinite both; } .ch7 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.51s infinite both; } .ch8 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.59s infinite both; } .ch9 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.67s infinite both; } .ch10 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.75s infinite both; } .ch11 { animation: chipPop 12s cubic-bezier(.22,1,.36,1) 1.83s infinite both; }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(18px); }
+      6%, 92% { opacity: 1; transform: translateY(0); }
+      97%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes drawAccent {
+      0% { stroke-dashoffset: 600; opacity: 0; }
+      1% { opacity: 1; }
+      8% { stroke-dashoffset: 0; opacity: 1; }
+      12%, 92% { stroke-dashoffset: 0; opacity: 0; }
+      100% { stroke-dashoffset: 600; opacity: 0; }
+    }
+    @keyframes fillAccent {
+      0%, 5% { opacity: 0; }
+      11%, 92% { opacity: 1; }
+      97%, 100% { opacity: 0; }
+    }
+    @keyframes ruleIn {
+      0% { opacity: 0; transform: scaleX(0); }
+      6%, 92% { opacity: 1; transform: scaleX(1); }
+      97%, 100% { opacity: 0; transform: scaleX(0); }
+    }
+    @keyframes chipPop {
+      0% { opacity: 0; transform: translateY(14px) scale(0.88); }
+      4.5% { opacity: 1; transform: translateY(-2px) scale(1.03); }
+      7%, 90% { opacity: 1; transform: translateY(0) scale(1); }
+      96%, 100% { opacity: 0; transform: translateY(6px) scale(0.96); }
+    }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-520px); opacity: 0; }
+      8% { opacity: 1; }
+      32% { transform: translateX(1520px); opacity: 0; }
+      100% { transform: translateX(1520px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .eyebrow, .titleMain, .titleAccentFill, .sub, .rule, .chip { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .titleAccentStroke, .shimmer { animation: none !important; opacity: 0 !important; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0.75" y="0.75" width="1278.5" height="638.5" rx="28" fill="#FAF9F5"/>
+    <rect width="1280" height="640" fill="url(#dotPat)" mask="url(#dotMask)"/>
+
+    <!-- Eyebrow pill -->
+    <g class="eyebrow">
+      <rect x="284" y="58" width="712" height="46" rx="23" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <circle cx="314" cy="81" r="5.5" fill="#D97757"/>
+      <text x="652" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="1.2" fill="#5E5D59">CLAUDE SKILLS FORMAT  ·  12 ROLES  ·  100 WORKED EXAMPLES</text>
+    </g>
+
+    <!-- Main title -->
+    <g class="titleMain">
+      <g transform="translate(261.5,248.0)" fill="#141413">
+        <path d="M5 0 517 1490H991L1506 0H1104L902 655Q853 819 805.0 986.0Q757 1153 707 1348H804Q752 1153 703.5 986.0Q655 819 604 655L396 0ZM356 287V568H1155V287Z" transform="translate(0.00,0) scale(0.054688,-0.054688)"/>
+<path d="M456 1490V0H96V1490Z" transform="translate(79.05,0) scale(0.054688,-0.054688)"/>
+<path d="M689 -24Q491 -24 352.0 36.5Q213 97 140.0 212.5Q67 328 67 492H410Q412 421 447.0 370.0Q482 319 544.5 292.0Q607 265 692 265Q769 265 825.5 285.0Q882 305 913.5 341.5Q945 378 945 427Q945 469 918.5 500.5Q892 532 835.5 555.5Q779 579 689 598L536 629Q318 674 207.0 780.5Q96 887 96 1050Q96 1189 169.5 1293.0Q243 1397 375.0 1455.5Q507 1514 682 1514Q861 1514 990.0 1455.5Q1119 1397 1190.5 1288.0Q1262 1179 1267 1026H934Q927 1119 860.5 1172.0Q794 1225 687 1225Q620 1225 567.5 1205.0Q515 1185 485.5 1149.5Q456 1114 456 1067Q456 1026 481.0 996.5Q506 967 559.0 945.0Q612 923 697 906L828 880Q952 855 1041.5 817.5Q1131 780 1188.5 728.0Q1246 676 1273.5 607.5Q1301 539 1301 453Q1301 303 1228.0 196.5Q1155 90 1018.0 33.0Q881 -24 689 -24Z" transform="translate(124.44,0) scale(0.054688,-0.054688)"/>
+<path d="M406 274V681H444L765 1056H1162L698 512H609ZM96 0V1490H440V0ZM782 0 487 436 712 677 1179 0Z" transform="translate(195.66,0) scale(0.054688,-0.054688)"/>
+<path d="M96 0V1056H440V0ZM267 1159Q184 1159 131.0 1208.0Q78 1257 78 1333Q78 1409 131.0 1457.5Q184 1506 267 1506Q350 1506 403.5 1457.5Q457 1409 457 1333Q457 1257 403.5 1208.0Q350 1159 267 1159Z" transform="translate(255.68,0) scale(0.054688,-0.054688)"/>
+<path d="M440 1490V0H96V1490Z" transform="translate(281.41,0) scale(0.054688,-0.054688)"/>
+<path d="M440 1490V0H96V1490Z" transform="translate(307.14,0) scale(0.054688,-0.054688)"/>
+<path d="M562 -26Q416 -26 303.0 18.0Q190 62 123.0 144.0Q56 226 46 338H385Q393 280 437.5 245.5Q482 211 557 211Q628 211 668.0 236.0Q708 261 708 301Q708 336 675.5 357.5Q643 379 580 390L389 424Q233 452 151.5 531.0Q70 610 70 735Q70 839 126.5 916.0Q183 993 289.5 1035.5Q396 1078 543 1078Q691 1078 799.0 1033.5Q907 989 967.5 907.5Q1028 826 1031 713H714Q713 769 668.5 805.5Q624 842 555 842Q488 842 450.5 816.0Q413 790 413 751Q413 718 443.0 696.0Q473 674 527 664L739 625Q903 595 980.5 525.0Q1058 455 1058 337Q1058 229 995.5 147.0Q933 65 821.5 19.5Q710 -26 562 -26Z" transform="translate(332.87,0) scale(0.054688,-0.054688)"/>
+      </g>
+    </g>
+    <!-- Accent "by Job" draw-in stroke + fill -->
+    <g class="titleAccentStroke" transform="translate(682.6,248.0)">
+      <path d="M742 -23Q672 -23 613.5 -2.5Q555 18 510.0 59.5Q465 101 438 163H436V0H96V1490H440V914H442Q476 970 520.0 1006.5Q564 1043 620.5 1061.0Q677 1079 745 1079Q879 1079 981.0 1009.5Q1083 940 1140.5 816.0Q1198 692 1198 530Q1198 363 1141.5 238.5Q1085 114 983.0 45.5Q881 -23 742 -23ZM645 252Q709 252 755.0 285.5Q801 319 825.5 381.0Q850 443 850 530Q850 616 825.5 677.5Q801 739 755.0 772.0Q709 805 645 805Q581 805 531.5 771.0Q482 737 454.0 675.5Q426 614 426 530Q426 445 454.0 383.0Q482 321 531.5 286.5Q581 252 645 252Z" transform="translate(0.00,0) scale(0.054688,-0.054688)"/>
+<path d="M129 -418V-151H275Q311 -151 332.0 -141.0Q353 -131 366.5 -108.0Q380 -85 392 -46L410 2L4 1056H364L520 570Q552 470 580.0 369.5Q608 269 635 168H537Q563 269 590.5 370.0Q618 471 650 570L809 1056H1165L710 -149Q674 -244 626.5 -303.5Q579 -363 514.0 -390.5Q449 -418 360 -418Q304 -418 244.5 -418.0Q185 -418 129 -418Z" transform="translate(64.83,0) scale(0.054688,-0.054688)"/>
+<path d="M559 -23Q319 -23 185.5 102.5Q52 228 52 462V571H387V459Q387 371 431.0 324.0Q475 277 554 277Q632 277 676.0 324.0Q720 371 720 459V1490H1080V453Q1080 224 943.0 100.5Q806 -23 559 -23Z" transform="translate(144.01,0) scale(0.054688,-0.054688)"/>
+<path d="M608 -24Q443 -24 317.5 44.0Q192 112 122.0 236.0Q52 360 52 528Q52 695 122.0 819.0Q192 943 317.5 1011.5Q443 1080 608 1080Q774 1080 898.5 1011.5Q1023 943 1093.0 819.0Q1163 695 1163 528Q1163 360 1093.0 236.0Q1023 112 898.5 44.0Q774 -24 608 -24ZM608 250Q668 250 714.5 282.5Q761 315 788.0 377.0Q815 439 815 528Q815 617 788.0 679.0Q761 741 714.5 773.5Q668 806 608 806Q548 806 501.0 773.5Q454 741 427.5 679.0Q401 617 401 528Q401 439 427.5 377.0Q454 315 501.0 282.5Q548 250 608 250Z" transform="translate(204.63,0) scale(0.054688,-0.054688)"/>
+<path d="M742 -23Q672 -23 613.5 -2.5Q555 18 510.0 59.5Q465 101 438 163H436V0H96V1490H440V914H442Q476 970 520.0 1006.5Q564 1043 620.5 1061.0Q677 1079 745 1079Q879 1079 981.0 1009.5Q1083 940 1140.5 816.0Q1198 692 1198 530Q1198 363 1141.5 238.5Q1085 114 983.0 45.5Q881 -23 742 -23ZM645 252Q709 252 755.0 285.5Q801 319 825.5 381.0Q850 443 850 530Q850 616 825.5 677.5Q801 739 755.0 772.0Q709 805 645 805Q581 805 531.5 771.0Q482 737 454.0 675.5Q426 614 426 530Q426 445 454.0 383.0Q482 321 531.5 286.5Q581 252 645 252Z" transform="translate(267.49,0) scale(0.054688,-0.054688)"/>
+    </g>
+    <g class="titleAccentFill" transform="translate(682.6,248.0)">
+      <path d="M742 -23Q672 -23 613.5 -2.5Q555 18 510.0 59.5Q465 101 438 163H436V0H96V1490H440V914H442Q476 970 520.0 1006.5Q564 1043 620.5 1061.0Q677 1079 745 1079Q879 1079 981.0 1009.5Q1083 940 1140.5 816.0Q1198 692 1198 530Q1198 363 1141.5 238.5Q1085 114 983.0 45.5Q881 -23 742 -23ZM645 252Q709 252 755.0 285.5Q801 319 825.5 381.0Q850 443 850 530Q850 616 825.5 677.5Q801 739 755.0 772.0Q709 805 645 805Q581 805 531.5 771.0Q482 737 454.0 675.5Q426 614 426 530Q426 445 454.0 383.0Q482 321 531.5 286.5Q581 252 645 252Z" transform="translate(0.00,0) scale(0.054688,-0.054688)"/>
+<path d="M129 -418V-151H275Q311 -151 332.0 -141.0Q353 -131 366.5 -108.0Q380 -85 392 -46L410 2L4 1056H364L520 570Q552 470 580.0 369.5Q608 269 635 168H537Q563 269 590.5 370.0Q618 471 650 570L809 1056H1165L710 -149Q674 -244 626.5 -303.5Q579 -363 514.0 -390.5Q449 -418 360 -418Q304 -418 244.5 -418.0Q185 -418 129 -418Z" transform="translate(64.83,0) scale(0.054688,-0.054688)"/>
+<path d="M559 -23Q319 -23 185.5 102.5Q52 228 52 462V571H387V459Q387 371 431.0 324.0Q475 277 554 277Q632 277 676.0 324.0Q720 371 720 459V1490H1080V453Q1080 224 943.0 100.5Q806 -23 559 -23Z" transform="translate(144.01,0) scale(0.054688,-0.054688)"/>
+<path d="M608 -24Q443 -24 317.5 44.0Q192 112 122.0 236.0Q52 360 52 528Q52 695 122.0 819.0Q192 943 317.5 1011.5Q443 1080 608 1080Q774 1080 898.5 1011.5Q1023 943 1093.0 819.0Q1163 695 1163 528Q1163 360 1093.0 236.0Q1023 112 898.5 44.0Q774 -24 608 -24ZM608 250Q668 250 714.5 282.5Q761 315 788.0 377.0Q815 439 815 528Q815 617 788.0 679.0Q761 741 714.5 773.5Q668 806 608 806Q548 806 501.0 773.5Q454 741 427.5 679.0Q401 617 401 528Q401 439 427.5 377.0Q454 315 501.0 282.5Q548 250 608 250Z" transform="translate(204.63,0) scale(0.054688,-0.054688)"/>
+<path d="M742 -23Q672 -23 613.5 -2.5Q555 18 510.0 59.5Q465 101 438 163H436V0H96V1490H440V914H442Q476 970 520.0 1006.5Q564 1043 620.5 1061.0Q677 1079 745 1079Q879 1079 981.0 1009.5Q1083 940 1140.5 816.0Q1198 692 1198 530Q1198 363 1141.5 238.5Q1085 114 983.0 45.5Q881 -23 742 -23ZM645 252Q709 252 755.0 285.5Q801 319 825.5 381.0Q850 443 850 530Q850 616 825.5 677.5Q801 739 755.0 772.0Q709 805 645 805Q581 805 531.5 771.0Q482 737 454.0 675.5Q426 614 426 530Q426 445 454.0 383.0Q482 321 531.5 286.5Q581 252 645 252Z" transform="translate(267.49,0) scale(0.054688,-0.054688)"/>
+    </g>
+
+    <!-- Subtitle -->
+    <text class="sub" x="640" y="308" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="500" fill="#5E5D59">100 original Claude Skills, organised by role. Free to use.</text>
+
+    <!-- Divider rule -->
+    <rect class="rule" x="598" y="346" width="84" height="6" rx="3" fill="#D97757"/>
+
+    <!-- 12 Category chips -->
+    
+    <g class="chip ch0" style="transform-origin:73.5px 444px">
+      <rect x="37.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(56.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="7" x="3" y="3" rx="1" />
+  <rect width="9" height="7" x="3" y="14" rx="1" />
+  <rect width="5" height="7" x="16" y="14" rx="1" /></g></g>
+      <text x="73.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Website</text><text x="73.5" y="523" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Design</text>
+    </g>
+    <g class="chip ch1" style="transform-origin:176.5px 444px">
+      <rect x="140.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(159.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" /></g></g>
+      <text x="176.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Excel &amp;</text><text x="176.5" y="523" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Sheets</text>
+    </g>
+    <g class="chip ch2" style="transform-origin:279.5px 444px">
+      <rect x="243.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(262.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></g></g>
+      <text x="279.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Writing</text>
+    </g>
+    <g class="chip ch3" style="transform-origin:382.5px 444px">
+      <rect x="346.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(365.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+  <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+  <path d="M8 6v8" /></g></g>
+      <text x="382.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Marketing</text>
+    </g>
+    <g class="chip ch4" style="transform-origin:485.5px 444px">
+      <rect x="449.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(468.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></g></g>
+      <text x="485.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Research</text>
+    </g>
+    <g class="chip ch5" style="transform-origin:588.5px 444px">
+      <rect x="552.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(571.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" /></g></g>
+      <text x="588.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">SEO</text>
+    </g>
+    <g class="chip ch6" style="transform-origin:691.5px 444px">
+      <rect x="655.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(674.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3" />
+  <circle cx="6" cy="12" r="3" />
+  <circle cx="18" cy="19" r="3" />
+  <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+  <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></g></g>
+      <text x="691.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Social Media</text>
+    </g>
+    <g class="chip ch7" style="transform-origin:794.5px 444px">
+      <rect x="758.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(777.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" /></g></g>
+      <text x="794.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Ads</text>
+    </g>
+    <g class="chip ch8" style="transform-origin:897.5px 444px">
+      <rect x="861.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(880.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" /></g></g>
+      <text x="897.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Sales</text>
+    </g>
+    <g class="chip ch9" style="transform-origin:1000.5px 444px">
+      <rect x="964.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(983.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+  <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" />
+  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></g></g>
+      <text x="1000.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Small</text><text x="1000.5" y="523" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Business</text>
+    </g>
+    <g class="chip ch10" style="transform-origin:1103.5px 444px">
+      <rect x="1067.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(1086.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a4 4 0 0 1-8 0" />
+  <path d="M3.103 6.034h17.794" />
+  <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" /></g></g>
+      <text x="1103.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">Online Shops</text>
+    </g>
+    <g class="chip ch11" style="transform-origin:1206.5px 444px">
+      <rect x="1170.5" y="408" width="72" height="72" rx="20" fill="#F0EEE6" stroke="#E3E0D6" stroke-width="1.5"/>
+      <g transform="translate(1189.5,427.0) scale(1.4167)"><g fill="none" stroke="#B85C3E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+  <rect width="20" height="14" x="2" y="6" rx="2" /></g></g>
+      <text x="1206.5" y="504" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#141413">CVs &amp; Jobs</text>
+    </g>
+
+    <!-- Subtle shimmer overlay every 6s -->
+    <rect class="shimmer" x="-320" y="-40" width="320" height="720" fill="url(#shimmerGrad)" transform="skewX(-18)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="638.5" rx="28" fill="none" stroke="#E3E0D6" stroke-width="1.5"/>
+</svg>

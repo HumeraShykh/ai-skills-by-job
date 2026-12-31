@@ -1,31 +1,42 @@
 # Example: Form Friction Reducer
 
 ## Example input
-Purpose: kitchen remodeling quote request for a local contractor. Current required fields: First Name, Last Name, Email, Phone, Street Address, City, Zip Code, Project Budget, Square Footage, Preferred Start Date, How Did You Hear About Us, Detailed Project Description. Team only needs name, contact method, city/zip, and rough scope to schedule a call.
+Form: "Get a quote" on the site of Marlow Plumbing, a two-person plumbing business.
+Current fields, all required: First name, Last name, Email, Phone, Company name, Full address, Postcode, Type of job (dropdown with 14 options),
+Preferred date, How did you hear about us?, Message.
+Most visitors use phones. The team replies by phone or email and books a visit after a short call.
 
 ## Example output
-### Field-by-Field Review
+### Form Goal
+The form only needs enough detail for Marlow Plumbing to call or email back and understand the job before booking a visit. Address details and lead source can wait until that call.
 
-| Current Field | Decision | Reason |
+### Field Decisions
+
+| Field | Decision | Reason |
 | :--- | :--- | :--- |
-| First Name + Last Name | Combine | One "Full Name" field cuts typing on phones. |
-| Email | Keep (Required) | Needed to send call confirmation. |
-| Phone | Make Optional | Some homeowners prefer email first; forcing a phone number causes drop-offs. |
-| Street Address + City + Zip | Simplify | Ask only for "City or ZIP code" to confirm service area. |
-| Project Budget | Make Optional | Dropdown ranges help, but many homeowners do not know costs yet. |
-| Square Footage | Remove | Most people do not know their kitchen square footage offhand; measure on the visit. |
-| Preferred Start Date | Simplify | Replace date picker with a quick dropdown (Next 3 months / 3–6 months / Just planning). |
-| How Did You Hear About Us | Remove | Ask on the phone call instead of slowing down the form. |
-| Detailed Project Description | Keep (Required) | Short 2-line prompt helps the contractor prepare. |
+| First name, Last name | Merge | One "Your name" field is enough to reply |
+| Email | Keep | Needed to reply in writing |
+| Phone | Optional | Useful for a quick call, but email is enough to respond |
+| Company name | Remove | Not needed for household plumbing quotes |
+| Full address | Later | Collected during the follow-up call |
+| Postcode | Keep | Shows whether the job is in the service area |
+| Type of job | Keep | Helps prepare, but shorten to 6 options plus "Other" |
+| Preferred date | Optional | Helpful but not needed to reply |
+| How did you hear about us? | Remove | Marketing detail, not needed for the quote |
+| Message | Keep | Lets people describe the problem in their own words |
 
-### Streamlined Form Layout
-1. **Full Name** (required)
-2. **Email Address** (required)
-3. **City or ZIP Code** (required) — *Helper: So we can confirm we serve your area.*
-4. **What would you like to update?** (required, short text box) — *Helper: Example: new cabinets, countertops, or full layout change.*
-5. **Rough Timeline** (optional dropdown: Within 3 months / 3–6 months / Just exploring)
-6. **Phone Number** (optional) — *Helper: Add if you prefer a quick call or text.*
+### Revised Field List
+1. Your name (text, required)
+2. Email (email, required)
+3. Phone (tel, optional)
+4. Postcode (text, required)
+5. Type of job (dropdown: Leak, Blocked drain, Boiler or heating, Bathroom fitting, Tap or toilet repair, Other; required)
+6. Preferred date (date, optional)
+7. Describe the problem (textarea, required)
 
-### Button & Reassurance Line
-- **Button:** Request My Free Estimate Call
-- **Reassurance:** We reply within one business day. We never share your contact details.
+### Labels, Errors and Button
+- Label: "Postcode" with helper text "So we can check you are in our service area."
+- Error: "Enter your email address so we can reply, for example name@example.com."
+- Error: "Choose the type of job, or pick Other and describe it below."
+- Error: "Add a short description of the problem."
+- Button: "Request a quote", followed by "We reply by email or phone to arrange a visit."

@@ -1,42 +1,49 @@
 ---
 name: color-palette-pairer
-description: "Creates a cohesive website color system with hex codes, usage roles, and readability contrast notes. Use when picking brand colors for a new site or fixing clashing backgrounds and button colors."
+description: "Builds a website color system with hex codes, usage roles, contrast ratios and rules for hover, focus and status states. Use when choosing colors for a new site or rebrand, or when buttons, links or text are hard to read."
 ---
 
 # Color Palette Pairer
 
 ## When to use
-- You are setting up a website template and do not know which colors go where.
-- Your current site has too many bright colors competing for attention.
-- You have one logo color and need matching neutral and accent shades.
+- A new site or rebrand needs a small, consistent color set.
+- Buttons, links or text may be hard to read with low vision.
+- A page uses too many colors and needs a simpler system.
 
 ## Inputs to ask for
-1. Business type and personality (for example: calm, warm, modern, playful, or minimal).
-2. Any existing brand or logo hex color you must keep (optional).
-3. Preference for a light or dark background.
+1. The business type and the feeling the site should give.
+2. Existing brand or logo colors to keep.
+3. Key elements: backgrounds, text, buttons, links, alerts.
+4. Colors to avoid, such as a competitor's color.
 
 ## Steps
-1. Select a 5-color system: page background, subtle surface, primary text, brand primary, and accent/CTA.
-2. Ensure the primary text and button label colors maintain strong visual contrast (aiming for 4.5:1 or higher for normal text).
-3. Assign an exact usage ratio (roughly 60% neutral background, 30% secondary/text, 10% brand/CTA).
-4. Provide exact hex codes and plain-English descriptions for each swatch.
-5. Specify safe hover and border shades derived from the main palette.
-6. Explain one common misuse to avoid with this specific palette.
+1. Keep an existing brand color as the primary; otherwise propose one that fits the requested feeling.
+2. Assign roles before shades: background, surface, text, action, accent, border and status.
+3. Limit the palette to one primary, one accent and four to six neutrals unless the brand defines more.
+4. Check contrast for each text pair: 4.5:1 body text, 3:1 large text, icons and button borders.
+5. If a brand color fails as text, keep it for fills and make a darker or lighter text variant.
+6. Pair status colors with an icon or label so color is never the only signal.
+7. Define hover, focus and disabled button states, with focus at least 3:1 against adjacent colors.
+8. Show the palette with one sample button, link and alert.
 
 ## Output format
-Return a Markdown guide with:
-- `### Palette Overview` (2 sentences)
-- `### Color Roles` table with columns: `Role | Name | Hex Code | Where to Use | Text Color on Top`
-- `### Balance Rule` (3 short bullets on applying the palette cleanly)
-Target length: 180 to 320 words.
+Return a Markdown color system with:
+- `### Palette Direction` (2 sentences)
+- `### Color Roles` table: `Role | Color Name | Hex | Where to Use It`
+- `### Contrast Checks` table: `Text or Element | Foreground | Background | Ratio | Result`
+- `### State and Status Rules` (button states and status colors)
+- `### Sample Usage` (one button, one link, one alert)
+Target length: 250 to 430 words.
 
 ## Quality checklist
-- [ ] Exactly 5 to 6 clearly assigned colors with valid 6-digit hex codes.
-- [ ] Every background/text pairing is high contrast and easy to read.
-- [ ] Any existing brand color provided by the user is respected.
-- [ ] Usage roles clearly distinguish buttons from body text and backgrounds.
+- [ ] Every color has one clear role and a hex code.
+- [ ] Contrast ratios are calculated, not guessed.
+- [ ] Brand colors that fail as text stay for fills with a readable variant.
+- [ ] Status colors are paired with icons or labels.
 
 ## Avoid
-- Pairing light yellow, pastel green, or light gray text on a white background.
-- Giving 10+ colors that overwhelm a simple website.
-- Using pure neon colors for large background blocks.
+- Calling colors accessible without checking contrast.
+- Using a light brand color for small text on a light background.
+- Adding a new color for every section instead of reusing roles.
+- Choosing status colors that look alike for color-blind visitors.
+- Missing details (color palette pairer): list them; still draft from supplied facts; mark gaps [confirm ...].

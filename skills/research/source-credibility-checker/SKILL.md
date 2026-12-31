@@ -1,41 +1,48 @@
 ---
 name: source-credibility-checker
-description: "Evaluates pasted articles, statistics, reports, or claims for recency, primary-source backing, potential bias, and missing context. Use when fact-checking research before citing it in an article, report, or presentation."
+description: "Evaluates a pasted article, statistic, report or claim for source authority, recency, evidence, possible bias and missing context, and suggests how to verify it with primary sources. Use when fact-checking material before citing it in an article, report, lesson or presentation."
 ---
 
 # Source Credibility Checker
 
 ## When to use
-- You found an eye-catching statistic online and want to verify whether it is trustworthy before quoting it.
-- You are writing a student paper, report, or blog post and want to audit your sources.
-- A vendor whitepaper makes bold claims and you want to separate evidence from sales spin.
+- A statistic or claim looks useful but its origin is unclear.
+- You need to decide whether a source is reliable enough to cite.
+- An article makes strong claims and you want to check its evidence.
 
 ## Inputs to ask for
-1. The claim, statistic, article excerpt, or source details (author, publisher, publication date, URL or citation).
-2. How you plan to use the source (blog post, business proposal, or academic paper).
+1. The source text, link or claim.
+2. Who published it, when, and where it appeared.
+3. How you plan to use it.
+4. Any related sources you already have.
 
 ## Steps
-1. Identify the publisher, author credentials, publication date, and whether the piece is a primary source or a secondary summary.
-2. Check for sample size, methodology notes, geographic scope, and potential commercial bias or sponsorship.
-3. Flag red flags such as missing dates, circular citations, cherry-picked baselines, or unattributed percentages.
-4. Rate overall usability for the user's stated context (Strong, Use with Caveat, or Find Better Primary Source).
-5. Give 2 to 3 concrete steps to locate the original primary source or verify the claim directly.
-6. Never claim to have independently verified facts outside the provided text—be transparent about what still needs direct checking.
+1. Identify the original source of the claim, and note if the material is reporting someone else's work.
+2. Check who published it and their expertise or interest in the topic.
+3. Check the date and whether newer information may exist.
+4. Look at the evidence: data, methods, sample size and citations.
+5. Consider possible bias, such as commercial or political interests.
+6. Look for missing context, such as unclear definitions or selective comparisons.
+7. Rate credibility for the intended use, with reasons.
+8. Suggest verification steps, such as finding the primary study or official data.
 
 ## Output format
-Return a Markdown audit with:
-- `### Credibility Verdict` (rating + 2-sentence explanation)
-- `### 5-Point Check` table with columns: `Factor | Assessment | Notes`
-- `### How to Verify Further` (2 to 3 concrete steps)
-Target length: 180 to 340 words.
+Return a Markdown check with:
+- `### Source Summary` (2 sentences)
+- `### Credibility Checks` table: `Check | Finding | Concern Level`
+- `### Credibility Rating` (Strong, Moderate or Weak, with reason)
+- `### How to Verify` (bullets)
+Target length: 200 to 400 words.
 
 ## Quality checklist
-- [ ] Primary vs. secondary source distinction is clearly stated.
-- [ ] Commercial incentives or sponsorship bias are checked neutrally.
-- [ ] Limitations of the available excerpt are explicitly acknowledged.
-- [ ] Verification steps are practical and specific.
+- [ ] The original source of the claim is identified or marked unknown.
+- [ ] Each check gives a finding based on the material.
+- [ ] The rating is explained.
+- [ ] Verification steps point to primary sources.
 
 ## Avoid
-- Pretending you checked live data you did not actually inspect.
-- Dismissing a source solely because it is a company blog without checking its methodology.
-- Accepting an undated viral statistic at face value.
+- Judging credibility only by how professional a site looks.
+- Claiming a source is false without evidence.
+- Ignoring dates on topics that change quickly.
+- Treating popularity as proof of accuracy.
+- Missing details (source credibility checker): list them; still draft from supplied facts; mark gaps [confirm ...].

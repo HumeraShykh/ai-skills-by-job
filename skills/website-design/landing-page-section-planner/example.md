@@ -1,24 +1,33 @@
 # Example: Landing Page Section Planner
 
 ## Example input
-Plan a landing page for GreenLeaf Bookkeeping, a monthly bookkeeping service for solo consultants in the US. Main goal: book a free 20-minute intro call. Common doubts: switching from spreadsheets feels messy, pricing might be hidden, and they worry about tax-season prep. Proof: 45 active solo clients and fixed monthly plans starting at $275.
+Offer: a 6-week online bookkeeping course for freelancers, £180, starts 2 March.
+Action wanted: course sign-ups. Traffic: Instagram posts and a newsletter to freelance designers and writers.
+Proof available: taught 40 freelancers last year; two written testimonials from past students.
+Common doubts: "I'm bad with numbers", "I don't have time", "Can't I just use an app?".
 
 ## Example output
 ### Page Goal
-Help solo US consultants understand how GreenLeaf Bookkeeping takes monthly bookkeeping off their plate and feel comfortable booking a free 20-minute intro call.
+Get freelance designers and writers to sign up for the 6-week bookkeeping course starting 2 March.
 
 ### Section Plan
 
-| Order | Section Name | Visitor Question Answered | Draft Heading | Content & Visual Notes |
+| Order | Section | Job on the Page | Draft Heading | Content Needed |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Hero | What is this and is it for me? | Monthly bookkeeping built for solo US consultants | Two-line subheading explaining spreadsheet-to-clean-books setup, primary CTA button, and a clean screenshot of a monthly summary report. |
-| 2 | Proof Bar | Does anyone else trust you? | Trusted by 45 independent consultants | Short strip highlighting 45 active solo clients, fixed monthly billing, and US-based support. |
-| 3 | Problem & Relief | Do you understand my messy setup? | Leave messy spreadsheets behind without starting over | Three short bullets addressing bank feeds, receipt sorting, and catch-up cleanup. |
-| 4 | How It Works | How hard is it to switch? | Three simple steps to clean monthly books | Numbered 3-column flow: 20-minute intro call, guided setup week, monthly report on the 5th. |
-| 5 | What Is Included | Will I be ready for tax season? | Everything your tax preparer asks for, ready all year | Checklist of monthly reconciliation, categorized expenses, and a year-end tax-ready packet. |
-| 6 | Pricing Preview | Are there hidden fees? | Simple flat pricing starting at $275/month | Show starting tier clearly with what is included and note that custom quotes happen on the intro call. |
-| 7 | Short FAQ | What if I am months behind? | Common questions before we talk | Three brief answers on switching mid-year, software used, and canceling anytime. |
-| 8 | Final CTA | What happens when I click? | Book your free 20-minute intro call | Calm closing note promising no pushy pitch, plus embedded calendar link or button. |
+| 1 | Opening | Repeat the promise visitors saw on Instagram or in the newsletter | Bookkeeping for freelancers, in 6 weeks | One-sentence promise, start date, price, sign-up button |
+| 2 | Who it is for | Help visitors recognise themselves | Made for freelancers who do their own books | Short list: designers, writers, solo creatives |
+| 3 | What you will learn | Show the outcome of each part of the course | What you will be able to do by week 6 | Week-by-week outcomes in plain words |
+| 4 | Time needed | Answer "I don't have time" | How much time each week takes | Real weekly time commitment [confirm hours per week] |
+| 5 | Course and apps | Answer "Can't I just use an app?" | Where an app helps and where it does not | Honest explanation of what the course teaches beyond software |
+| 6 | Proof | Build trust next to the claims | What past students say | "Taught 40 freelancers last year" and the two real testimonials |
+| 7 | Price and dates | Make the decision concrete | Price, dates and what is included | £180, start 2 March, inclusions [confirm inclusions] |
+| 8 | Common doubts | Answer "I'm bad with numbers" | Questions before you sign up | Three short answers based on the listed doubts |
+| 9 | Final call to action | Give a clear last step | Join the 2 March group | Sign-up button and what happens after signing up |
 
-### Primary CTA
-Button text: **Book a Free 20-Minute Intro Call** — placed in the Hero (Section 1), after Pricing Preview (Section 6), and in the Final CTA (Section 8).
+### Calls to Action
+- Label: "Sign up for the 2 March course"
+- Placements: opening section, after price and dates, final section.
+
+### Content to Collect
+- Weekly time commitment for students.
+- What the £180 fee includes.

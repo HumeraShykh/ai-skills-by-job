@@ -1,42 +1,48 @@
 ---
 name: cold-outreach-email-writer
-description: "Drafts a short, respectful, personalized first-touch B2B outreach email focused on one relevant observation and a low-friction question with zero spam tactics. Use when reaching out to a carefully researched prospect or potential partner."
+description: "Drafts a short, respectful first-touch B2B outreach email built on one relevant, verifiable observation about the recipient, with a clear reason for writing and a low-pressure question, plus a subject line and follow-up option. Use when contacting a researched prospect or potential partner individually, not for bulk sending."
 ---
 
 # Cold Outreach Email Writer
 
 ## When to use
-- You researched a specific company or partner and want to introduce your service concisely.
-- Your cold emails tend to run 300 words and talk mostly about yourself.
-- You want an honest, human outreach note that respects the recipient's inbox.
+- You want to contact a specific prospect or partner you have researched.
+- Previous outreach emails were generic or too long.
+- You need a short email that is easy to reply to.
 
 ## Inputs to ask for
-1. Who you are reaching out to (role, company, and one real observation about their business).
-2. What problem you help solve and one brief relevant proof point.
-3. The low-friction next step you want (reply for a 2-minute idea, quick chat, or permission to send a sample).
+1. Recipient's role and company.
+2. Relevant observation about them, with source.
+3. Your offer and why it may be relevant.
+4. Desired next step.
 
 ## Steps
-1. Write 2 plain, non-gimmicky subject lines (3 to 5 words, lowercase or natural title case).
-2. Open with one genuine, specific sentence referencing the real observation supplied by the user.
-3. Connect that observation to your relevant capability in 2 concise sentences (no feature dumps).
-4. Close with one easy, pressure-free question (such as 'Open to a quick look?' rather than demanding a 30-minute calendar slot).
-5. Keep the entire email body under 95 words so it reads cleanly on a phone without scrolling.
-6. Confirm zero manipulative tricks (no fake 'Re:' subjects, no false urgency, no bulk spam framing).
+1. Confirm there is a genuine reason to contact this person.
+2. Choose one relevant observation about the recipient or company.
+3. Write a subject line that is short and honest.
+4. Open with the observation, showing the email is written for them.
+5. Explain briefly why you are writing and how your offer relates.
+6. End with one low-pressure question or next step.
+7. Keep the email under about 120 words.
+8. Offer a short follow-up version if useful.
 
 ## Output format
-Return a Markdown outreach draft with:
-- `### Subject Line Options` (2 bullets)
-- `### Email Body` (under 95 words, with exact word count noted)
-- `### Why This Stays Respectful` (2 short bullets)
-Target length: 160 to 260 words.
+Return a Markdown email with:
+- `### Subject Line Options` (2 to 3 bullets)
+- `### Email Draft`
+- `### Short Follow-Up`
+- `### Personalisation Notes` (bullets)
+Target length: 180 to 380 words.
 
 ## Quality checklist
-- [ ] Email body is under 100 words.
-- [ ] Opening line uses real context rather than generic flattery.
-- [ ] Call to action is low-pressure and easy to answer in one line.
-- [ ] No deceptive subject lines or spam tactics appear.
+- [ ] The email uses a real, relevant observation.
+- [ ] The email is short and easy to reply to.
+- [ ] There is one clear question or next step.
+- [ ] The tone is respectful and not pushy.
 
 ## Avoid
-- Using 'Re: Quick question' or 'Following up' on a first cold email.
-- Writing four paragraphs about your company's awards and history.
-- Attaching large unsolicited PDFs or dropping calendar links without permission.
+- Writing generic emails for bulk sending.
+- Using misleading subject lines.
+- Making exaggerated claims.
+- Adding false familiarity or fake replies.
+- Missing details (cold outreach email writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

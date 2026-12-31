@@ -1,25 +1,36 @@
 # Example: Quarterly Goal Planner
 
 ## Example input
-Business: solo freelance brand photographer. Available strategic time outside shoots/editing: ~4 hours/week. Top 2 priorities for Q3 (July–Sept): 1) Refresh portfolio website with 4 recent commercial shoots, 2) Build a repeatable email outreach habit to local creative agencies (target: 5 thoughtful notes/week). Parked idea: launching a YouTube channel.
+Business: solo freelance copywriter.
+Quarter: April to June 2026.
+Priorities in mind: update portfolio website, build a referral network, create a simple client onboarding process, start a newsletter.
+Time: about 4 hours a week for business development.
 
 ## Example output
-### Focus Guardrail
-- **Weekly Strategic Capacity:** 4 hours/week (protected on Tuesday and Thursday mornings).
-- **Explicitly Parked for Q4:** Launching a YouTube channel (keeps Q3 focused so both core goals actually finish).
+### Quarterly Priorities
+- Update the portfolio website with recent projects.
+- Build a referral network with past clients and partners.
+- Create a simple client onboarding process.
 
-### Quarterly Goals & Milestones
+### Milestones
 
-| Priority | Observable Finish Line | Month 1 (July) | Month 2 (August) | Month 3 (September) |
-| :--- | :--- | :--- | :--- | :--- |
-| 1. Portfolio Refresh | Live updated website featuring 4 recent commercial case studies and a clean inquiry page. | Select & export final photos for all 4 shoots; write short 150-word project captions. | Build updated portfolio pages and simplify inquiry form in draft mode. | Test on mobile, proofread every page, and publish live by Sept 15. |
-| 2. Agency Outreach Habit | 60 personalized, respectful intro notes sent to local creative agencies (5/week × 12 weeks). | Build a clean spreadsheet of 40 target local agencies and send first 20 notes. | Send 20 more notes + polite 10-day follow-ups to Month 1 contacts. | Send final 20 notes, log replies/coffees booked, and review which angle earned the best responses. |
+| Priority | Month 1 | Month 2 | Month 3 |
+| :--- | :--- | :--- | :--- |
+| Portfolio website | Choose 4 recent projects and gather materials | Write project summaries and update pages | Publish updated portfolio and ask for feedback |
+| Referral network | List past clients and partners to contact | Reconnect with 2 contacts per week | Follow up and track referrals received |
+| Client onboarding | Draft onboarding checklist and welcome email | Test with 1 or 2 new clients | Finalise templates |
 
-### Weekly Rhythm (4 Hours Total)
-- **Tuesday (2 hrs):** Portfolio work block (culling, captions, or site layout).
-- **Thursday (2 hrs):** Research 5 local creative agencies and send 5 tailored intro emails + any scheduled follow-ups.
+### Weekly Habits
+- Spend two hours on portfolio updates.
+- Contact two past clients or partners.
+- Spend one hour improving onboarding materials.
 
-### 10-Minute Friday Review
-- Did I send my 5 agency notes this week? (Yes/No)
-- What single portfolio task is next on Tuesday morning?
-- Do I need to adjust next week's block around a heavy client shoot?
+### Progress Measures
+- Number of portfolio projects updated.
+- Number of contacts reached.
+- Onboarding materials drafted, tested and finalised.
+
+### Review Points and Risks
+- Review progress every two weeks.
+- Risk: client work may reduce available time; adjust weekly habits if needed.
+- The newsletter idea is parked until next quarter to keep focus.

@@ -1,41 +1,48 @@
 ---
 name: schema-markup-generator
-description: "Generates clean, valid JSON-LD structured data for common webpage types (Article, FAQPage, LocalBusiness, Product, or HowTo) ready to paste into a page header. Use when helping search engines read key page details accurately."
+description: "Generates valid JSON-LD structured data for common page types such as Article, FAQPage, LocalBusiness, Product, Event or BreadcrumbList, using only details visible on the page, and explains how to test it. Use when adding structured data so search engines can read key page details accurately."
 ---
 
 # Schema Markup Generator
 
 ## When to use
-- You want to add valid JSON-LD schema to a local business, product, or FAQ page without writing code from scratch.
-- You want to double-check required fields so Google's Rich Results Test passes cleanly.
-- You need schema that strictly mirrors visible on-page content.
+- A page has clear details, such as an event date or product price, that could be described with structured data.
+- Existing structured data shows errors or does not match the page content.
+- A developer or site owner needs JSON-LD ready to paste into a page.
 
 ## Inputs to ask for
-1. Schema type needed (Article, FAQPage, LocalBusiness, Product, or Event).
-2. Exact visible facts from the webpage (title, URL, business address/hours, price/currency, or Q&A pairs).
-3. Brand or author name.
+1. The page type and URL.
+2. The page content or visible details to include.
+3. Business, author or organisation details if relevant.
+4. Any existing structured data.
 
 ## Steps
-1. Verify that every field to be placed in JSON-LD matches factual details visible on the page.
-2. Generate clean, properly escaped JSON-LD wrapped in a `<script type="application/ld+json">` block using `https://schema.org`.
-3. Include all recommended properties for the chosen type without inventing missing ratings, prices, or review counts.
-4. Flag any missing recommended URL or image field clearly so the user fills in their exact live URL.
-5. Provide a 2-step validation instruction using Google's Rich Results Test or Schema Markup Validator.
+1. Choose the schema type that matches the page's main content.
+2. Include only information visible on the page; do not add ratings, prices or details that are not shown.
+3. Fill required and recommended properties for the chosen type.
+4. Use correct formats: ISO 8601 dates, full URLs, and currency codes for prices.
+5. For FAQPage, include only questions and answers shown on the page, and note that search features for FAQ markup are limited to certain sites.
+6. Check the JSON syntax: quotes, commas and brackets.
+7. Suggest testing with a structured data testing tool and checking search console reports.
+8. List missing details needed to complete the markup.
 
 ## Output format
-Return a Markdown block with:
-- `### Copy-Paste JSON-LD` (fenced `html` code block containing valid JSON-LD)
-- `### Fields to Double-Check` (2 to 3 short bullets)
-- `### How to Validate` (2 numbered steps)
-Target length: 180 to 340 words.
+Return a Markdown result with:
+- `### Schema Type` (chosen type and reason)
+- `### JSON-LD` (code block)
+- `### Testing Steps` (bullets)
+- `### Missing Details` (bullets, or "None")
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] JSON syntax is 100% valid (proper quotes, commas, and brackets).
-- [ ] No fake star ratings, aggregate reviews, or unverified prices are invented.
-- [ ] Schema type matches the actual webpage content.
-- [ ] Validation step is included before publishing.
+- [ ] The schema type matches the page content.
+- [ ] All markup details are visible on the page.
+- [ ] Dates, URLs and prices use correct formats.
+- [ ] JSON syntax is valid.
 
 ## Avoid
-- Fabricating `AggregateRating` or fake reviews inside Product or LocalBusiness schema.
-- Adding FAQPage schema for questions that do not appear visibly on the page.
-- Leaving trailing commas that break JSON parsing.
+- Adding fake reviews or ratings.
+- Marking up content that is hidden from visitors.
+- Promising rich results.
+- Using a schema type that does not fit the page.
+- Missing details (schema markup generator): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

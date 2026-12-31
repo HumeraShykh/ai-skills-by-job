@@ -1,26 +1,38 @@
 # Example: Webinar Run-of-Show Planner
 
 ## Example input
-Topic: Setting Up a Simple Monthly Cash-Flow Sheet for Freelancers. Audience: solo designers and writers. Length: 45 minutes. Takeaways: 1) Track expected vs. received income separately, 2) List fixed monthly baseline costs, 3) Spot lean months 60 days ahead. Optional next step: link to download the free Google Sheet template.
+Webinar: "Planning Your First Community Garden", 45 minutes, online. Audience: residents interested in starting a community garden.
+Speakers: host (Lena) and guest gardener (Omar). Platform supports polls and chat. Goal: attendees understand the steps to start and know where to get local support. Follow-up: send recording and checklist.
 
 ## Example output
-### Session Overview
-- **Title:** Setting Up a Simple Monthly Cash-Flow Sheet for Freelancers
-- **Audience:** Solo designers, writers, and independent consultants
-- **Total Duration:** 45 minutes
+### Session Goal
+By the end, attendees understand the main steps to start a community garden and know where to find local support. The session includes polls and chat to keep attendees involved.
 
-### Minute-by-Minute Schedule
+### Run of Show
 
-| Time | Segment | Key Talking Points | Engagement Prompt |
+| Time | Segment | Owner | Notes and Cues |
 | :--- | :--- | :--- | :--- |
-| 0:00–0:03 | Welcome & Goal | Quick hello, what we will build today, confirm replay and free template link at the end. | Chat: "Drop your craft and one word for how you feel about tracking cash flow." |
-| 0:03–0:12 | Part 1: Expected vs. Received | Why counting sent invoices as cash causes surprises; setting up separate columns for invoiced and deposited dates. | Poll: "How often do clients pay past the due date?" |
-| 0:12–0:21 | Part 2: Monthly Baseline Costs | Listing fixed business and personal essentials to know your monthly break-even number clearly. | Invite attendees to jot their top 3 fixed expenses on paper. |
-| 0:21–0:31 | Part 3: 60-Day Lookahead Demo | Live screen share of the Google Sheet showing how to spot a quiet month two months early. | Chat: "Which tab or formula would you like me to zoom in on?" |
-| 0:31–0:41 | Live Q&A | Answer chat questions directly; walk through 1 or 2 real attendee scenarios. | Moderator queues top questions in chat. |
-| 0:41–0:45 | Wrap-Up & Free Template | Recap the 3 takeaways, paste the free Google Sheet template link, and thank attendees. | Share direct template URL in chat and follow-up email. |
+| 0:00-0:04 | Welcome and housekeeping | Lena | Explain chat, Q&A and recording |
+| 0:04-0:07 | Opening poll: where are you starting from? | Lena | Share poll results briefly |
+| 0:07-0:17 | Step 1: finding land and people | Omar | Lena watches chat for questions |
+| 0:17-0:27 | Step 2: permissions, water and basic setup | Omar | Show checklist slide |
+| 0:27-0:30 | Chat prompt: biggest concern so far | Lena | Read out two or three responses |
+| 0:30-0:36 | Step 3: keeping volunteers involved | Omar | Short examples |
+| 0:36-0:43 | Q&A | Lena and Omar | Lena selects questions from chat |
+| 0:43-0:45 | Close and next step | Lena | Share checklist and local support links |
 
-### Pre-Flight Checklist
-- Test microphone, screen-share zoom level (125% browser zoom so cells are readable), and chat settings 15 minutes early.
-- Close desktop notifications and unrelated browser tabs before sharing your screen.
-- Confirm the free template link is set to 'Anyone with the link can view' so attendees can make a copy immediately.
+### Pre-Session Checks
+- Test audio, slides and screen sharing 20 minutes before.
+- Start recording at the beginning.
+- Prepare poll and checklist link.
+- Confirm handover cues between Lena and Omar.
+
+### If Running Late
+- Shorten the volunteer involvement segment first.
+- Keep at least five minutes for Q&A.
+- Move unanswered questions to the follow-up email.
+
+### Follow-Up
+- Send the recording and checklist to registrants.
+- Include answers to unanswered questions.
+- Add links to local support organisations.

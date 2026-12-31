@@ -1,44 +1,48 @@
 ---
 name: literature-review-synthesizer
-description: "Synthesizes key findings, points of agreement, disagreements, and research gaps across 2 to 8 pasted articles, summaries, or papers. Use when writing a student literature review, background brief, or reading synthesis."
+description: "Synthesises findings, agreements, disagreements and gaps across two to eight pasted articles, papers or summaries, organised by theme rather than source, with a source comparison table. Use when writing a student literature review, background brief or reading summary."
 ---
 
 # Literature Review Synthesizer
 
 ## When to use
-- You read 5 articles or studies for a class paper or work brief and need to connect them by theme.
-- Your draft review just lists 'Author A said X, Author B said Y' without showing how they relate.
-- You want to identify where sources agree, disagree, or leave open questions.
+- You have read several sources and need to combine them by theme.
+- A draft literature review summarises sources one by one instead of comparing them.
+- You need to identify gaps or disagreements across readings.
 
 ## Inputs to ask for
-1. Your core research question or topic.
-2. Summaries, abstracts, or key excerpts of 2 to 8 sources (with author/title/year).
-3. Intended reader (university instructor, team lead, or general audience).
+1. The sources, pasted as text, abstracts or detailed notes, with citations.
+2. The review question or topic.
+3. Required citation style, if any.
+4. Length or structure requirements.
 
 ## Steps
-1. Catalog each provided source briefly (Author/Year, method or scope, core finding) strictly from the supplied text.
-2. Identify 2 to 3 major points where multiple sources agree.
-3. Identify any contradictions, boundary conditions, or differing methods across sources.
-4. Highlight 2 clear gaps or unanswered questions left by the current set of readings.
-5. Write a cohesive 1-paragraph thematic synthesis draft the user can build on.
-6. Never invent citations, page numbers, or findings not present in the provided sources.
+1. Record each source's citation, purpose, method and main findings.
+2. Identify themes that appear across sources.
+3. Organise the synthesis by theme, comparing what sources say within each theme.
+4. Note agreements, disagreements and differences in methods or samples that may explain them.
+5. Identify gaps: questions not addressed, limited samples or missing contexts.
+6. Use only what the sources say; do not add findings.
+7. Keep citations attached to each point.
+8. Suggest how the gaps could guide further reading or research.
 
 ## Output format
 Return a Markdown synthesis with:
-- `### Source Map` table with columns: `Source | Scope / Method | Core Finding`
-- `### Where Sources Agree` (2 to 3 bullets)
-- `### Tensions & Differences` (1 to 2 bullets)
-- `### Research Gaps` (2 bullets)
-- `### Sample Synthesis Paragraph` (80 to 120 words)
-Target length: 240 to 420 words.
+- `### Source Overview` table: `Source | Focus | Method | Main Finding`
+- `### Synthesis by Theme` (theme headings with comparisons and citations)
+- `### Agreements and Disagreements` (bullets)
+- `### Gaps` (bullets)
+Target length: 250 to 500 words.
 
 ## Quality checklist
-- [ ] Every claim maps accurately to a named source provided by the user.
-- [ ] Synthesis groups ideas by theme rather than one-by-one summaries.
-- [ ] Contradictions and limitations are explained clearly.
-- [ ] No outside citations or unverified statistics are invented.
+- [ ] The synthesis is organised by theme, not source by source.
+- [ ] Each point has a citation.
+- [ ] Disagreements and method differences are noted.
+- [ ] Gaps are based on the sources provided.
 
 ## Avoid
-- Hallucinating extra academic papers the user never supplied.
-- Writing disconnected book-report paragraphs one source at a time.
-- Overstating small-sample findings as universal proof.
+- Summarising each source separately without comparison.
+- Adding findings not present in the sources.
+- Treating abstracts as full papers without noting it.
+- Presenting one study's result as settled fact.
+- Missing details (literature review synthesizer): list them; still draft from supplied facts; mark gaps [confirm ...].

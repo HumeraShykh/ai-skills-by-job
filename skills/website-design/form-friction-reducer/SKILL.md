@@ -1,42 +1,49 @@
 ---
 name: form-friction-reducer
-description: "Audits a website contact, signup, or quote form and trims unnecessary fields to make completion faster and clearer. Use when visitors open a form page but rarely submit it."
+description: "Audits a contact, signup, quote or booking form field by field, decides which fields to keep, merge, make optional or move later, and rewrites labels and errors. Use when visitors open a form but few submit it, or when planning a new form that should stay short."
 ---
 
 # Form Friction Reducer
 
 ## When to use
-- Your quote or contact form asks 12 questions and almost nobody finishes it.
-- Users submit incomplete or confusing details because field labels are unclear.
-- You want to redesign a signup or inquiry form before launching a campaign.
+- A form gets visits but few submissions, and may ask too much.
+- A new quote, booking or signup form should be as short as possible.
+- Users report confusing labels, unclear errors or unexpected required fields.
 
 ## Inputs to ask for
-1. The purpose of the form (contact, newsletter, quote request, or demo booking).
-2. The exact list of fields currently on the form (and which are required).
-3. What information your team genuinely needs before the first reply.
+1. The form's purpose and what happens after submission.
+2. Current fields, which are required, and any helper text.
+3. Who fills it in and on which device.
+4. Fields required by law, payment, delivery or a connected tool.
 
 ## Steps
-1. Compare every existing field against what is truly needed for the very first reply.
-2. Mark each field as Keep, Make Optional, Combine, or Remove, with a brief reason.
-3. Rewrite unclear labels, helper hints, and placeholder examples in plain English.
-4. Write a specific submit button label that states what happens next (instead of 'Submit').
-5. Add a short reassurance line below the button setting reply-time and privacy expectations.
-6. Arrange the final fields in a single-column order from easiest to most thoughtful.
+1. Name the action the submission enables; fields not needed for it are removal candidates.
+2. Give each field one decision: keep, optional, merge, default, later or remove.
+3. Keep a field only if needed to reply, deliver, price the request or meet a stated requirement.
+4. Prefer one name field over split names, and one message box over several dropdowns.
+5. Make labels visible, above the field and plain; placeholder text is not a label.
+6. Match input types to data so phones show the right keyboard, and allow paste.
+7. Rewrite errors to say what is wrong and how to fix it, beside the field.
+8. Name the result on the submit button, and say what happens next.
 
 ## Output format
 Return a Markdown audit with:
-- `### Field-by-Field Review` table with columns: `Current Field | Decision | Reason`
-- `### Streamlined Form Layout` (numbered list of final fields with exact labels and helper text)
-- `### Button & Reassurance Line` (exact copy)
-Target length: 200 to 360 words.
+- `### Form Goal` (1 to 2 sentences)
+- `### Field Decisions` table: `Field | Decision | Reason` (Decision is Keep, Optional, Merge, Default, Later or Remove)
+- `### Revised Field List` (numbered: label, input type, required or optional)
+- `### Labels, Errors and Button` (rewritten labels, 2 to 3 errors, submit button)
+Target length: 220 to 400 words.
 
 ## Quality checklist
-- [ ] Every removed or optional field has a practical reason.
-- [ ] Final form uses a logical single-column progression.
-- [ ] Submit button avoids generic 'Submit' text.
-- [ ] Reassurance line sets an honest expectation without fake guarantees.
+- [ ] Every field decision is tied to the form's purpose.
+- [ ] Fields required for legal, payment or delivery reasons are kept.
+- [ ] Labels are visible and written in plain words.
+- [ ] Error messages explain how to fix the problem.
+- [ ] The submit button names the result of submitting.
 
 ## Avoid
-- Asking for phone number, company size, and mailing address when an email is enough.
-- Using placeholder text instead of visible field labels.
-- Writing condescending error or helper text.
+- Removing fields the business genuinely needs to respond or deliver.
+- Making every field optional without naming the essential ones.
+- Using placeholder text as the only label.
+- Adding account creation to a simple contact form.
+- Missing details (form friction reducer): list them; still draft from supplied facts; mark gaps [confirm ...].

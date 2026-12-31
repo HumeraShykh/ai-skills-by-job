@@ -1,45 +1,50 @@
 ---
 name: ad-creative-brief-writer
-description: "Writes a crisp, one-page production brief for a graphic designer or video editor creating paid ad assets, covering hook, specs, message hierarchy, and do/don't rules. Use when handing off ad concepts so you get usable creatives on the first draft."
+description: "Writes a one-page production brief for a designer or video editor creating paid ad assets, covering audience, single message, hook, format specs, message hierarchy, brand rules and deliverables. Use when handing off ad concepts so the creative team understands the goal and produces usable assets with fewer revision rounds."
 ---
 
 # Ad Creative Brief Writer
 
 ## When to use
-- You are hiring a freelance designer or video editor to make ad creatives and want zero confusion.
-- Past ad graphics looked pretty but buried the offer or got cropped by platform UI.
-- You want exact aspect ratios, safe-zone notes, and copy overlays in one clean sheet.
+- You need ad images or videos produced by a designer or editor.
+- Previous creative handoffs led to assets that missed the message or specs.
+- Several ad variations are needed for testing.
 
 ## Inputs to ask for
-1. Product/service being advertised and target audience.
-2. Ad format and platform (static image, carousel, or 15–30s vertical video; Meta, TikTok, LinkedIn, or YouTube).
-3. Core message, exact on-image text, and visual assets available (logo, product photos, raw clips).
-4. Deadline and number of variations needed.
+1. Campaign goal, audience and platform.
+2. The main message and offer.
+3. Formats and sizes needed.
+4. Brand guidelines, assets and deadline.
 
 ## Steps
-1. State the single objective and target viewer clearly in two lines.
-2. Specify exact deliverables, aspect ratios (such as 1:1, 4:5, and 9:16), and platform UI safe zones (leaving room at top/bottom for captions and buttons).
-3. Provide the exact copy hierarchy (Headline, Supporting Line, Optional Badge) so the designer does not guess.
-4. Describe the visual direction clearly using concrete shot/layout notes rather than vague mood words.
-5. List brand guardrails (colors, fonts, logo placement) and 3 explicit 'Avoid' rules.
-6. Include file naming, delivery format (PNG/MP4), and review date.
+1. State the campaign goal and audience.
+2. Define one main message for the creative.
+3. Describe the hook or first impression the ad should create.
+4. List required formats, sizes, lengths and file types for each placement.
+5. Set message hierarchy: what viewers should notice first, second and third.
+6. Include brand rules, required elements and things to avoid.
+7. List deliverables, variations for testing and deadline.
+8. Add references only to explain style, not to copy.
 
 ## Output format
-Return a Markdown one-page brief with:
-- `### 1. Campaign Goal & Audience`
-- `### 2. Deliverables & Specs` (table: `Asset | Aspect Ratio | Format | Safe-Zone Note`)
-- `### 3. Exact On-Asset Copy` (Headline, Sub-line, CTA)
-- `### 4. Visual Direction & Assets Provided`
-- `### 5. Guardrails & Deadline`
-Target length: 220 to 380 words.
+Return a Markdown brief with:
+- `### Project Summary`
+- `### Audience and Message`
+- `### Formats and Specs` table: `Placement | Format | Size or Length`
+- `### Message Hierarchy`
+- `### Brand Rules and Avoid`
+- `### Deliverables and Deadline`
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Exact aspect ratios and file formats are listed cleanly.
-- [ ] On-asset text is concise enough to read on a phone screen.
-- [ ] Safe-zone guidance prevents captions or buttons from covering text.
-- [ ] Available source assets and deadline are clearly stated.
+- [ ] The brief has one main message.
+- [ ] Specs are listed for each placement.
+- [ ] Message hierarchy is clear.
+- [ ] Deliverables and deadline are stated.
 
 ## Avoid
-- Writing vague visual notes like 'make it viral and modern'.
-- Forgetting to specify whether captions/subtitles should be burned into video files.
-- Asking for 20 deliverables in one unfocused brief.
+- Giving vague direction such as make it pop.
+- Requesting many messages in one ad.
+- Leaving out placement specs.
+- Asking designers to copy other brands' ads.
+- Missing details (ad creative brief writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

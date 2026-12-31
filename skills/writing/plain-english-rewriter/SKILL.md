@@ -1,41 +1,48 @@
 ---
 name: plain-english-rewriter
-description: "Rewrites dense, jargon-heavy, or stiff paragraphs into clear, everyday English without losing factual accuracy. Use when simplifying policies, technical notes, reports, or emails for a general audience."
+description: "Rewrites dense, jargon-heavy or stiff text into clear everyday English, keeping every fact, condition and obligation intact and listing the main changes. Use when simplifying policies, technical notes, reports, forms or emails for a general audience."
 ---
 
 # Plain English Rewriter
 
 ## When to use
-- A memo, help article, or explanation sounds overly corporate and hard to follow.
-- Non-technical readers need to understand a complex process or update.
-- Your sentences average 30+ words and bury the main point.
+- A policy, notice or technical note is hard for readers to understand.
+- An email or report uses long sentences and jargon that slow readers down.
+- A form or instruction needs simpler wording without changing its meaning.
 
 ## Inputs to ask for
-1. The original text to rewrite.
-2. Who will read the final version (customers, students, staff, or executives).
-3. Any exact terms or numbers that must stay unchanged.
+1. The text to rewrite.
+2. The intended readers and their familiarity with the topic.
+3. Terms that must stay, such as legal names, product names or defined terms.
+4. Length or format requirements.
 
 ## Steps
-1. Read the source text carefully and list every factual point that must be preserved.
-2. Replace corporate jargon, stiff phrasing, and passive constructions with direct verbs and everyday words.
-3. Split long multi-clause sentences into shorter sentences averaging 12 to 18 words.
-4. Put the main point or action first in each paragraph.
-5. Verify that no original fact, rule, number, or caveat was dropped or distorted.
-6. Summarize the top 3 readability improvements made.
+1. Identify the key message and any conditions, exceptions, deadlines or obligations that must survive the rewrite.
+2. Replace jargon with everyday words, unless a term is required; if so, keep it and add a short explanation.
+3. Split sentences longer than about 25 words, keeping one main idea per sentence.
+4. Change passive constructions to active ones when the actor is known and matters.
+5. Turn noun-heavy phrases into verbs, such as make a decision into decide.
+6. Keep obligations precise: do not turn must into should, or may into will.
+7. Use lists for steps or conditions that are hard to follow in a paragraph.
+8. Compare the rewrite with the original to confirm no fact or condition changed, and list the main changes.
 
 ## Output format
-Return a Markdown response with:
-- `### Plain-English Rewrite` (clean rewritten text)
-- `### What Changed` (3 brief bullets showing key simplifications)
-Target length: proportional to input, typically 160 to 350 words.
+Return a Markdown rewrite with:
+- `### Rewritten Text`
+- `### Main Changes` (3 to 5 bullets)
+- `### Terms Kept or Explained` (bullets, or "None")
+Target length: 180 to 400 words.
 
 ## Quality checklist
-- [ ] Every original fact, date, and number is preserved accurately.
-- [ ] Sentences are short, active, and easy to read aloud.
-- [ ] No new claims or assumptions were added.
-- [ ] Tone remains respectful, not dumbed-down or childish.
+- [ ] All facts, conditions and deadlines from the original remain.
+- [ ] Obligations keep their original strength.
+- [ ] Sentences are shorter and use everyday words.
+- [ ] Required terms are kept or explained.
+- [ ] The main changes are listed.
 
 ## Avoid
-- Oversimplifying important conditions or exceptions until the meaning changes.
-- Swapping one piece of jargon for another.
-- Using a patronizing or overly casual slang tone.
+- Removing conditions or exceptions to make text shorter.
+- Changing the meaning of obligations or permissions.
+- Talking down to readers with overly casual wording.
+- Replacing precise technical terms that readers need to know.
+- Missing details (plain english rewriter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

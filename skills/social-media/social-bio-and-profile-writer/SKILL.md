@@ -1,42 +1,46 @@
 ---
 name: social-bio-and-profile-writer
-description: "Crafts clear, character-counted profile bios tailored to specific platform limits (Instagram, X, LinkedIn, YouTube, or TikTok) so visitors immediately know who you help and what to click. Use when launching or refreshing a social profile."
+description: "Writes clear profile bios within platform character limits for Instagram, TikTok, X, LinkedIn or YouTube, stating who you are, who you help and what to do next. Use when launching or refreshing a social profile, or when a bio is vague, crowded or missing a clear next step."
 ---
 
 # Social Bio and Profile Writer
 
 ## When to use
-- Your current bio is cluttered with random emojis or vague titles and does not explain what you do.
-- You want consistent positioning across two or three social platforms with different character limits.
-- You want 3 distinct bio options to compare side by side.
+- A new profile needs a bio that explains who you are and what you offer.
+- An existing bio is vague or filled with unrelated details.
+- You need versions of a bio for platforms with different limits.
 
 ## Inputs to ask for
-1. Platform(s) (Instagram 150 chars, X 160 chars, TikTok 80 chars, YouTube channel description, or LinkedIn headline 220 chars).
-2. Who you are, what you do/sell, and who you help.
-3. 1 concrete proof point or personal detail (location, years active, or specialty).
-4. What your profile link leads to (shop, newsletter, portfolio, or booking page).
+1. Who you are and what you do.
+2. Audience and what they should do next.
+3. Platforms and their character limits.
+4. Tone and key facts, such as location or credentials.
 
 ## Steps
-1. Respect each requested platform's strict character limit and show exact character counts.
-2. Lead with plain-English clarity: what you do + who it is for.
-3. Add one credible factual anchor (city, craft, or real milestone) without bragging.
-4. End with a clean pointer to the profile link.
-5. Provide 3 distinct styles per platform (Direct & Clear, Warm & Personal, and Outcome-Focused).
-6. Keep emojis minimal (0 to 2) so profiles stay readable for screen readers.
+1. Identify the core message: who you are, who you help and what you offer.
+2. Check the character limit for each platform.
+3. Write the first line to state what you do clearly.
+4. Add one distinguishing fact, such as location, specialty or experience, if supplied.
+5. Add a next step, such as booking, visiting a link or following for certain content.
+6. Use line breaks or simple separators for readability where the platform allows.
+7. Avoid jargon, vague claims and too many emojis.
+8. Provide character counts.
 
 ## Output format
-Return a Markdown bio pack with:
-- For each platform: table with columns `Style | Bio Copy | Char Count`
-- `### Profile Link Label Suggestion` (1 concise CTA line)
-Target length: 180 to 320 words.
+Return a Markdown set with:
+- `### Bio Options` table: `Platform | Bio | Characters`
+- `### Profile Notes` (bullets on link, name field or highlights)
+Target length: 150 to 380 words.
 
 ## Quality checklist
-- [ ] Every bio fits strictly inside its platform's character limit.
-- [ ] A stranger can tell what the account offers in under 3 seconds.
-- [ ] Character counts are accurate and displayed.
-- [ ] No hype labels ('guru', 'ninja', 'wizard') appear.
+- [ ] Each bio fits the platform limit.
+- [ ] The bio says who you are and what you offer.
+- [ ] A next step is included.
+- [ ] Character counts are shown.
 
 ## Avoid
-- Packing 6 hashtags into an Instagram or X bio where they distract visitors.
-- Using vague quotes instead of saying what you actually do.
-- Exceeding strict character limits on Instagram (150) or X (160).
+- Using vague phrases that could fit any account.
+- Stuffing keywords or hashtags.
+- Claiming credentials not supplied.
+- Overloading bios with emojis.
+- Missing details (social bio and profile writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

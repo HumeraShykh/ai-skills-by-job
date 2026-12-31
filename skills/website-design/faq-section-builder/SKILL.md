@@ -1,42 +1,49 @@
 ---
 name: faq-section-builder
-description: "Turns scattered customer questions into a clear, scannable website FAQ section grouped by topic. Use when you want to answer common buyer doubts on a product or service page and cut down repetitive support emails."
+description: "Turns scattered customer questions into a clear, scannable website FAQ section, with direct answers, sensible grouping and flagged gaps where a policy is missing. Use when a product or service page needs an FAQ block, support keeps answering the same questions, or an existing FAQ sounds long or defensive."
 ---
 
 # FAQ Section Builder
 
 ## When to use
-- You answer the same 8 questions in email or DMs every week.
-- A product or service page needs a concise FAQ block near the bottom.
-- Your existing FAQ answers are too long and sound stiff or defensive.
+- The same questions arrive by email or DM every week and the page does not answer them.
+- A product, service or booking page needs a short FAQ near the decision point.
+- An existing FAQ has long, vague or defensive answers that hide the policy.
 
 ## Inputs to ask for
-1. Your product, service, or business type.
-2. 5 to 12 real questions customers ask (or rough notes of common doubts).
-3. Key factual policies (pricing model, turnaround time, refunds, or support hours).
+1. The business and the page where the FAQ will appear.
+2. 5 to 12 real customer questions, or notes on common doubts.
+3. Known policies: prices, timelines, refunds, delivery areas, support hours.
+4. The action visitors should take after reading.
 
 ## Steps
-1. Rewrite each question in the exact first-person phrasing a real customer would use.
-2. Group questions into 2 or 3 clear themes (such as Getting Started, Pricing, or Delivery) if there are more than 6.
-3. Answer each question directly in the first sentence ('Yes', 'No', or the exact number), then add 1 to 2 sentences of helpful detail.
-4. Flag any policy detail the user did not supply so nothing is guessed.
-5. Order the most common deal-breaker questions first.
-6. End with a short fallback line pointing readers to contact support if their question is not listed.
+1. Rewrite each question in the words a customer would type, and merge duplicates.
+2. Put decision-blocking questions first: price, timing, eligibility and refunds.
+3. Answer in the first sentence with a direct yes, no, number or condition, then add brief detail.
+4. If a policy was not supplied, mark the gap as [confirm ...] and list it for the owner.
+5. With more than six questions, group them into two to four noun-named themes.
+6. Keep answers under about 60 words; link to the full policy if more is needed.
+7. Remove sales language and state limits plainly.
+8. End with one fallback line using a contact method the business offers.
 
 ## Output format
 Return a Markdown FAQ block with:
-- `### Frequently Asked Questions` grouped by theme if over 6 items
-- Each question as a bold heading (`**Question?**`) followed by a 2-to-3-sentence answer
-- `### Still Have a Question?` (1-sentence contact fallback)
+- `### Frequently Asked Questions` with bold theme labels when there are more than 6 questions
+- Each question as a bold line, followed by a 1 to 3 sentence answer
+- `### Details to Confirm` (missing policies, or "None")
+- `### Contact Fallback` (1 sentence)
 Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Every answer opens with a direct answer in sentence one.
-- [ ] Questions sound like real customers, not marketing slogans.
-- [ ] No policies, prices, or timelines are invented.
-- [ ] Each answer stays under 60 words for easy mobile scanning.
+- [ ] Every answer gives the direct answer in its first sentence.
+- [ ] Questions use customer wording rather than marketing phrasing.
+- [ ] Missing prices, timelines or policies are flagged, never invented.
+- [ ] Each answer stays short enough to scan on a phone.
+- [ ] Limits and exclusions are stated plainly.
 
 ## Avoid
-- Using FAQ questions as disguised sales pitches ('Why are we the best?').
-- Writing 150-word paragraphs inside accordion boxes.
-- Hiding important limitations behind vague wording.
+- Writing questions that are really sales pitches.
+- Putting long paragraphs inside accordion items.
+- Softening a limitation until customers cannot tell the policy.
+- Inventing a support channel the business does not offer.
+- Missing details (faq section builder): list them; still draft from supplied facts; mark gaps [confirm ...].

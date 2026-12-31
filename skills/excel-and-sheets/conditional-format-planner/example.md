@@ -1,23 +1,30 @@
 # Example: Conditional Format Planner
 
 ## Example input
-App: Google Sheets. Task tracker range A2:F150. Column A is Task, Column D is Due Date, Column E is Status ('Open', 'In Progress', 'Done'). Highlight whole row: red if overdue and not Done, amber if due within 3 days and not Done, light gray if Done.
+App: Google Sheets. Sheet "Tasks", range A2:F200. Columns: A Task, B Owner, C Due date, D Status (Not started, In progress, Done), E Priority, F Notes.
+Want: overdue tasks in light red, tasks due within 3 days in light amber, completed tasks greyed out. Empty rows should stay unformatted.
 
 ## Example output
-### Rule Order & Formulas
-Apply rules in this exact order so **Done** tasks never show as overdue:
+### Formatting Goal
+Make overdue and soon-due tasks easy to spot on the Tasks sheet, while completed tasks fade into the background and empty rows stay clean.
 
-| Priority | Condition | Apply to Range | Custom Formula | Suggested Fill & Text |
+### Rules
+
+| Order | Applies To | Condition | Rule Type or Formula | Format |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Completed | `A2:F150` | `=AND($A2<>"", $E2="Done")` | Fill `#F3F4F6`, dark gray text `#6B7280` |
-| 2 | Overdue | `A2:F150` | `=AND($A2<>"", $E2<>"Done", $D2<>"", $D2<TODAY())` | Fill `#FEE2E2`, dark red text `#991B1B` |
-| 3 | Due in 3 days | `A2:F150` | `=AND($A2<>"", $E2<>"Done", $D2>=TODAY(), $D2<=TODAY()+3)` | Fill `#FEF3C7`, dark amber text `#92400E` |
+| 1 | A2:F200 | Status is Done | Custom formula: `=$D2="Done"` | Grey text #6B6B6B, no fill |
+| 2 | A2:F200 | Due date before today, not done, due date not blank | Custom formula: `=AND($C2<>"", $C2<TODAY(), $D2<>"Done")` | Light red fill #F4CCCC |
+| 3 | A2:F200 | Due within the next 3 days, not done | Custom formula: `=AND($C2<>"", $C2>=TODAY(), $C2<=TODAY()+3, $D2<>"Done")` | Light amber fill #FCE5CD |
 
-### How to Apply in Google Sheets
-1. Select `A2:F150`, then click **Format > Conditional formatting**.
-2. Under **Format rules**, choose **Custom formula is** and paste Priority 1's formula.
-3. Pick the soft fill and text color, click **Done**, then click **Add another rule** for Priorities 2 and 3.
-4. Confirm Priority 1 sits at the top of the rules list (drag the handle on the left if needed).
+### Setup Steps
+1. Select A2:F200, then open Format > Conditional formatting.
+2. Add rule 1 with "Custom formula is" and enter `=$D2="Done"`. Set grey text.
+3. Add rule 2 with `=AND($C2<>"", $C2<TODAY(), $D2<>"Done")` and a light red fill.
+4. Add rule 3 with `=AND($C2<>"", $C2>=TODAY(), $C2<=TODAY()+3, $D2<>"Done")` and a light amber fill.
+5. Drag rule 1 to the top so completed tasks are grey even if their due date has passed.
 
-### Readability Tip
-The `$A2<>""` check ensures empty rows below your active tasks stay clean white instead of turning red.
+### Test Rows
+- Due yesterday, status In progress: light red.
+- Due tomorrow, status Not started: light amber.
+- Due last week, status Done: grey text, no red fill.
+- Empty row: no formatting.

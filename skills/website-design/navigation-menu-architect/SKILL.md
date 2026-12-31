@@ -1,44 +1,50 @@
 ---
 name: navigation-menu-architect
-description: "Organizes a website's top navigation bar, dropdown groups, and footer links so visitors find key pages quickly. Use when a site's menu feels crowded or when planning a new website's page hierarchy."
+description: "Organizes a website top menu, dropdowns, mobile menu and footer links around how visitors look for information, with plain labels and a clear primary action. Use when a menu feels crowded, visitors cannot find key pages, or a new site structure is being planned."
 ---
 
 # Navigation Menu Architect
 
 ## When to use
-- Your website header has too many links and wraps onto two lines on laptops.
-- You are planning a new small-business site and need a clean page map.
-- Visitors keep emailing to ask for pages that already exist on your site.
+- A top menu has grown crowded as pages were added.
+- Visitors or clients say they cannot find services, prices or contact details.
+- A new site needs its page hierarchy and menu planned before design.
 
 ## Inputs to ask for
-1. Type of website (service business, online store, portfolio, or blog).
-2. Full list of existing or planned pages.
-3. The top two actions visitors usually want to complete.
-4. Any mandatory links (login, cart, booking button, or legal pages).
+1. A list of existing or planned pages.
+2. The main audiences and what each comes to do.
+3. The primary action the site wants visitors to take.
+4. Pages that must stay prominent, such as a booking or shop page.
 
 ## Steps
-1. Group all submitted pages by visitor intent rather than internal company departments.
-2. Limit the top navigation bar to 4 to 6 plain-language labels plus one optional action button.
-3. Assign secondary pages to logical dropdown menus with no more than 5 items per dropdown.
-4. Move utility, policy, and low-frequency pages to a structured 3-column footer.
-5. Replace clever or vague menu labels with everyday words visitors immediately recognize.
-6. Check mobile menu depth so every important page sits within two taps.
+1. Group pages by visitor task, not internal departments, and rename staff-only labels.
+2. Keep the top menu to five to seven items; move secondary pages into dropdowns or the footer.
+3. Use dropdowns only for groups of three or more related pages; link a single child directly.
+4. Use labels of one to three words; avoid vague labels like Solutions or More.
+5. Show the primary action as a distinct button at the end of the menu.
+6. Plan the mobile menu in desktop order, with expandable groups and the main action visible.
+7. Put supporting links in the footer: policies, contact details, social profiles, demoted pages.
+8. List pages to merge, rename or remove, each with a reason.
 
 ## Output format
-Return a Markdown blueprint with:
-- `### Top Navigation Bar` (numbered list of top-level items with dropdown sub-items indented)
-- `### Header Action Button` (label and destination)
-- `### Footer Columns` (table with 3 columns showing grouped links)
-- `### Mobile Menu Notes` (2 to 3 short bullets)
-Target length: 180 to 320 words.
+Return a Markdown navigation plan with:
+- `### Navigation Summary` (2 sentences)
+- `### Top Menu` (ordered list; dropdown items indented under their parent)
+- `### Mobile Menu` (order and behaviour)
+- `### Footer Links` (grouped lists)
+- `### Page Changes` table: `Page | Change | Reason` (Change is Rename, Merge, Move or Remove)
+Target length: 220 to 400 words.
 
 ## Quality checklist
-- [ ] Top navigation has 6 or fewer main items.
-- [ ] Every submitted page appears in either the header or footer.
-- [ ] Menu labels use plain words instead of internal jargon.
-- [ ] Dropdowns stay shallow with no nested sub-dropdowns.
+- [ ] Menu groups follow visitor tasks rather than internal structure.
+- [ ] The top menu stays short, with secondary pages moved elsewhere.
+- [ ] Labels are plain and specific.
+- [ ] The primary action is easy to find on desktop and mobile.
+- [ ] Every existing page is placed, merged or marked for removal.
 
 ## Avoid
-- Creating a 'More' or 'Misc' dropdown that hides important pages.
-- Putting social media icons in the top header where they pull visitors away.
-- Linking to the homepage with both the logo and a redundant 'Home' tab when space is tight.
+- Creating dropdowns with only one item.
+- Using clever labels that hide what a page contains.
+- Dropping pages from the menu without saying where they move.
+- Copying a competitor's menu without checking the site's own pages.
+- Missing details (navigation menu architect): list them; still draft from supplied facts; mark gaps [confirm ...].

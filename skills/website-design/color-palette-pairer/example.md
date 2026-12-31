@@ -1,24 +1,47 @@
 # Example: Color Palette Pairer
 
 ## Example input
-Create a light-mode website color palette for a calm, trustworthy neighborhood veterinary clinic called Oakwood Vet. Keep our existing forest green logo color #245C46.
+Business: Fern & Flour, a neighbourhood bakery and cake-order studio launching its first website.
+Feeling wanted: warm, fresh, homemade. Existing brand color: sage green #8FAF8A from the logo.
+Pages: home, cake menu, order form, about. Avoid: bright red, which a nearby competitor uses.
 
 ## Example output
-### Palette Overview
-This light, warm-neutral palette keeps your existing forest green (#245C46) as the main brand anchor while adding a warm terracotta accent for booking buttons. The result feels calm, clean, and welcoming for pet owners.
+### Palette Direction
+The palette keeps the logo's sage green as the brand color and surrounds it with warm cream and soft brown neutrals for a homemade feel. Because sage is too light for small text on cream, a deeper green handles text, links and buttons.
 
 ### Color Roles
 
-| Role | Name | Hex Code | Where to Use | Text Color on Top |
-| :--- | :--- | :--- | :--- | :--- |
-| Page Background | Warm White | `#FAF9F6` | Main site background | `#1F2933` |
-| Card Surface | Soft Oat | `#F1EFEA` | Service cards, FAQ boxes, footer | `#1F2933` |
-| Primary Text | Deep Charcoal | `#1F2933` | Headings and body paragraphs | N/A |
-| Brand Primary | Forest Green | `#245C46` | Logo, section accents, links, secondary buttons | `#FFFFFF` |
-| Call to Action | Warm Terracotta | `#C25934` | Primary "Book a Visit" buttons only | `#FFFFFF` |
-| Border / Muted | Stone Gray | `#D8D5CE` | Card borders, dividers, form outlines | N/A |
+| Role | Color Name | Hex | Where to Use It |
+| :--- | :--- | :--- | :--- |
+| Background | Warm cream | #FBF7F0 | Page background |
+| Surface | Soft oat | #F1E9DC | Cards, menu sections, form panels |
+| Primary text | Cocoa | #3B2F2A | Headings and body text |
+| Secondary text | Walnut | #6B5B52 | Captions, helper text |
+| Brand fill | Sage | #8FAF8A | Large shapes, header band, illustration accents |
+| Primary action | Deep fern | #3F6B45 | Buttons, links, small icons |
+| Border | Linen | #D9CDBB | Card edges, input borders |
+| Error | Brick | #9A3B2E | Form errors, with an icon and message |
 
-### Balance Rule
-- Keep roughly **60–70%** of each page in Warm White and Soft Oat so photos of pets stand out naturally.
-- Use **Forest Green** for headings, icons, and links, and darken it slightly to `#1B4736` on hover.
-- Reserve **Warm Terracotta** strictly for primary booking buttons (darken to `#A64928` on hover) so visitors immediately spot where to click.
+### Contrast Checks
+
+| Text or Element | Foreground | Background | Ratio | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| Body text | #3B2F2A | #FBF7F0 | 12.4:1 | Pass |
+| Helper text | #6B5B52 | #F1E9DC | 5.3:1 | Pass |
+| Button label (white) | #FFFFFF | #3F6B45 | 6.2:1 | Pass |
+| Link text | #3F6B45 | #FBF7F0 | 5.9:1 | Pass |
+| Sage as small text | #8FAF8A | #FBF7F0 | 2.2:1 | Needs darker variant |
+| Error text | #9A3B2E | #FBF7F0 | 6.4:1 | Pass |
+
+### State and Status Rules
+- Hover: darken Deep fern buttons to #345A39; underline links on hover as well as changing color.
+- Focus: 2 px outline in Cocoa #3B2F2A with a 2 px gap, visible on cream and oat.
+- Disabled: Linen background #D9CDBB with Walnut text, plus the word "Unavailable" where relevant.
+- Success: Deep fern with a check icon and the word "Sent".
+- Warning: muted amber #8A5A00 with a warning icon and text label.
+- Error: Brick #9A3B2E with an error icon and a message that says how to fix the field.
+
+### Sample Usage
+- Button: "Order a cake" in white #FFFFFF on Deep fern #3F6B45.
+- Link: "See the cake menu" in Deep fern #3F6B45 on Warm cream #FBF7F0, underlined.
+- Alert: "Please add a pickup date" in Brick #9A3B2E on Soft oat #F1E9DC, preceded by an error icon.

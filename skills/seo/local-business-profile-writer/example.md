@@ -1,34 +1,38 @@
 # Example: Local Business Profile Writer
 
 ## Example input
-Business: Maple Street Alterations (tailor and clothing repair shop in Burlington, Vermont; storefront). Services: pants hemming, zipper replacement, dress tailoring, suit alterations, leather/denim patching. Facts: family-run since 2014, wheelchair-accessible entrance, rush 48-hour hemming available. Logistics: free 30-minute street parking on Maple St, walk-ins welcome for basic hems, appointments recommended for wedding/formal wear.
+Business: Harbour Bike Repairs, a bike repair shop in Falmouth, Cornwall.
+Services: puncture repair, full service, brake adjustment, e-bike servicing.
+Same-day puncture repairs if dropped off before noon.
+Open Tuesday to Saturday.
+Also sells refurbished bikes. Common questions: Do you repair e-bikes? Can I wait while you fix a puncture? Do you sell bikes?
 
 ## Example output
-### Business Description (509 characters)
-Maple Street Alterations is a family-run tailor and clothing repair shop serving Burlington, Vermont since 2014. We specialize in everyday pants hemming, zipper replacements, suit alterations, formal dress tailoring, and durable denim or leather patching. Walk-ins are welcome for simple hems and quick repairs, with 48-hour rush hemming available when you are on a tight schedule. Our Maple Street storefront features a wheelchair-accessible entrance and careful fittings for a comfortable, reliable fit.
+### Business Description
+Harbour Bike Repairs is a bike repair shop in Falmouth, Cornwall, offering puncture repairs, full services, brake adjustments and e-bike servicing. Puncture repairs can often be done the same day if the bike is dropped off before noon. The shop also sells refurbished bikes, checked and serviced before sale. We are open Tuesday to Saturday and welcome commuters, families and leisure riders who need repairs or maintenance. (Character count: about 440)
 
-### Service List
+### Service Descriptions
 
-| Service Name | Short Description |
+| Service | Description |
 | :--- | :--- |
-| Pants Hemming | Clean original or cuffed hems for trousers, jeans, and dress pants, with 48-hour rush service available. |
-| Zipper Replacement | Replace broken or stuck zippers on coats, jackets, jeans, skirts, and backpacks. |
-| Suit Alterations | Jacket sleeve shortening, waist adjustments, and trouser tapering for a tailored fit. |
-| Dress Tailoring | Custom hems, strap adjustments, and bodice fittings for formal and wedding attire. |
-| Denim & Leather Patching | Reinforced mending and patching to extend the life of favorite jeans and jackets. |
+| Puncture repair | Inner tube repair or replacement, often same day if dropped off before noon. |
+| Full service | Complete check and adjustment of gears, brakes, wheels and drivetrain. |
+| Brake adjustment | Brake check, adjustment and pad replacement where needed. |
+| E-bike servicing | Servicing for electric bikes, including brakes, gears and general checks. |
 
-### Helpful Profile Q&As
-**Do I need an appointment?**  
-Walk-ins are welcome for basic hems and zipper repairs. For wedding dresses, formal wear, or full suit fittings, we recommend booking an appointment so we can give you dedicated fitting time.
+### Questions and Answers
+**Do you repair e-bikes?**
+Yes, we offer e-bike servicing, including brakes, gears and general checks.
 
-**Where can I park near the shop?**  
-Free 30-minute street parking is available directly on Maple Street in front of our entrance.
+**Can I get a puncture repaired the same day?**
+Often yes, if you drop the bike off before noon.
 
-**Is your storefront wheelchair accessible?**  
-Yes, our entrance and main fitting area are wheelchair accessible.
+**Do you sell bikes?**
+Yes, we sell refurbished bikes that are checked and serviced before sale.
 
-**Can you do rush alterations?**  
-Yes, 48-hour rush service is available for standard pants hemming—please ask at drop-off.
+**When are you open?**
+We are open Tuesday to Saturday. [confirm opening hours]
 
-### Consistency Reminder
-Match your exact business name (`Maple Street Alterations`), street address, and phone number identically across your website footer and local directories.
+### Facts to Confirm
+- Opening hours for Tuesday to Saturday.
+- Whether e-bike servicing covers all motor types.

@@ -1,41 +1,47 @@
 ---
 name: article-heading-optimizer
-description: "Structures or reorganizes an article's H1, H2, and H3 heading hierarchy so readers can skim effortlessly and subtopics are covered thoroughly. Use when outlining a new SEO article or fixing a messy draft with vague headings."
+description: "Structures or reorganises an article's H1, H2 and H3 headings so readers can skim, each section covers one clear subtopic, and the heading order follows a logical hierarchy. Use when outlining a new article or fixing a draft with vague, repetitive or out-of-order headings."
 ---
 
 # Article Heading Optimizer
 
 ## When to use
-- Your draft article has generic headings like 'Overview' and 'Things to Consider' that tell skimmers nothing.
-- You want to make sure your article answers every natural sub-question around a topic.
-- Your H2 and H3 levels are tangled or out of logical sequence.
+- A draft has vague headings such as Introduction or More Tips that do not tell readers what follows.
+- You are outlining a new article and want headings that match what searchers want to know.
+- Headings skip levels or repeat the same idea in different words.
 
 ## Inputs to ask for
-1. Primary topic or target search query.
-2. Existing headings or rough draft (optional).
-3. Target reader and article goal (how-to, guide, comparison, or explainer).
+1. The article draft or outline, with current headings.
+2. The main search query or reader question.
+3. Related questions readers ask, if known.
+4. Any required sections, such as an FAQ or checklist.
 
 ## Steps
-1. Write one clear, specific H1 that matches the searcher's exact question.
-2. Map 4 to 7 logical H2 sections in the order a reader needs them (basics -> steps/options -> edge cases -> FAQ).
-3. Add concise H3 subheadings only where an H2 genuinely breaks into 2+ sub-parts.
-4. Check that every heading uses natural language instead of forced keyword repetition.
-5. Note 1 to 2 specific content gaps (questions real readers ask) that the new heading structure fills.
-6. Verify clean nesting (H1 -> H2 -> H3, never jumping H1 -> H3).
+1. Identify the main question the article answers and check that the H1 states it clearly.
+2. List the subtopics a reader needs, in the order they need them.
+3. Check the heading hierarchy: one H1, H2 for main sections, H3 for subsections, with no skipped levels.
+4. Rewrite vague headings so each describes its section's content in plain words.
+5. Merge headings that cover the same subtopic and split sections that cover several.
+6. Use question-style headings only where readers actually ask that question.
+7. Include the main topic naturally where it fits, without repeating keywords in every heading.
+8. Check that scanning only the headings gives a fair summary of the article.
 
 ## Output format
-Return a Markdown outline with:
-- `### Optimized Heading Tree` (indented list clearly labeled `H1`, `H2`, `H3` with a 1-line note per H2)
-- `### What Improved` (3 short bullets)
-Target length: 180 to 320 words.
+Return a Markdown plan with:
+- `### Heading Review` (2 sentences)
+- `### Proposed Headings` (outline with H1, H2 and H3)
+- `### Changes` table: `Current Heading | Proposed Heading | Reason`
+Target length: 200 to 400 words.
 
 ## Quality checklist
-- [ ] Exactly one H1 appears at the top.
-- [ ] No heading levels are skipped.
-- [ ] A reader skimming only the headings understands the full arc of the article.
-- [ ] Keywords appear naturally without awkward repetition.
+- [ ] There is one clear H1.
+- [ ] Heading levels are not skipped.
+- [ ] Each heading describes its section.
+- [ ] The outline follows the reader's order of needs.
 
 ## Avoid
-- Stuffing the exact target keyword into every single H2.
-- Using cryptic clever headings that force readers to read the paragraph to understand the topic.
-- Creating H3 headings for single two-sentence notes.
+- Stuffing keywords into headings.
+- Using clever headings that hide the content.
+- Adding headings for sections with little content.
+- Changing heading levels only for visual size.
+- Missing details (article heading optimizer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

@@ -1,42 +1,49 @@
 ---
 name: conditional-format-planner
-description: "Creates clear color-coding rules and custom formulas for Excel or Google Sheets to highlight overdue tasks, low stock, or outliers. Use when you want important rows to stand out visually without turning a sheet into a rainbow."
+description: "Plans color-coding rules for Excel or Google Sheets, choosing built-in conditions or custom formulas, setting rule order, and picking readable colors. Use when overdue tasks, low stock, duplicates or outliers should stand out, or existing highlighting has become confusing."
 ---
 
 # Conditional Format Planner
 
 ## When to use
-- You want overdue tasks or low inventory rows to turn light red automatically.
-- You tried highlighting a whole row based on one column and only the first cell changed color.
-- Your sheet has too many competing colors and you need a calm, readable color system.
+- Rows such as overdue tasks or low stock should stand out without manual coloring.
+- Existing conditional formatting overlaps, conflicts or looks cluttered.
+- A rule needs a formula, for example highlighting a whole row based on one column.
 
 ## Inputs to ask for
-1. Spreadsheet app (Excel or Google Sheets).
-2. Table range (for example, A2:G200) and the key columns driving the rules.
-3. The 2 to 4 conditions you want highlighted (such as Overdue, Due Soon, or Complete).
+1. Spreadsheet app (Excel or Google Sheets) and the sheet or range to format.
+2. Column headers and a few sample rows, including data types.
+3. What should stand out and what it means to the reader.
+4. Existing rules or colors that must stay.
 
 ## Steps
-1. Limit the design to 3 or 4 high-signal rules so colors stay meaningful.
-2. Write exact custom formulas using a locked column (`$E2`) and relative row so the entire row highlights cleanly.
-3. Order rules by priority (most urgent condition first) so overlapping rules do not override alerts.
-4. Assign calm, readable soft fills with dark text (avoid bright neon fills).
-5. Give the exact menu path in Excel or Google Sheets to apply the rules to the target range.
-6. Include one blank-row guard (`$A2<>""`) so empty rows at the bottom do not light up.
+1. Turn each goal into a precise condition with its threshold, such as due before today and status not Done.
+2. Use built-in conditions for simple comparisons, blanks or duplicates; use custom formulas when a rule depends on another column.
+3. Write formulas for the first row of the range, locking columns with $ to format whole rows.
+4. Decide how blanks are treated; add a not-blank test so empty cells are not flagged.
+5. Order rules so the most important wins, using stop-if-true where available.
+6. Limit highlights to two or three colors, and add text or icons when meaning must be clear without color.
+7. Check that text stays readable on each highlight color.
+8. Give test rows that should and should not be highlighted.
 
 ## Output format
-Return a Markdown rule plan with:
-- `### Rule Order & Formulas` table with columns: `Priority | Condition | Apply to Range | Custom Formula | Suggested Fill & Text`
-- `### How to Apply` (3 to 4 numbered steps for the chosen app)
-- `### Readability Tip` (1 sentence)
-Target length: 180 to 320 words.
+Return a Markdown plan with:
+- `### Formatting Goal` (1 to 2 sentences)
+- `### Rules` table: `Order | Applies To | Condition | Rule Type or Formula | Format`
+- `### Setup Steps` (numbered, for the named app)
+- `### Test Rows` (rows that should and should not highlight)
+Target length: 200 to 380 words.
 
 ## Quality checklist
-- [ ] Column letters are locked with `$` while row numbers stay relative.
-- [ ] Blank rows are excluded from triggering alert colors.
-- [ ] Rules are ordered from highest priority to lowest.
-- [ ] Colors use soft, accessible fills with readable text.
+- [ ] Each rule states its exact condition and range.
+- [ ] Custom formulas use correct $ locking for rows or columns.
+- [ ] Blank cells are handled deliberately.
+- [ ] Rule order resolves overlaps.
+- [ ] Colors stay limited and text remains readable.
 
 ## Avoid
-- Assigning 8 different colors that force readers to memorize a legend.
-- Using dark red or bright yellow fills that make black text hard to read.
-- Forgetting `$` on the column letter when highlighting full rows.
+- Using many colors that make the sheet harder to scan.
+- Highlighting blank cells by accident with date or number rules.
+- Writing formulas for the wrong starting row of the range.
+- Relying on color alone for critical warnings.
+- Missing details (conditional format planner): list them; still draft from supplied facts; mark gaps [confirm ...].

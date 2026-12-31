@@ -1,19 +1,22 @@
 # Example: Tone and Style Matcher
 
 ## Example input
-Sample voice (local bike shop newsletter): 'Rainy week out there. If your chain sounds like a bag of gravel, swing by before Saturday's ride—we'll wipe it down, lube it up, and get you rolling quiet in ten minutes. No appointment needed.'
-Draft to rewrite: 'Dear Valued Customer, We are pleased to inform you that our annual Spring Tune-Up Service Package is currently available for $75. This comprehensive offering includes brake adjustments, gear indexing, and wheel truing. Kindly drop off your bicycle at our retail location between Tuesday and Friday to ensure timely completion prior to the weekend.'
+Sample of target style (brand: small bakery newsletter): "Morning! The ovens have been busy since five. Today's special is cardamom buns, still warm at the counter. Pop in before noon if you want one, they usually go early."
+Draft to rewrite: "Dear customers, We are pleased to announce that our seasonal pumpkin loaf is now available for purchase in store. We recommend visiting early in the day, as supplies are limited. Thank you for your continued support."
 
 ## Example output
-### Voice Profile Detected
-- **Short, conversational sentences** with contractions and everyday bike-shop language.
-- **Direct and helpful tone** that skips stiff greetings like 'Dear Valued Customer'.
-- **Practical focus** that tells riders exactly what to do and what happens next.
+### Voice Traits
+- Short, friendly sentences: "The ovens have been busy since five."
+- Casual greeting and direct address: "Morning!" and "Pop in".
+- Sensory, concrete details: "still warm at the counter".
+- Gentle, practical nudges instead of formal recommendations: "they usually go early".
 
 ### Rewritten Draft
-Time to shake off the winter rust. Our Spring Tune-Up is back for $75—we will dial in your brakes, smooth out your shifting, and true your wheels so your bike feels sharp again. Drop your bike off any day Tuesday through Friday, and we will have it ready before the weekend ride.
+Hello! Our seasonal pumpkin loaf is now in store. Come by early in the day to pick one up, as we only bake a limited number. Thanks for supporting us.
 
-### Key Style Adjustments
-- Replaced formal phrasing ('We are pleased to inform you', 'Kindly drop off') with direct, friendly sentences.
-- Translated technical terms like 'gear indexing' into rider-friendly language ('smooth out your shifting') while keeping the $75 price and full service scope intact.
-- Matched the sample's brisk rhythm by tightening the message into three punchy sentences.
+### Style Adjustments
+- Replaced "Dear customers" with a short, friendly greeting.
+- Changed "We are pleased to announce that our seasonal pumpkin loaf is now available for purchase in store" to "Our seasonal pumpkin loaf is now in store."
+- Swapped "We recommend visiting early in the day" for the more direct "Come by early in the day".
+- Shortened "Thank you for your continued support" to "Thanks for supporting us."
+- Kept the facts: the loaf is seasonal, available in store, and baked in limited numbers.

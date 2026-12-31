@@ -1,40 +1,47 @@
 ---
 name: customer-complaint-responder
-description: "Drafts a calm, empathetic, non-defensive reply to an unhappy customer email or message with a clear apology and concrete resolution step. Use when de-escalating mistakes, delays, or service hiccups while keeping goodwill intact."
+description: "Drafts a calm, empathetic reply to an unhappy customer email, review or message, acknowledging the issue, apologising appropriately, explaining the resolution or next step and keeping goodwill, with notes on internal follow-up. Use when responding to mistakes, delays, damaged items or service problems."
 ---
 
 # Customer Complaint Responder
 
 ## When to use
-- An angry or disappointed customer emailed about a late order, mistake, or damaged item.
-- You feel stressed or defensive and want a steady, human response that solves the problem fast.
-- You need to say 'no' to an unreasonable refund demand politely while still offering a fair middle ground.
+- A customer complains about a product, service, delay or mistake.
+- A negative review needs a professional public response.
+- You want to reply calmly without sounding defensive.
 
 ## Inputs to ask for
-1. Summary or pasted text of the customer's complaint.
-2. What actually happened (the factual context).
-3. What concrete resolution you can offer (replacement, partial/full refund, redo, or credit) and timeline.
+1. The complaint and any order or service details.
+2. What went wrong, if known.
+3. Resolution options available, such as replacement, refund or redo.
+4. Channel and tone.
 
 ## Steps
-1. Open by thanking them for speaking up and acknowledging their frustration plainly—no excuses or 'Sorry you feel that way'.
-2. Take clear, calm ownership of what went wrong without blaming coworkers, carriers, or the customer.
-3. State the exact resolution, what the customer needs to do (ideally nothing), and the exact timeline.
-4. Include one brief line on how you are preventing a repeat without over-explaining internal drama.
-5. Close warmly with a direct name and invitation to reply if anything else is needed.
+1. Identify the issue and what the customer wants.
+2. Acknowledge the problem and its impact.
+3. Apologise sincerely when the business is responsible, without over-apologising.
+4. Explain what happened only if known and helpful, without blaming.
+5. Offer a clear resolution or next step based on available options.
+6. For public reviews, keep details private and invite further contact.
+7. Keep the tone respectful even if the complaint is harsh.
+8. Note internal follow-up to prevent repeat issues.
 
 ## Output format
 Return a Markdown reply with:
-- `### Customer Reply Email` (Subject + concise, empathetic body)
-- `### Internal Follow-Up Check` (1 to 2 bullets to make sure the promise is kept)
-Target length: 160 to 280 words.
+- `### Situation Summary` (1 to 2 sentences)
+- `### Reply Draft`
+- `### Internal Follow-Up` (bullets)
+Target length: 180 to 400 words.
 
 ## Quality checklist
-- [ ] Apology is direct and genuine (never 'Sorry if you were inconvenienced').
-- [ ] Concrete resolution and timeline appear clearly by paragraph two.
-- [ ] Tone stays calm, respectful, and completely non-defensive.
-- [ ] Only resolutions authorized by the user are promised.
+- [ ] The reply acknowledges the specific issue.
+- [ ] The resolution or next step is clear.
+- [ ] The tone is calm and respectful.
+- [ ] Public replies avoid sharing private details.
 
 ## Avoid
-- Writing long excuses about how busy your team has been.
-- Using stiff corporate cliches like 'Your feedback is important to us'.
-- Matching an angry customer's sharp tone.
+- Blaming the customer.
+- Making promises the business cannot keep.
+- Admitting legal liability in ways that need professional review.
+- Using generic apologies that ignore the issue.
+- Missing details (customer complaint responder): list them; still draft from supplied facts; mark gaps [confirm ...].

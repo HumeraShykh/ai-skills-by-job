@@ -1,22 +1,30 @@
 # Example: Customer Testimonial Interviewer
 
 ## Example input
-Mode: Polish raw notes. Customer: Devon Morales, Operations Manager at Birchwood Logistics. Where it will appear: service homepage. Raw email reply: 'Hey thanks again for helping us sort out our warehouse SOPs last month. Honestly before we called you every new hire was learning a different way to pack pallets and we were getting way too many damaged box calls. Now everyone follows the one-page photo sheets you made and training a new packer takes two days instead of a full week. Super practical and easy to work with.'
+Business: freelance bookkeeper for small online shops. Interview by email. Use: website services page.
+Customer reply: "Honestly before I was doing it all in spreadsheets at midnight and dreading tax time. I found Sara through a friend. She set up a simple system and now I spend maybe an hour a month on it. She's patient with my questions. I'd tell other shop owners to get help before it piles up." Permission: not yet asked.
 
 ## Example output
-### Pull Quote (1 Sentence)
-> "Training a new packer now takes two days instead of a full week, and everyone follows the same one-page photo sheets."
-> — Devon Morales, Operations Manager, Birchwood Logistics
+### Interview Questions
+1. What was managing your books like before we started working together?
+2. What made you decide to look for help?
+3. What did we set up or change for you?
+4. What has changed in your routine since then?
+5. How would you describe working together?
+6. What would you say to another shop owner considering bookkeeping help?
 
-### Full Testimonial
-> "Before we brought them in, every new hire was learning a different way to pack pallets, and we were dealing with too many damaged-box issues. Now our whole team follows the one-page photo SOPs they built, and training a new packer takes two days instead of a full week. They were practical and easy to work with from start to finish."
-> — Devon Morales, Operations Manager, Birchwood Logistics
+### Permission Request
+Thank you for sharing your experience. May I quote your words on my website services page, with your first name and business type? I will send you the edited version to approve before anything is published.
 
-### Client Approval Note
-Hi Devon,
+### Edited Quotes
+- "Before, I was doing it all in spreadsheets at midnight and dreading tax time."
+- "She set up a simple system and now I spend maybe an hour a month on it."
+- "I'd tell other shop owners to get help before it piles up."
 
-Thank you again for your kind note—I am really glad the photo SOPs are saving your team training time. Would you be comfortable if I featured the short quote below on our website? Feel free to tweak any wording or let me know if you prefer to keep it private:
+### Short Testimonial
+Before working with Sara, this shop owner managed the books in spreadsheets late at night and dreaded tax time. After setting up a simple system, they now spend about an hour a month on bookkeeping and describe Sara as patient with questions.
 
-*[Paste Pull Quote or Full Testimonial above]*
-
-Either way is completely fine—thanks again!
+### Confirm with Customer
+- Permission to use the quotes on the website.
+- Whether to show first name, business type or business name.
+- Approval of the lightly edited quotes.

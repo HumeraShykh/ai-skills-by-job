@@ -1,42 +1,46 @@
 ---
 name: post-purchase-care-email
-description: "Drafts a warm post-purchase order confirmation or delivery-day product-care email that helps customers get the best use from their item and reduces avoidable support tickets. Use when turning first-time buyers into happy repeat shoppers."
+description: "Drafts a warm post-purchase email, such as an order confirmation follow-up or delivery-day care guide, that helps customers use and care for their item, sets expectations and reduces avoidable support questions. Use when improving the experience after purchase for first-time buyers."
 ---
 
 # Post-Purchase Care Email
 
 ## When to use
-- Customers receive your product and email basic setup, washing, or care questions every week.
-- You want to make the unboxing experience thoughtful without immediately pushing another sale.
-- You want to set honest shipping expectations right after checkout.
+- Customers ask the same questions after receiving products.
+- Products need care instructions to last well.
+- You want a helpful follow-up after delivery.
 
 ## Inputs to ask for
-1. Store name and product category.
-2. Trigger timing (right after purchase vs. right around delivery day).
-3. 3 to 4 essential care, setup, or first-use tips customers need to know.
-4. Support contact info and return/help window.
+1. Product and key care instructions.
+2. Delivery and returns details.
+3. Common post-purchase questions.
+4. Tone and support contact.
 
 ## Steps
-1. Write a warm, clear subject line referencing the product they bought.
-2. Open by thanking them genuinely and confirming what to expect next (shipping window or delivery arrival).
-3. Share 3 to 4 crisp, practical first-use or care tips in bullet points so the product lasts longer.
-4. Include one clear support line telling them exactly how to reach a human if anything arrived damaged or confusing.
-5. Keep the message purely helpful—no aggressive upsells in a care email.
+1. Choose the timing: after shipping, on delivery or a few days later.
+2. Thank the customer and confirm what they ordered.
+3. Share clear care or usage instructions.
+4. Set expectations, such as how materials change over time.
+5. Answer common questions briefly.
+6. Include support contact and returns information.
+7. Keep the email helpful rather than promotional.
 
 ## Output format
 Return a Markdown email with:
-- `### Subject Line Options` (2 bullets)
-- `### Email Body` (Warm opener, Care/Setup Bullets, Support Line, Sign-off)
-- `### Send Timing Note` (1 sentence)
-Target length: 180 to 300 words.
+- `### Subject Line and Preview Text`
+- `### Email Body`
+- `### Support and Returns`
+Target length: 180 to 400 words.
 
 ## Quality checklist
-- [ ] All care and setup tips are accurate to the user's product.
-- [ ] Support contact method is unmistakable.
-- [ ] Tone is warm and genuinely useful rather than promotional.
-- [ ] Length scans effortlessly on a phone.
+- [ ] Care instructions are clear and accurate.
+- [ ] Common questions are answered.
+- [ ] Support and returns details are included.
+- [ ] The tone is warm and helpful.
 
 ## Avoid
-- Turning a product-care email into an aggressive cross-sell ad.
-- Burying critical care warnings (like 'do not put in dishwasher') at the bottom.
-- Making unrealistic delivery promises.
+- Turning a care email into a sales pitch.
+- Giving care advice that could damage the product.
+- Leaving out support contact.
+- Overloading the email with promotions.
+- Missing details (post purchase care email): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

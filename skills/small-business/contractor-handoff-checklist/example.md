@@ -1,32 +1,42 @@
 # Example: Contractor Handoff Checklist
 
 ## Example input
-Task: hire a freelance video editor to edit 4 short vertical tutorial clips (45–60 sec each) from raw iPhone footage for our pottery studio's Instagram. Need: trimmed clips, clean burned-in captions in Inter Bold white text with subtle dark shadow, light background music from royalty-free library, exported 1080x1920 MP4 to Google Drive folder '04-Final-Reels'. Check-in: send Clip #1 first by Wednesday May 13 to confirm style, then Clips 2–4 by Monday May 18. Comms: email.
+Task: a virtual assistant will manage my inbox and schedule client calls for my consulting business.
+Deliverables: inbox sorted daily, client calls scheduled, weekly summary of pending items.
+Tools: Gmail, Google Calendar.
+Deadline: start Monday.
+Standards: reply drafts polite, flag urgent emails. Review: weekly check-in on Fridays.
 
 ## Example output
-### 1. Objective & Outcome
-Edit 4 short, engaging vertical pottery tutorial clips (45 to 60 seconds each) from raw iPhone studio footage so they are ready to post directly to our studio Instagram.
+### Task Overview
+Manage my consulting business inbox and schedule client calls, so urgent emails are handled quickly and scheduling takes less of my time.
 
-### 2. Deliverables & Destination
-- **4 finished vertical videos:** 45–60 seconds each, `1080×1920` MP4 (`H.264`), clean audio levels.
-- **File naming:** `2026-05_pottery-clip-01.mp4` through `04.mp4`.
-- **Destination:** Upload finished exports to the shared Google Drive folder `04-Final-Reels`.
+### Deliverables and Deadline
 
-### 3. Reference Materials & Access
-- [ ] Shared Google Drive folder `01-Raw-Footage` (view/download access granted to contractor email).
-- [ ] Shared upload folder `04-Final-Reels` (editor access granted).
-- [ ] Brand style note: **Inter Bold** white captions with subtle dark drop shadow; keep captions centered in the middle-lower safe zone (above Instagram caption overlay).
-- [ ] Link to 1 past studio Reel showing our preferred calm pacing.
-
-### 4. Quality Standards
-- Cut pauses, camera bumps, and filler 'ums' tightly so the first 3 seconds jump straight into the pottery demo.
-- Proofread every burned-in caption word for spelling (especially pottery terms like *bisque*, *slip*, and *glaze*).
-- Keep background music soft (royalty-free track only) so the spoken voice stays effortless to hear on phone speakers.
-
-### 5. Timeline & Check-Ins
-
-| Milestone | Date | Channel |
+| Deliverable | Format | Deadline |
 | :--- | :--- | :--- |
-| Clip #1 first cut (style & caption check) | Wednesday, May 13 | Email link to Drive |
-| Feedback returned within 24 hours | Thursday, May 14 | Email |
-| Final delivery of Clips #1–#4 | Monday, May 18 | Google Drive (`04-Final-Reels`) + Email |
+| Inbox sorted | Gmail labels for clients, admin and newsletters | Daily, by end of day |
+| Client calls scheduled | Google Calendar events with client details | As requests arrive |
+| Weekly summary of pending items | Short email or document | Every Friday before the check-in |
+
+Starting Monday.
+
+### Access and Materials
+- Gmail and Google Calendar access shared through account permissions or a password manager, not by sending passwords in plain text.
+- Label guide for sorting emails.
+- List of current clients.
+
+### Quality Standards
+- Reply drafts are polite, clear and signed with my name.
+- Urgent emails, such as client issues or deadlines, are flagged the same day.
+- Calendar events include the client's name, topic and meeting link or phone number.
+
+### Communication and Review
+- Questions can be sent by email or message during working hours.
+- Weekly check-in on Fridays to review the summary and adjust the process.
+
+### Contractor Confirmation
+- [ ] I understand the daily and weekly deliverables.
+- [ ] I have access to Gmail and Google Calendar.
+- [ ] I know how to flag urgent emails.
+- [ ] I know when the Friday check-in takes place.

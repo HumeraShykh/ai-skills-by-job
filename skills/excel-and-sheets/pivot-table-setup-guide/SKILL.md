@@ -1,44 +1,50 @@
 ---
 name: pivot-table-setup-guide
-description: "Designs the exact Rows, Columns, Values, and Filters for an Excel or Google Sheets pivot table to answer specific business questions. Use when you have a long data table and want a clean summary without writing complex formulas."
+description: "Designs the rows, columns, values, filters, grouping and calculated fields for an Excel or Google Sheets pivot table that answers a specific business question, and explains how to build it. Use when a long data table needs a clear summary without complex formulas."
 ---
 
 # Pivot Table Setup Guide
 
 ## When to use
-- You have hundreds of sales, expense, or support rows and need a quick monthly summary.
-- You open the Pivot Table editor and do not know which field goes into Rows versus Values.
-- You want to group dates by month or quarter and sort top performers cleanly.
+- You have a long table and need totals, counts or averages by category, date or person.
+- A pivot table exists but shows the wrong grouping, totals or layout.
+- You need to compare two dimensions, such as sales by month and channel.
 
 ## Inputs to ask for
 1. Spreadsheet app (Excel or Google Sheets).
-2. Exact list of column headers in your data table.
-3. The 1 to 3 business questions you want the summary to answer.
-4. Any records that should be excluded (such as canceled orders or test rows).
+2. Column headers and a few sample rows, with data types.
+3. The question the pivot table should answer.
+4. Any filters, date grouping or layout preferences.
 
 ## Steps
-1. Check that the source data is flat (one header row, no merged cells, no subtotal rows inside the table).
-2. Map each business question to the exact Pivot Table areas: Rows, Columns, Values, and Filters.
-3. Specify the aggregation method (SUM, COUNT, AVERAGE) and number format for each Value field.
-4. Explain how to group date fields by Month or Quarter if time trends are requested.
-5. Add sorting instructions so the highest or most recent items appear first.
-6. Include one quick sanity check to verify the pivot grand total matches the raw data.
+1. Check the source: one header row, no blank rows inside the data, consistent data types.
+2. Turn the question into pivot areas: rows, columns, summarized values and filters.
+3. Choose Sum for amounts, Count for records, Average for typical values; count ID columns instead of summing.
+4. Group dates by month, quarter or year when the question is about periods.
+5. Add filters such as excluding refunds or selecting one region.
+6. Use calculated fields only when the source lacks a needed measure.
+7. Use tabular layout for reading and copying, with subtotals only where helpful.
+8. Give a check total to compare with a simple SUM or COUNT on the source.
 
 ## Output format
 Return a Markdown setup guide with:
-- `### Before You Insert the Pivot Table` (2 short prep checks)
-- `### Exact Field Placement` table with columns: `Pivot Area | Field Name | Setting / Aggregation`
-- `### Sorting & Formatting` (3 numbered steps)
-- `### Sanity Check` (1 verification step)
-Target length: 180 to 320 words.
+- `### Question Answered` (1 sentence)
+- `### Data Preparation` (bullets)
+- `### Pivot Setup` table: `Area | Field | Setting` (Area is Rows, Columns, Values or Filters)
+- `### Build Steps` (numbered, for the named app)
+- `### Check the Result` (1 to 2 checks)
+Target length: 200 to 400 words.
 
 ## Quality checklist
-- [ ] Every column name matches the user's stated headers.
-- [ ] Aggregation (SUM vs. COUNT) is explicitly named.
-- [ ] Exclusions are placed cleanly in the Filters area.
-- [ ] Steps match the user's chosen spreadsheet app.
+- [ ] Pivot areas match the question being asked.
+- [ ] The summary type suits the field, with Count used for IDs.
+- [ ] Date grouping matches the period in the question.
+- [ ] Source data issues are listed before building.
+- [ ] A check compares the pivot with the source data.
 
 ## Avoid
-- Putting high-cardinality text fields (like customer notes) into Columns.
-- Leaving out date grouping instructions when the user asks for monthly totals.
-- Assuming the user knows where pivot menus live without clear labels.
+- Summing ID or code columns that should be counted.
+- Building a pivot on data with blank header cells or merged cells.
+- Grouping by day when the question asks about months.
+- Adding calculated fields that duplicate existing columns.
+- Missing details (pivot table setup guide): list them; still draft from supplied facts; mark gaps [confirm ...].

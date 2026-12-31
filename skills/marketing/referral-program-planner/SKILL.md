@@ -1,45 +1,48 @@
 ---
 name: referral-program-planner
-description: "Designs a simple word-of-mouth referral offer, clear eligibility rules, and ready-to-send share messages for happy customers. Use when you get occasional referrals naturally and want a straightforward system to encourage more."
+description: "Designs a simple, fair referral programme with eligibility rules, rewards for both sides, tracking steps and ready-to-send share messages for happy customers. Use when customers already recommend you occasionally and you want a clear, honest way to encourage and thank them."
 ---
 
 # Referral Program Planner
 
 ## When to use
-- Happy customers already recommend you informally, and you want to thank them consistently.
-- You need a low-tech referral program that works via email or simple coupon codes.
-- You want natural share messages customers do not feel embarrassed forwarding to a friend.
+- Customers already refer friends informally and you want to thank them.
+- You want a referral offer that is simple to explain and track.
+- An existing referral programme is confusing or rarely used.
 
 ## Inputs to ask for
-1. Your business type and average order or project value.
-2. What reward you can comfortably afford (discount, account credit, free add-on, or gift card).
-3. When a referral should count as completed (first paid order, completed session, or signed contract).
-4. How you will track referrals (coupon code, 'Referred by' form field, or email intro).
+1. The product or service and typical customer relationship.
+2. Rewards you can afford to offer, if any.
+3. How referrals can be tracked, such as codes or booking notes.
+4. Channels customers use to share recommendations.
 
 ## Steps
-1. Design a simple two-sided reward structure (something for the referrer and something for the friend) that fits the user's margins.
-2. Write 4 to 5 plain-English program rules covering eligibility, timing, and payout.
-3. Pick the exact trigger moment to invite customers to refer (right after a positive milestone).
-4. Draft one short email inviting existing customers to join the referral program.
-5. Write 2 casual forwardable messages (one email/text snippet, one short note) that sound like a real human.
-6. Keep tracking simple enough to run in a basic spreadsheet if no software is used.
+1. Decide the goal: thank existing referrers, encourage new referrals, or both.
+2. Choose rewards that fit the business, such as a credit, small gift or added service; rewards can be one-sided or two-sided.
+3. Write simple eligibility rules: who can refer, what counts as a referral, and when the reward is given.
+4. Plan tracking with a simple method, such as a referral code or asking new customers who referred them.
+5. Check that rewards and terms are clear and lawful for your location, and avoid rewarding positive reviews.
+6. Write short share messages customers can send in their own words.
+7. Plan how to thank referrers and review the programme after a set period.
 
 ## Output format
 Return a Markdown plan with:
-- `### Offer Structure` (2 to 3 bullets)
-- `### Simple Program Rules` (4 bullets)
-- `### Best Moment to Ask` (1 to 2 sentences)
-- `### Invitation Email` (subject + short body)
-- `### Forwardable Friend Note` (2 to 3 lines)
-Target length: 220 to 380 words.
+- `### Programme Summary` (2 sentences)
+- `### Rewards and Rules` (bullets)
+- `### Tracking Steps` (numbered)
+- `### Share Messages` (2 to 3 short messages)
+- `### Review Plan` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Reward is clear, fair, and easy to explain in one sentence.
-- [ ] Payout happens only after a real completed purchase or booking.
-- [ ] Forwardable message sounds natural, not like an ad.
-- [ ] Tracking method requires no complex software.
+- [ ] Rules are simple enough to explain in a few lines.
+- [ ] Rewards fit the business and are clearly described.
+- [ ] Tracking is realistic for the tools available.
+- [ ] Share messages sound natural and honest.
 
 ## Avoid
-- Complicated point tiers or fine print nobody remembers.
-- Cringey share templates full of exclamation marks and hype.
-- Offering rewards that eat more than your profit margin.
+- Rewarding customers for leaving positive reviews.
+- Creating complex tiers that are hard to explain.
+- Pressuring customers to share with many contacts.
+- Promising growth results from the programme.
+- Missing details (referral program planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

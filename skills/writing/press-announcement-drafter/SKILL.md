@@ -1,44 +1,52 @@
 ---
 name: press-announcement-drafter
-description: "Drafts a factual, journalist-ready company or product announcement formatted in standard press-release structure without marketing fluff. Use when sharing a new launch, partnership, local event, or milestone with media or community outlets."
+description: "Drafts a factual press announcement in standard release structure, with a clear headline, lead paragraph, supporting details, quotes supplied by the organisation and media contact details. Use when sharing a launch, partnership, event, appointment or milestone with journalists, local outlets or community listings."
 ---
 
 # Press Announcement Drafter
 
 ## When to use
-- You are launching a new product, store location, or community program and want local press coverage.
-- You need a clean announcement for a partner newsletter or company newsroom.
-- Your draft reads like a sales brochure and needs neutral journalistic structure.
+- An organisation wants to announce news to local media or community outlets.
+- A draft announcement reads like an advertisement rather than news.
+- Event details, quotes or contact information need to be organised into a release.
 
 ## Inputs to ask for
-1. Who is making the announcement, what is new, when it happens, and where.
-2. Why it matters to customers or the local community (1 to 2 concrete facts).
-3. One factual quote from a founder, director, or partner (with name and title).
-4. Media contact name, email, and website link.
+1. The news and why it matters now.
+2. Key facts: who, what, when, where, and any figures supplied.
+3. Approved quotes with names and titles.
+4. Media contact details and any boilerplate description.
 
 ## Steps
-1. Write a factual, specific headline under 15 words with no hype adjectives.
-2. Open with a dateline (CITY, Date) and a lead paragraph answering Who, What, When, Where, and Why in 2 to 3 sentences.
-3. Add 2 short body paragraphs giving concrete details, availability, or pricing facts.
-4. Insert the attributed quote cleanly in the middle to add human perspective.
-5. Close with a 2-sentence 'About [Organization]' boilerplate and media contact block.
-6. Strip out superlatives like 'world-class', 'leading', or 'groundbreaking'.
+1. Confirm the news angle: what is new and why it matters to the outlet's readers.
+2. Write a headline that states the news in plain words, without slogans.
+3. Write a lead paragraph covering who, what, when, where and why in two or three sentences.
+4. Add supporting paragraphs with details, background and supplied figures only.
+5. Include quotes exactly as approved; if none were supplied, add a marked slot for a quote.
+6. Add practical details for events, such as date, time, location and how to attend.
+7. End with media contact details and a short boilerplate if provided.
+8. Flag any missing facts rather than filling them in.
 
 ## Output format
-Return a Markdown press announcement with:
-- `**FOR IMMEDIATE RELEASE**` header and Headline
-- Dateline + Lead Paragraph
-- 2 Body Paragraphs + Attributed Quote
-- `### About [Organization]` and `### Media Contact`
-Target length: 220 to 380 words.
+Return a Markdown release with:
+- `### Headline`
+- `### Dateline and Lead`
+- `### Details` (2 to 3 short paragraphs)
+- `### Quote`
+- `### Event Details` (if applicable)
+- `### Media Contact`
+- `### Facts to Confirm` (bullets, or "None")
+Target length: 250 to 450 words.
 
 ## Quality checklist
-- [ ] Lead paragraph answers Who, What, When, Where, and Why.
-- [ ] Tone is neutral, third-person, and factual.
-- [ ] No unverified superlatives or hype phrases appear.
-- [ ] Contact details and availability facts match user input.
+- [ ] The headline states the news plainly.
+- [ ] The lead covers the key facts.
+- [ ] Only supplied figures and quotes are used.
+- [ ] Media contact details are included or marked missing.
+- [ ] Missing facts are listed for confirmation.
 
 ## Avoid
-- Writing in first-person ('We are so excited to announce!').
-- Burying the actual news in paragraph four.
-- Inventing quotes, statistics, or partner endorsements.
+- Writing promotional slogans instead of news.
+- Inventing quotes or attributing words to people.
+- Burying the news below background information.
+- Adding superlatives that cannot be supported.
+- Missing details (press announcement drafter): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

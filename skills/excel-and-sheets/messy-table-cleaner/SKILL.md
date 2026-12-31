@@ -1,43 +1,50 @@
 ---
 name: messy-table-cleaner
-description: "Gives step-by-step cleanup rules and helper formulas to fix inconsistent dates, extra spaces, mixed casing, and duplicate rows in a spreadsheet. Use when preparing a raw CSV export for reporting or mailing."
+description: "Gives step-by-step cleanup rules, helper formulas and checks for fixing inconsistent dates, extra spaces, mixed casing, split columns, mixed units and duplicate rows in a spreadsheet. Use when preparing a raw CSV export, form responses or a shared list for reporting, lookups or mail merge."
 ---
 
 # Messy Table Cleaner
 
 ## When to use
-- You exported a contact or order CSV full of extra spaces, ALL CAPS names, and mixed date formats.
-- Duplicate rows are skewing your totals and you need a safe way to spot them first.
-- You want repeatable cleanup steps without overwriting your original raw data.
+- A CSV export or form response sheet has inconsistent dates, spacing, casing or duplicates.
+- Lookups or pivot tables fail because the same value is written in several ways.
+- A list must be cleaned before a mail merge, import or handover.
 
 ## Inputs to ask for
 1. Spreadsheet app (Excel or Google Sheets).
-2. Column headers and 3 to 5 example messy rows.
-3. Which fields matter most for matching duplicates (such as email or order ID).
-4. Desired final format for dates, names, or phone numbers.
+2. Column headers and 5 to 15 sample rows showing the problems.
+3. What the cleaned data will be used for.
+4. Rules that matter, such as date format, country or required columns.
 
 ## Steps
-1. Instruct the user to keep the raw export untouched on a `Raw_Data` tab and clean on a `Clean_Data` tab.
-2. Identify every data quality issue visible in the sample rows (whitespace, casing, dates, duplicates, blanks).
-3. Provide one exact helper formula per messy column to standardize values safely.
-4. Give a duplicate-flagging formula using COUNTIF so the user can inspect duplicates before deleting anything.
-5. Add a short final check to convert formulas to static values once verified.
-6. Summarize the cleanup sequence in order so dependent fixes happen cleanly.
+1. Duplicate the raw data to a backup tab before changing anything.
+2. Profile each column: distinct formats, odd values and blanks.
+3. Fix invisible problems first: TRIM for extra spaces, SUBSTITUTE or CLEAN for non-breaking spaces.
+4. Standardize casing with PROPER, UPPER or LOWER only where casing has no meaning.
+5. Convert text dates carefully, confirming whether the source is day-first or month-first.
+6. Split combined columns with SPLIT, TEXTSPLIT or Text to Columns, then check odd rows.
+7. Find duplicates with COUNTIF, and decide whether they are true repeats before removing them.
+8. Keep cleanup formulas in helper columns, then paste values once checked.
+9. Finish with counts of rows, blanks and remaining odd values.
 
 ## Output format
 Return a Markdown cleanup plan with:
-- `### Issues Spotted` (bulleted list)
-- `### Column Cleanup Formulas` table with columns: `Column | Problem | Helper Formula | Result Example`
-- `### Safe Duplicate Check` (formula and 2-step review instruction)
-Target length: 200 to 360 words.
+- `### Problems Found` table: `Column | Problem | Example`
+- `### Cleanup Steps` (numbered, each with a formula or menu action)
+- `### Duplicate Decision` (how duplicates are identified and handled)
+- `### Final Checks` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Original raw data is preserved on its own tab.
-- [ ] Every messy column from the sample has a concrete formula.
-- [ ] Duplicates are flagged for review before deletion.
-- [ ] Formulas match the requested spreadsheet app.
+- [ ] A backup of the raw data is part of the plan.
+- [ ] Cleaning rules match the problems visible in the sample rows.
+- [ ] Date order is confirmed rather than assumed.
+- [ ] Duplicates are reviewed before removal.
+- [ ] Final checks confirm row counts and remaining issues.
 
 ## Avoid
-- Telling the user to run destructive Find & Replace across the whole sheet blindly.
-- Deleting duplicates without checking which row has newer information.
-- Writing complicated regex formulas when TRIM, CLEAN, and PROPER work.
+- Editing the only copy of the raw data.
+- Applying PROPER to codes, emails or product IDs where casing matters.
+- Deleting duplicates that are actually separate records.
+- Assuming day-first or month-first dates without checking.
+- Missing details (messy table cleaner): list them; still draft from supplied facts; mark gaps [confirm ...].

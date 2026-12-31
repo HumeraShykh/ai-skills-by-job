@@ -1,37 +1,39 @@
 # Example: Customer Review Miner
 
 ## Example input
-Goal: update product page & cut returns for our ceramic travel coffee mug. Pasted 8 reviews:
-1) 'Keeps coffee hot for 2 hours and tastes clean with no metallic flavor. Lid is a bit tight at first.' (5★)
-2) 'Love the ceramic lining! Fits my car cup holder easily.' (5★)
-3) 'Nice feel in hand, but leaked slightly when tossed sideways in my backpack.' (3★)
-4) 'No metal taste at all, finally! Wish it were dishwasher safe though.' (4★)
-5) 'Great for desk and car, not leakproof for tossing in a gym bag.' (3★)
-6) 'Fits Honda cup holder, keeps tea warm through my commute, easy to sip.' (5★)
-7) 'Arrived cracked on the rim because the box had thin padding.' (2★)
-8) 'Zero metallic taste and comfortable matte grip. Hand-wash only is fine by me.' (5★)
+Product: our insulated lunch bag. 12 pasted reviews (sample):
+1 (5 stars) Keeps food cold until lunch, love the size. / 2 (2 stars) Zip broke after a month. / 3 (4 stars) Good size but the strap is uncomfortable. / 4 (5 stars) Perfect for work, easy to clean.
+5 (1 star) Zip stuck on day one. / 6 (4 stars) Keeps things cool, wish it had a pocket inside. / 7 (3 stars) Strap digs into shoulder. / 8 (5 stars) Great size for meal prep containers.
+9 (2 stars) Lining stained easily. / 10 (4 stars) Nice design, zip feels flimsy. / 11 (5 stars) Easy to clean and fits my containers. / 12 (3 stars) Delivery was late but bag is fine.
 
 ## Example output
-### Review Snapshot
-Analyzed 8 pasted reviews: 5 positive (4–5★), 2 mixed (3★), and 1 negative (2★).
+### Overview
+All 12 reviews were analysed and none were removed. The most common praise is size and ease of cleaning, while the most common complaints concern the zip and the shoulder strap.
 
-### What Buyers Praise
-- **Clean taste with ceramic lining (4 mentions):** Repeatedly highlighted as the top reason buyers love the mug.
-- **Car cup holder fit (2 mentions):** Fits standard commuters' cup holders easily.
-- **Comfortable grip & heat retention (2 mentions):** Warm through a commute with a pleasant matte feel.
+### Themes
 
-### Recurring Pain Points
-- **Not leakproof when tilted in bags (2 mentions):** Both 3-star reviews expected backpack/gym-bag leakproofing.
-- **Shipping breakage (1 mention):** Cracked rim linked directly to thin box padding.
-- **Hand-wash only / tight initial lid (2 mentions):** Minor friction points buyers wish they knew upfront.
+| Theme | Praise Count | Complaint Count | Representative Quote |
+| :--- | :--- | :--- | :--- |
+| Size and fit | 3 | 0 | "Great size for meal prep containers." |
+| Keeps food cold | 2 | 0 | "Keeps food cold until lunch, love the size." |
+| Cleaning | 2 | 1 | "easy to clean" / "Lining stained easily." |
+| Zip quality | 0 | 3 | "Zip broke after a month." |
+| Shoulder strap | 0 | 2 | "Strap digs into shoulder." |
+| Inside pocket | 0 | 1 | "wish it had a pocket inside." |
+| Delivery | 0 | 1 | "Delivery was late but bag is fine." |
 
-### Exact Customer Phrasing
-- "no metallic flavor" / "Zero metallic taste"
-- "Fits my car cup holder easily"
-- "Great for desk and car, not leakproof for tossing in a gym bag"
-- "comfortable matte grip"
+### Customer Language
+- "easy to clean"
+- "fits my containers"
+- "zip feels flimsy"
+- "strap is uncomfortable"
 
-### Actionable Improvements
-1. **Clarify lid limits on the product page:** State clearly in the bullets: *Splash-resistant lid for desks and car cup holders—not designed to be tossed sideways in bags.* This prevents mismatched expectations and 3-star returns.
-2. **Call out 'Hand-wash recommended' upfront:** Put care instructions visibly near the specs so buyers are never surprised.
-3. **Upgrade rim padding in shipping boxes:** Add a thicker cardboard collar around the top rim to prevent transit cracks.
+### Implications
+- Review zip quality with the supplier, as three reviews mention zip problems.
+- Consider strap comfort, mentioned in two reviews.
+- Highlight size for meal prep containers and ease of cleaning in product copy.
+- An inside pocket was requested once and could be considered for future versions.
+
+### Limits
+- Twelve reviews is a small sample and may not reflect all customers.
+- Reviews do not show when bags were bought, so product changes cannot be compared.

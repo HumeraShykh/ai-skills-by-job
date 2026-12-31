@@ -1,22 +1,27 @@
 # Example: Source Credibility Checker
 
 ## Example input
-Context: citing in a small-business marketing report. Source excerpt: 'According to a widely cited study, 88% of small businesses that switch to AI chatbots triple their leads within 60 days.' Published on a chatbot vendor's blog in 2026, author listed as 'Marketing Team', no link to the study, no sample size given.
+Claim: "85% of small businesses fail because of poor marketing." Found in a blog post by a marketing agency, published 2019, no sources linked.
+Use: citing in a presentation to small business owners.
 
 ## Example output
-### Credibility Verdict
-**Find a Better Primary Source.** This statistic has strong commercial bias and lacks basic evidence—there is no named study, no sample size, no methodology, and no link to original data.
+### Source Summary
+The claim appears in a 2019 blog post by a marketing agency and does not link to any source. It is a strong, general statement that needs a traceable origin before it is cited.
 
-### 5-Point Check
+### Credibility Checks
 
-| Factor | Assessment | Notes |
+| Check | Finding | Concern Level |
 | :--- | :--- | :--- |
-| Primary vs. Secondary | Unverified secondary claim | Says 'widely cited study' without naming the researchers or linking to the report. |
-| Potential Bias | High | Published directly on a chatbot vendor's blog promoting the exact product category praised by the stat. |
-| Recency & Scope | Unclear | Blog post is dated 2026, but the underlying study's year, industry, and country are missing. |
-| Methodology & Sample | Missing | No mention of how many businesses were surveyed, how 'leads' were defined, or whether results were self-reported. |
-| Claim Plausibility | Suspicious | 'Triple leads in 60 days for 88% of businesses' is unusually uniform and likely reflects selective wording or a misquoted source. |
+| Original source | No study, survey or dataset is named | High |
+| Publisher | A marketing agency that sells marketing services, which may benefit from the claim | Medium |
+| Recency | Published in 2019 | Medium |
+| Evidence | No method, sample or definition of failure given | High |
+| Context | "Fail" and "because of" are not defined; causes of closure are often mixed | High |
 
-### How to Verify Further
-- Search the exact phrase `"88%" small businesses chatbots` in quotation marks to see if an original research report exists and read its actual wording.
-- Replace this stat with an independent benchmark from a named survey (such as a university study, trade association report, or published benchmark with disclosed sample size and year).
+### Credibility Rating
+Weak. The claim has no traceable source, no method and an interested publisher, so it should not be cited as a fact in its current form.
+
+### How to Verify
+- Search for official business statistics on survival rates from a national statistics office.
+- Look for research that studies reasons for business closure and check how reasons were measured.
+- If no reliable source supports the figure, describe the point without the statistic.

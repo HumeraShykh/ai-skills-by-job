@@ -1,42 +1,47 @@
 ---
 name: product-bundle-namer-and-pitch
-description: "Creates clear bundle names, transparent value-breakdown copy, and 'What Is Inside' bullets for ecommerce product kits and gift sets. Use when grouping complementary items to raise average order value or launch seasonal gift boxes."
+description: "Creates clear bundle names, a short pitch, contents list and transparent value explanation for product kits, sets and gift boxes, using real prices and contents. Use when grouping complementary products into bundles or seasonal gift sets for an online shop."
 ---
 
 # Product Bundle Namer and Pitch
 
 ## When to use
-- You want to group 2 to 4 complementary products into a starter kit or gift box.
-- Shoppers ignore your current bundle because it is unclear what is inside or how much they save.
-- You want 3 clear bundle name options and ready-to-paste product-page copy.
+- You want to group complementary products into a bundle.
+- A gift set needs a clear name and description.
+- Existing bundle names are confusing or unclear about contents.
 
 ## Inputs to ask for
-1. Exact list of items included in the bundle and their individual prices.
-2. Bundle price (and exact dollar/percentage savings, if any).
-3. Who the bundle is ideal for (beginner, gift buyer, or restock shopper).
+1. Products included and their individual prices.
+2. Bundle price, if set.
+3. Target customer or occasion.
+4. Tone.
 
 ## Steps
-1. Calculate the exact standalone total and exact dollar/percentage savings accurately from the user's numbers.
-2. Brainstorm 3 clear, descriptive bundle names (avoiding vague names that hide what is inside).
-3. Write a crisp 2-sentence pitch explaining why these items work better together.
-4. Create a clean 'What Is Included' table showing each item, size/spec, and individual value.
-5. Add a short 'Who This Kit Is For' bullet block to help shoppers self-select confidently.
+1. Identify why the products belong together.
+2. Suggest three bundle names that are clear and fit the tone.
+3. Write a short benefit-led pitch explaining who the bundle is for and why it is useful, grounded only in supplied facts.
+4. List contents clearly.
+5. Explain value transparently using real prices, such as individual prices compared with bundle price.
+6. Avoid exaggerating savings.
+7. Add gift or occasion notes if relevant.
 
 ## Output format
 Return a Markdown bundle kit with:
-- `### 3 Bundle Name Options` (with 1-line rationale each)
-- `### Bundle Pitch` (2 sentences)
-- `### What Is Inside & Savings Breakdown` (table: `Item | Details | Individual Price` + Bundle Total row)
-- `### Ideal For` (2 to 3 bullets)
-Target length: 180 to 320 words.
+- `### Bundle Name Options` (3 bullets)
+- `### Bundle Pitch`
+- `### What Is Inside` (bullets)
+- `### Value Explanation`
+Target length: 150 to 380 words.
 
 ## Quality checklist
-- [ ] Arithmetic for standalone total and bundle savings is 100% accurate.
-- [ ] Bundle names clearly signal what is inside or who it helps.
-- [ ] Every included item and size matches the user's input.
-- [ ] No fake inflated 'compare at' prices are invented.
+- [ ] Names are clear and fit the tone.
+- [ ] Contents are listed accurately.
+- [ ] Value explanation uses real prices.
+- [ ] Savings are not exaggerated.
 
 ## Avoid
-- Inflating individual prices to invent a fake discount.
-- Giving cute abstract names ('The Aura Collection') that leave buyers guessing what is in the box.
-- Bundling random unrelated leftovers just to clear shelves.
+- Inventing savings or prices.
+- Using vague names that hide contents.
+- Making unsupported claims.
+- Creating bundles of unrelated products.
+- Missing details (product bundle namer and pitch): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

@@ -1,40 +1,49 @@
 ---
 name: customer-testimonial-interviewer
-description: "Creates short, natural interview questions to ask happy customers and turns their raw replies into clean, permission-ready quotes. Use when collecting authentic social proof for a website or proposal."
+description: "Prepares short, neutral interview questions for willing customers and turns their real replies into clear, permission-ready quotes and a short testimonial, without adding claims they did not make. Use when collecting authentic customer feedback for a website, proposal, case study or portfolio."
 ---
 
 # Customer Testimonial Interviewer
 
 ## When to use
-- Happy clients want to write a testimonial but do not know what to say beyond 'Great job!'.
-- You have raw email praise or call notes and want to tighten them into a clean quote for client approval.
-- You want specific, believable testimonials without putting words in anyone's mouth.
+- Happy customers are willing to share feedback but you need good questions to ask.
+- Customer replies are long or rambling and need light editing for a website.
+- A proposal or case study needs a real customer quote with permission.
 
 ## Inputs to ask for
-1. Mode: either 'Prepare questions' (give your product/service) OR 'Polish raw notes' (paste the customer's exact words).
-2. Where the quote will appear (homepage, case study, or proposal).
-3. Customer's name and role/context (if polishing).
+1. The product or service and the type of customer.
+2. How the interview will happen: call, email or form.
+3. Where the testimonial will be used.
+4. Customer replies, if already collected.
 
 ## Steps
-1. If preparing questions: write 5 short, open-ended questions covering Before, Hesitation, Experience, Specific Result, and Who They Would Recommend It To, plus a 3-line invite email.
-2. If polishing raw notes: tighten grammar and filler words ('um', 'like') strictly without changing meaning or inventing facts.
-3. Offer 2 lengths from the raw reply: a 1-sentence pull quote and a 3-sentence full testimonial.
-4. Always include a short approval message the user can send back to the customer before publishing.
-5. Verify that every word in a polished quote stays faithful to the customer's actual statement.
+1. Plan a short interview of five to eight questions that takes little of the customer's time.
+2. Ask about the situation before, why they chose the product or service, what happened, and what they would tell someone considering it.
+3. Use open, neutral questions; avoid questions that suggest the answer, such as asking how much they loved it.
+4. Include a question asking permission to use their words, name and role.
+5. When editing replies, keep the customer's meaning and wording; trim filler and fix grammar lightly.
+6. Never add results, numbers or praise the customer did not say.
+7. Select one or two quotes that are specific, and draft a short testimonial paragraph if useful.
+8. List permission status and anything to confirm with the customer.
 
 ## Output format
 Return a Markdown pack with:
-- For questions mode: `### Invite Note` + `### 5 Short Questions`
-- For polish mode: `### Pull Quote (1 Sentence)` + `### Full Testimonial` + `### Client Approval Note`
-Target length: 180 to 320 words.
+- `### Interview Questions` (numbered, 5 to 8)
+- `### Permission Request` (short message)
+- `### Edited Quotes` (1 to 3 quotes, if replies were provided)
+- `### Short Testimonial` (optional, 2 to 4 sentences)
+- `### Confirm with Customer` (bullets)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Questions avoid leading phrasing that pushes fake praise.
-- [ ] Polished quotes never invent numbers, results, or feelings not in the raw text.
-- [ ] An explicit customer approval message is included before publishing.
-- [ ] Output is concise and immediately usable.
+- [ ] Questions are open and neutral.
+- [ ] Quotes keep the customer's meaning.
+- [ ] No results or praise are added.
+- [ ] Permission is requested before use.
 
 ## Avoid
-- Fabricating testimonials or exaggerating a customer's words.
-- Sending customers a 20-question survey they will ignore.
-- Publishing edited quotes without asking the customer to sign off first.
+- Writing testimonials on behalf of customers.
+- Leading questions that push for positive answers.
+- Editing quotes so heavily that the meaning changes.
+- Offering rewards in exchange for positive reviews.
+- Missing details (customer testimonial interviewer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

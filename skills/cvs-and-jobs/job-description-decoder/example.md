@@ -1,28 +1,37 @@
 # Example: Job Description Decoder
 
 ## Example input
-Job Posting: Junior Operations Coordinator at ParcelGreen (25-person eco-packaging startup). Duties: track daily supplier purchase orders in Excel/Google Sheets, coordinate freight pickup schedules with 3 warehouses, answer B2B order status emails within 4 hours, help set up our new inventory software (NetSuite—training provided), assist founder with ad-hoc projects. Requirements: 1–2 years operations/admin/logistics experience, strong Excel/Sheets skills (VLOOKUP/SUMIFS), clear written communication, NetSuite or ERP experience a plus.
+Posting: Marketing Coordinator. Responsibilities: manage social media calendar, write newsletters, support events, report monthly results. Required: 1+ years marketing experience, strong writing skills, experience with email marketing tools. Preferred: experience with Canva, knowledge of analytics.
+My background: 2 years as marketing assistant, wrote newsletters, used Mailchimp, basic Canva, limited analytics.
 
 ## Example output
-### Role in Plain English
-You will be the day-to-day glue keeping supplier orders, warehouse freight pickups, and B2B customer status emails running smoothly in spreadsheets while the company transitions to NetSuite.
+### Role Summary
+The Marketing Coordinator supports a marketing team by managing social media, writing newsletters, helping with events and reporting monthly results. Writing and email marketing experience appear central to the role.
 
-### Must-Haves vs. Nice-to-Haves
+### Requirements
 
-| Likely Day-One Must-Haves | Nice-to-Haves (Trainable) |
-| :--- | :--- |
-| 1–2 years in operations, logistics, or structured admin work | Prior NetSuite or ERP experience (explicitly notes training provided) |
-| Comfort tracking orders in Excel/Sheets (`VLOOKUP`, `SUMIFS`) | Experience specifically in eco-packaging |
-| Reliable, clear B2B email communication (4-hour reply target) | Running an ERP migration solo |
-| Detail-oriented coordination across multiple warehouses | |
+| Requirement | Must-Have or Nice-to-Have | Your Match |
+| :--- | :--- | :--- |
+| 1+ years marketing experience | Must-have | Match: 2 years as marketing assistant |
+| Strong writing skills | Must-have | Likely match: wrote newsletters |
+| Experience with email marketing tools | Must-have | Match: used Mailchimp |
+| Experience with Canva | Nice-to-have | Partial: basic Canva |
+| Knowledge of analytics | Nice-to-have | Gap: limited analytics |
 
-### Keywords to Highlight on Your Resume (If Genuine)
-- `Purchase order (PO) tracking` / `Supplier coordination`
-- `Excel` & `Google Sheets` (`VLOOKUP`, `SUMIFS`, pivot tables)
-- `Freight scheduling` / `Warehouse coordination`
-- `B2B customer communication` / `Order status management`
+### Role Priorities
+- Planning and managing the social media calendar.
+- Writing newsletters.
+- Supporting events.
+- Reporting monthly results.
 
-### Things to Clarify / Questions to Ask
-1. *On the ERP rollout:* "Where are you in the NetSuite setup right now, and what part will the coordinator own during the first 90 days?"
-2. *On workload balance:* "Roughly how is a typical week split between B2B order emails, warehouse coordination, and ad-hoc founder projects?"
-3. *On success metrics:* "Besides the 4-hour email reply target, what would tell you at the 6-month mark that the person in this role is doing a great job?"
+### Keywords to Reflect Honestly
+- Newsletter writing
+- Email marketing tools (Mailchimp)
+- Social media calendar
+- Event support
+
+### Interview Questions to Ask
+- Which channels and email tools does the team use?
+- How are monthly results measured and reported?
+- What does event support usually involve?
+- How is success measured in the first six months?

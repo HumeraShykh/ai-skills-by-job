@@ -1,44 +1,50 @@
 ---
 name: monthly-tracker-designer
-description: "Blueprints a clean spreadsheet tracker with tab names, column headers, data validation dropdowns, and summary formulas. Use when building a reusable tracker for projects, budgets, inventory, or habits in Excel or Google Sheets."
+description: "Blueprints a reusable spreadsheet tracker with tabs, columns, data types, dropdowns, validation, summary formulas and simple formatting for projects, budgets, inventory or habits. Use when building a new tracker or replacing a messy one that several people update."
 ---
 
 # Monthly Tracker Designer
 
 ## When to use
-- You want to build a clean monthly tracker from scratch instead of fighting a cluttered template.
-- Multiple people update one sheet and keep typing inconsistent status labels.
-- You need a simple structure that separates data entry from monthly totals.
+- You need a new tracker for projects, spending, stock or habits with a clear structure.
+- An existing tracker has inconsistent entries because columns and choices were undefined.
+- Several people update the same sheet and need shared rules.
 
 ## Inputs to ask for
-1. What you are tracking (client projects, shop expenses, content schedule, or inventory).
-2. Spreadsheet app (Excel or Google Sheets).
-3. Who will enter data and how often.
-4. The 3 to 5 summary numbers you want to see at a glance each month.
+1. Spreadsheet app and what the tracker should follow.
+2. Who updates it and how often.
+3. The questions or decisions the tracker should answer.
+4. Existing lists, categories or an old tracker.
 
 ## Steps
-1. Design a 3-tab layout: `Summary` (read-only metrics), `Log` (daily/weekly entry), and `Lists` (dropdown options).
-2. Define 6 to 10 essential columns for the `Log` tab, marking which are manual entry, dropdowns, or formulas.
-3. Specify exact dropdown list items on the `Lists` tab so entries stay consistent.
-4. Write the exact summary formulas for the `Summary` tab pulling from `Log`.
-5. Include basic formatting tips (freeze top row, date format, light header fill) for usability.
-6. Keep the design lean so a busy person can update it in under two minutes.
+1. List the decisions the tracker supports, and keep only columns needed for them or for identifying each record.
+2. Choose the structure: one row per record in a log tab suits most trackers; use separate tabs for lists, settings and summaries.
+3. Define each column's data type and entry rule, such as date, currency or dropdown.
+4. Put dropdown options on a Lists tab so they update in one place, and apply data validation to the log columns.
+5. Protect formula columns or add notes so users do not overwrite them.
+6. Design a Summary tab with totals by category, status or month using SUMIFS and COUNTIFS.
+7. Add conditional formatting sparingly for statuses needing attention, such as overdue or low stock.
+8. Write a short how-to note for people updating the tracker.
 
 ## Output format
 Return a Markdown blueprint with:
-- `### Tab Structure` (3 bullets explaining each tab)
-- `### Log Tab Columns` table with columns: `Col | Header | Input Type | Notes or Formula`
-- `### Dropdown Lists (Lists Tab)` (bulleted lists)
-- `### Summary Tab Metrics` (table: `Metric | Formula`)
-Target length: 220 to 380 words.
+- `### Tracker Purpose` (1 to 2 sentences)
+- `### Tabs` table: `Tab | Purpose`
+- `### Log Columns` table: `Column | Header | Type | Entry Rule or Dropdown`
+- `### Summary Formulas` (bullets with formulas)
+- `### Setup Notes` (validation, formatting, sharing)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Raw data entry is separated from summary calculations.
-- [ ] Dropdown values live on a dedicated Lists tab.
-- [ ] Every requested summary metric has a working formula.
-- [ ] Column count stays practical (no bloated 30-column grid).
+- [ ] Every column supports a decision or identifies a record.
+- [ ] Dropdown options live on a Lists tab.
+- [ ] Summary formulas reference the log columns correctly.
+- [ ] Formatting highlights only items that need attention.
+- [ ] Setup notes explain how to add new records.
 
 ## Avoid
-- Creating 12 separate monthly tabs when one Log tab with a Date column is easier to summarize.
-- Hardcoding dropdown lists manually in cells instead of referencing a Lists tab.
-- Adding decorative charts that hide the core numbers.
+- Adding columns that nobody will fill in or use.
+- Typing dropdown options directly into validation rules where they are hard to update.
+- Mixing several record types in one log without a type column.
+- Using heavy colors that make the tracker harder to read.
+- Missing details (monthly tracker designer): list them; still draft from supplied facts; mark gaps [confirm ...].

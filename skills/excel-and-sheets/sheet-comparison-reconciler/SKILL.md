@@ -1,43 +1,50 @@
 ---
 name: sheet-comparison-reconciler
-description: "Shows how to compare two spreadsheet lists or exports to find missing rows, new entries, and mismatched amounts. Use when reconciling invoices against bank exports, comparing inventory counts, or merging two contact lists."
+description: "Shows how to compare two spreadsheet lists or exports to find missing rows, new entries, duplicates and mismatched values, using matching keys, helper columns and lookups. Use when reconciling invoices against bank exports, comparing inventory counts, or merging two contact lists."
 ---
 
 # Sheet Comparison Reconciler
 
 ## When to use
-- You need to match an order export against a payout report and spot missing items.
-- You have last month's customer list and this month's list and want to see who joined or left.
-- Two team members edited separate copies of a list and you need to compare them.
+- Two lists that should match, such as invoices and payments, need reconciling.
+- A stock count or updated export must be compared with an earlier version.
+- Two contact or customer lists need merging without duplicates.
 
 ## Inputs to ask for
-1. Spreadsheet app (Excel or Google Sheets).
-2. Names of the two tabs (for example, `List_A` and `List_B`).
-3. The unique matching key column in each tab (such as Email, Order ID, or SKU).
-4. Optional value column to compare for mismatches (such as Amount or Quantity).
+1. Spreadsheet app and the two lists, with headers and sample rows.
+2. The column or columns that identify the same record in both lists.
+3. Which values should match, such as amounts, quantities or emails.
+4. What should happen with differences once found.
 
 ## Steps
-1. Verify the unique identifier column on both tabs and note any cleanup needed (like TRIM or LOWER) before matching.
-2. Write a lookup formula on `List_A` to flag rows present in `List_B` versus missing from `List_B`.
-3. Write the reverse check on `List_B` to catch items that exist only in `List_B`.
-4. If comparing a numeric column (like Amount), add a Difference column (`List_A - List_B`) with a tolerance check.
-5. Provide a short 3-row summary box counting Matches, Missing in B, Missing in A, and Amount Mismatches.
-6. Explain how to filter the status column to resolve discrepancies cleanly.
+1. Choose the matching key. Prefer a unique ID; otherwise build a cleaned key from fields such as email or name plus date.
+2. Clean keys before matching: trim spaces, align casing, and check for leading zeros lost from IDs.
+3. Check each list for duplicate keys, because duplicates cause double matches.
+4. Find rows in list A missing from list B, and rows in list B missing from list A, using COUNTIF or XLOOKUP helper columns.
+5. For matched rows, compare the values that should agree, allowing a small tolerance for rounding where appropriate.
+6. Label each row with a status: Matched, Missing in B, Missing in A, or Value mismatch.
+7. Summarize counts by status so the size of the difference is clear.
+8. List follow-up actions for each status without changing the source lists.
 
 ## Output format
-Return a Markdown reconciliation guide with:
-- `### Step 1: Check List_A Against List_B` (exact helper column formulas)
-- `### Step 2: Check List_B Against List_A` (exact helper column formula)
-- `### Step 3: Reconciliation Summary Box` (small table with COUNTIF formulas)
-Target length: 200 to 360 words.
+Return a Markdown reconciliation plan with:
+- `### Matching Key` (chosen key and cleaning needed)
+- `### Helper Columns` table: `Column | Purpose | Formula`
+- `### Status Rules` (how each status is assigned)
+- `### Summary Counts` (formulas for each status)
+- `### Follow-Up Actions` (bullets by status)
+Target length: 200 to 400 words.
 
 ## Quality checklist
-- [ ] Comparison runs in both directions so nothing is missed.
-- [ ] Exact tab names and column letters from the user are used.
-- [ ] Amount mismatch formula handles missing rows without showing #N/A.
-- [ ] Summary counts let the user see total discrepancies immediately.
+- [ ] The matching key is unique or duplicates are flagged.
+- [ ] Keys are cleaned before comparison.
+- [ ] Missing rows are checked in both directions.
+- [ ] Each row receives one clear status.
+- [ ] Source lists are not changed by the plan.
 
 ## Avoid
-- Checking only List A against List B and forgetting extra rows sitting in List B.
-- Comparing floating-point totals without rounding to 2 decimal places.
-- Advising manual eye-scanning for lists over 20 rows.
+- Matching on names alone when spelling or order varies.
+- Ignoring duplicate keys that cause false matches.
+- Treating small rounding differences as mismatches without tolerance.
+- Deleting unmatched rows before they are reviewed.
+- Missing details (sheet comparison reconciler): list them; still draft from supplied facts; mark gaps [confirm ...].

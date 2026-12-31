@@ -1,43 +1,49 @@
 ---
 name: theme-extractor-from-notes
-description: "Groups messy interview transcripts, survey responses, or customer feedback notes into clear themes backed by exact evidence and counts. Use when synthesizing qualitative feedback so patterns stand out cleanly."
+description: "Groups messy interview transcripts, survey responses or feedback notes into clear themes supported by exact quotes and counts, separating strong patterns from isolated comments. Use when synthesising qualitative feedback after interviews, surveys, workshops or customer conversations."
 ---
 
 # Theme Extractor from Notes
 
 ## When to use
-- You have 15 pages of interview notes or open-ended survey replies and need to see what keeps repeating.
-- You want to present customer feedback to a team without cherry-picking one vocal comment.
-- You need themes tied back to exact quotes so colleagues trust the synthesis.
+- You have notes from several interviews or many survey comments to make sense of.
+- A team needs themes backed by evidence rather than impressions.
+- Feedback is mixed and you need to see which issues come up most.
 
 ## Inputs to ask for
-1. The raw notes, survey responses, or interview excerpts (labeled by participant or row if available).
-2. Your main question or decision you are trying to inform.
-3. Maximum number of themes to group into (default: 4 to 6).
+1. The notes, transcripts or responses.
+2. The research question or purpose.
+3. How many participants or responses there are.
+4. Any grouping you already suspect.
 
 ## Steps
-1. Read every entry carefully and tag recurring pain points, requests, or positive observations.
-2. Cluster related tags into 4 to 6 mutually distinct themes with plain, descriptive titles.
-3. Count how many distinct participants or entries mention each theme (never estimate—count strictly from the text).
-4. Pull 1 or 2 exact short verbatim quotes per theme as supporting evidence.
-5. Note any minority or outlier feedback that contradicts the main themes so nuance is not lost.
-6. Suggest 2 to 3 practical follow-up actions grounded directly in the top themes.
+1. Read all notes before grouping, and note the number of participants or responses.
+2. Mark meaningful statements related to the research question.
+3. Group similar statements into candidate themes.
+4. Name themes with short descriptive phrases.
+5. Count how many participants or responses mention each theme.
+6. Select exact quotes that represent each theme.
+7. Separate themes mentioned by many from isolated comments worth noting.
+8. Note contradictions and limits.
 
 ## Output format
 Return a Markdown synthesis with:
-- `### Overview` (total entries analyzed + 2-sentence headline takeaway)
-- `### Key Themes` table with columns: `Theme | Mentions | Summary | Sample Verbatim Quote`
-- `### Notable Outliers` (1 to 2 bullets)
-- `### Suggested Next Steps` (2 to 3 bullets)
-Target length: 220 to 380 words.
+- `### Overview` (sources analysed and main pattern)
+- `### Themes` table: `Theme | Mentions | Example Quote`
+- `### Isolated Comments` (bullets)
+- `### Contradictions` (bullets, or "None")
+- `### Limits` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Mention counts match the actual input entries accurately.
-- [ ] Every theme is supported by a real verbatim quote from the notes.
-- [ ] Minority viewpoints or caveats are preserved.
-- [ ] No quotes or counts are fabricated.
+- [ ] Themes are supported by exact quotes.
+- [ ] Counts reflect participants or responses.
+- [ ] Isolated comments are kept separate.
+- [ ] Contradictions are noted.
 
 ## Avoid
-- Combining unrelated issues into a vague theme like 'General Feedback'.
-- Treating one dramatic quote as a widespread pattern.
-- Rewriting participant quotes while presenting them in quotation marks.
+- Creating themes that are not supported by the notes.
+- Paraphrasing quotes in quotation marks.
+- Treating counts from small samples as general conclusions.
+- Dropping comments that do not fit expectations.
+- Missing details (theme extractor from notes): list them; still draft from supplied facts; mark gaps [confirm ...].

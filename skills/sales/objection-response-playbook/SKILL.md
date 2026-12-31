@@ -1,40 +1,45 @@
 ---
 name: objection-response-playbook
-description: "Prepares calm, honest, non-pushy responses to 4 to 6 common buyer objections (such as price, timing, internal buy-in, or 'we do it in-house'). Use when training yourself or a small sales team to answer hesitation constructively."
+description: "Prepares calm, honest responses to common buyer objections such as price, timing, trust, internal approval or doing it in-house, with clarifying questions, response options and notes on when to accept a no. Use when preparing yourself or a small sales team to handle hesitation constructively."
 ---
 
 # Objection Response Playbook
 
 ## When to use
-- Prospects keep raising the same 4 objections on calls and you freeze or over-discount.
-- You want calm, consultative answers that explore whether there is a real fit instead of arguing.
-- You are building a quick reference sheet for a founder or small sales team.
+- Prospects often raise the same concerns and you want thoughtful responses ready.
+- A team needs shared guidance for handling objections.
+- You want to respond to hesitation without pressure.
 
 ## Inputs to ask for
-1. Your product or service and typical price range.
-2. The 4 to 6 exact objections prospects raise most often.
-3. Any genuine flex options you have (phased scope, trial, payment plan, or clear 'not a fit' boundary).
+1. Your product or service, pricing and terms.
+2. Common objections you hear.
+3. Proof points or facts you can share.
+4. Tone and any limits, such as discounts you cannot offer.
 
 ## Steps
-1. Structure every objection response around a calm 3-beat rhythm: 1) Validate neutrally, 2) Ask one clarifying question to uncover the real concern, 3) Share one concise factual perspective or option.
-2. Keep every spoken reply natural (2 to 4 sentences) so it sounds like a human conversation, not a rigid script.
-3. Include an honest 'When to walk away' cue so reps never push a genuinely bad-fit buyer.
-4. Tailor each response to the user's real service details and optional flex paths (such as phased scope or smaller audits).
-5. Verify that no manipulative scarcity, guilt, or pressure tactics appear.
+1. List the objections and group them by type: price, timing, trust, authority, need or alternative.
+2. For each objection, write a clarifying question to understand the real concern.
+3. Prepare a response that acknowledges the concern and answers with facts.
+4. Offer options where appropriate, such as a smaller starting scope.
+5. Note when the objection means the offer is not a fit, and accept that respectfully.
+6. Avoid pressure tactics or arguing.
+7. Keep responses short enough to say naturally.
 
 ## Output format
 Return a Markdown playbook with:
-- `### Objection Responses` table or structured sections covering each objection with: `What They Mean | Calm Spoken Response | Follow-Up Question | Walk-Away Cue`
-- `### Golden Rule` (1 sentence)
-Target length: 240 to 420 words.
+- `### Objection Responses` table: `Objection | Clarifying Question | Response | If It Is Not a Fit`
+- `### General Guidelines` (bullets)
+Target length: 220 to 450 words.
 
 ## Quality checklist
-- [ ] Every response validates the buyer before answering.
-- [ ] Language sounds natural when spoken aloud on a call.
-- [ ] Honest walk-away cues prevent pushing bad-fit deals.
-- [ ] No aggressive rebuttal tricks or fake discounts are used.
+- [ ] Each objection has a clarifying question.
+- [ ] Responses use facts.
+- [ ] Responses stay calm and respectful.
+- [ ] Guidance includes accepting a no.
 
 ## Avoid
-- Arguing with the prospect or telling them they are wrong.
-- Immediately slashing your price by 30% the moment someone mentions budget.
-- Writing long memorized monologues.
+- Using pressure or false urgency.
+- Offering discounts that were not approved.
+- Arguing with the prospect.
+- Treating every objection as something to overcome.
+- Missing details (objection response playbook): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

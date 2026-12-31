@@ -1,41 +1,48 @@
 ---
 name: topic-cluster-mapper
-description: "Organizes one comprehensive pillar guide and 6 to 10 supporting subtopic articles around a single core subject with clear internal linking roles. Use when planning a focused 2-to-3-month blog roadmap instead of publishing disconnected posts."
+description: "Organises one pillar page and several supporting articles around a core subject, assigning each page a search intent, scope and internal linking role, and orders them into a realistic publishing plan. Use when planning a focused content roadmap instead of publishing disconnected posts."
 ---
 
 # Topic Cluster Mapper
 
 ## When to use
-- Your blog covers random topics and you want focused topical depth around one core service.
-- You need a practical 8-article content roadmap for the next quarter.
-- You want clear boundaries so supporting articles do not overlap or compete with the pillar page.
+- You want to cover a subject thoroughly with a set of connected pages.
+- Existing posts overlap or compete for the same queries.
+- A small team needs a realistic content plan for the next few months.
 
 ## Inputs to ask for
-1. Core subject or service area for the cluster.
-2. Your target reader and business type.
-3. Any articles you have already published on this topic (optional).
+1. The core subject and the audience.
+2. Existing pages on the subject.
+3. Keyword ideas or customer questions.
+4. Publishing capacity, such as posts per month.
 
 ## Steps
-1. Define one central Pillar Page that covers the broad subject clearly without getting bogged down in narrow sub-tutorials.
-2. Brainstorm 6 to 8 distinct supporting spoke articles covering specific sub-questions, tools, comparisons, or common mistakes.
-3. Ensure every spoke article has a clearly different angle and intent from both the pillar and every other spoke.
-4. Map how each spoke links up to the pillar and to 1 relevant sibling article.
-5. Order the publishing sequence from highest reader usefulness to supporting depth.
+1. Define the core subject and the audience's main goal.
+2. Choose the pillar page: a broad guide covering the subject and linking to supporting pages.
+3. List supporting topics from customer questions and keyword ideas, each with a distinct intent.
+4. Check for overlap between topics and merge those that would compete.
+5. Map existing pages to topics, marking which to update, merge or keep.
+6. Plan internal links: pillar links to each supporting page, and supporting pages link back to the pillar and to related pages.
+7. Order publishing by usefulness and dependencies, fitting the available capacity.
 
 ## Output format
-Return a Markdown cluster map with:
-- `### Pillar Page` (Working Title, Target Reader, Scope in 2 lines)
-- `### Supporting Spoke Articles` table with columns: `Order | Working Title | Specific Angle | Links To`
-- `### Overlap Guardrail` (1 to 2 sentences)
-Target length: 220 to 360 words.
+Return a Markdown map with:
+- `### Cluster Overview` (2 sentences)
+- `### Pillar Page` (title, intent, scope)
+- `### Supporting Pages` table: `Page Title | Intent | Scope | Existing, Update or New | Links To`
+- `### Publishing Order` (numbered)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Pillar page scope is broad while each spoke stays tightly focused.
-- [ ] No two spoke articles duplicate the same question.
-- [ ] Internal linking flows naturally between pillar and spokes.
-- [ ] Publishing order is practical for a small team or solo creator.
+- [ ] Each supporting page has a distinct intent.
+- [ ] Overlapping topics are merged.
+- [ ] Existing pages are mapped.
+- [ ] Internal links connect pillar and supporting pages.
+- [ ] Publishing order fits capacity.
 
 ## Avoid
-- Suggesting 30 shallow posts when 7 strong articles cover the topic cleanly.
-- Letting two spoke articles target the exact same reader question.
-- Promising automatic search authority or top rankings.
+- Creating many thin pages for minor keyword variations.
+- Letting supporting pages compete with the pillar.
+- Planning more content than the team can produce.
+- Promising ranking results.
+- Missing details (topic cluster mapper): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

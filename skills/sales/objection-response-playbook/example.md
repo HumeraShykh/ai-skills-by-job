@@ -1,27 +1,22 @@
 # Example: Objection Response Playbook
 
 ## Example input
-Service: monthly fractional bookkeeping & reporting for small agencies ($650/month). Common objections: 1) 'It costs more than our current freelance bookkeeper ($300/mo)', 2) 'We are too busy right now to switch', 3) 'My business partner handles it in spreadsheets on weekends', 4) 'Let us wait until next quarter'. Flex option: can start with a one-time $400 books-cleanup audit first.
+Service: monthly social media management for small businesses, £350 per month.
+Common objections: "It's too expensive", "We can do it ourselves", "We need to think about it", "We tried social media before and it didn't work".
 
 ## Example output
-### Objection 1: "It costs more than our current $300/mo bookkeeper."
-- **Calm Response:** "That makes total sense to compare. Usually the $300/mo tier covers basic transaction categorizing once a month, whereas our $650 tier includes monthly agency margin reports by client and proactive cash-flow reviews."
-- **Follow-Up Question:** "Are you mostly happy with basic categorization right now, or are you missing project-level visibility?"
-- **Walk-Away Cue:** If they only need basic year-end categorization and are happy with their current bookkeeper, tell them honestly to stay put.
+### Objection Responses
 
-### Objection 2: "We are too busy right now to switch."
-- **Calm Response:** "Totally fair—switching providers in the middle of client deadlines sounds painful. Most of our onboarding runs in the background; we only need about 30 minutes from you to grant read-only accounting and bank access."
-- **Follow-Up Question:** "Would starting with a low-lift $400 cleanup audit next month feel easier than a full switch this week?"
-- **Walk-Away Cue:** If they genuinely have zero bandwidth for even 30 minutes, schedule a quick check-in for next month.
+| Objection | Clarifying Question | Response | If It Is Not a Fit |
+| :--- | :--- | :--- | :--- |
+| It's too expensive | Which part feels expensive compared with what you expected? | The service is £350 per month and covers planning, writing and scheduling posts. If helpful, we can discuss which parts matter most to you. | If the budget does not allow it, thank them and offer to stay in touch. |
+| We can do it ourselves | How is posting going at the moment, and how much time does it take? | Many businesses manage their own social media. Support can help when time is limited or posting is irregular. | If they are happy managing it themselves, respect that choice. |
+| We need to think about it | Is there anything specific you would like to consider or clarify? | Of course. I can send a short summary of what is included to help your discussion. | If they decide not to continue, thank them politely. |
+| We tried social media before and it didn't work | What did you try, and what were you hoping it would do? | It helps to understand what happened before. We can discuss goals and what a realistic plan would look like. | If expectations cannot be met honestly, say so. |
 
-### Objection 3: "My business partner handles it in spreadsheets on weekends."
-- **Calm Response:** "Hands-on founders often keep tight track early on. Usually people reach out when weekend spreadsheet time starts taking away from billable client work or family time."
-- **Follow-Up Question:** "How many hours a month is your partner spending on books right now, and do they enjoy doing it?"
-- **Walk-Away Cue:** If the partner genuinely likes doing the books and nothing is slipping, do not force it.
-
-### Objection 4: "Let us wait until next quarter."
-- **Calm Response:** "Happy to revisit next quarter. To make sure I do not bug you unnecessarily, is next quarter tied to a specific budget reset or just wanting breathing room first?"
-- **Walk-Away Cue:** Respect the timeline, set one calendar reminder, and send a light note when next quarter opens.
-
-### Golden Rule
-Treat every objection as a request for clarity, not a debate to win.
+### General Guidelines
+- Listen fully before responding.
+- Ask a clarifying question to understand the concern.
+- Answer with facts about the service, price and terms.
+- Do not use pressure or false urgency.
+- Accept a no respectfully.

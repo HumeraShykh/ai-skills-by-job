@@ -1,20 +1,19 @@
 # Example: Plain English Rewriter
 
 ## Example input
-Audience: apartment residents. Original text: 'Pursuant to our ongoing preventative infrastructure maintenance initiative, residential water service will be temporarily suspended across Building B on Thursday, May 14, between the hours of 09:00 and 13:00 to facilitate primary valve replacement. Residents are advised to proactively reserve potable water prior to the aforementioned window and to verify all faucets remain in the closed position to mitigate post-restoration pressure anomalies.'
+Text: "In the event that a participant is unable to attend a booked workshop, notification must be provided to the studio no later than 48 hours prior to the scheduled commencement time in order to be eligible for a transfer of the booking to an alternative date. Failure to provide such notification will result in forfeiture of the booking fee."
+Readers: workshop customers. Keep the 48-hour rule exact.
 
 ## Example output
-### Plain-English Rewrite
-Water in Building B will be turned off on **Thursday, May 14, from 9:00 AM to 1:00 PM** while crews replace a main valve.
+### Rewritten Text
+If you cannot attend a workshop you booked, tell the studio at least 48 hours before it starts. We can then move your booking to another date. If you tell us less than 48 hours before, you will lose the booking fee.
 
-Before 9:00 AM, please:
-- Fill any pitchers or bottles with drinking water you may need during those four hours.
-- Make sure all faucets are turned fully off so water does not splash or run when service returns.
+### Main Changes
+- Replaced "in the event that a participant is unable to attend" with "if you cannot attend".
+- Changed "notification must be provided to the studio" to "tell the studio".
+- Replaced "prior to the scheduled commencement time" with "before it starts".
+- Split one long sentence into three shorter sentences.
+- Replaced "forfeiture of the booking fee" with "lose the booking fee".
 
-Thank you for your patience while we complete this maintenance.
-
-### What Changed
-- **Put the key fact first:** Opened directly with which building, date, and time window are affected instead of burying them behind administrative phrasing.
-- **Replaced heavy jargon:** Changed 'proactively reserve potable water' and 'mitigate post-restoration pressure anomalies' into everyday instructions residents can act on quickly.
-- **Turned instructions into bullets:** Scannable checklist items are much easier to read on a hallway notice or phone.
-- **Kept every practical detail:** Preserved the exact building, date, four-hour window, and safety reminder to keep faucets closed.
+### Terms Kept or Explained
+- Kept the 48-hour notice period exactly as in the original.

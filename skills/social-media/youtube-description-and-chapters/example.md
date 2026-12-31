@@ -1,31 +1,35 @@
 # Example: YouTube Description and Chapters
 
 ## Example input
-Title: How to Build a Simple Weekly Meal Prep Sheet in Google Sheets. Summary: Walks through setting up a reusable weekly dinner planner that auto-builds a grocery list using checkboxes and FILTER. Timestamps: 0:00 Intro & finished sheet preview, 1:10 Setting up the Weekly Menu tab, 3:45 Creating your Ingredient Master list, 6:20 Auto-generating the shopping list with FILTER, 9:05 Adding checkboxes & mobile view tips. Link mentioned: free template copy link [INSERT LINK].
+Video: "How to Repot a Houseplant" tutorial, 8 minutes.
+Sections: 00:00 intro, 00:45 signs a plant needs repotting, 02:10 choosing a pot and soil, 04:00 repotting step by step, 06:30 aftercare.
+Links: none provided. Music: royalty-free track from the editing app library.
 
 ## Example output
 ### Video Description
-Build a reusable weekly meal planner in Google Sheets that turns your dinner picks into an automatic grocery list—no paid apps required.
+Learn how to repot a houseplant step by step, from spotting the signs to caring for the plant afterwards.
+This tutorial covers when a plant needs a bigger pot, how to choose a pot and soil, the repotting process and simple aftercare tips.
 
-In this step-by-step walkthrough, we build a clean two-tab spreadsheet from scratch using simple dropdowns, checkboxes, and the `FILTER` function so you can plan five dinners and shop from your phone in minutes.
+Chapters
+00:00 Introduction
+00:45 Signs a plant needs repotting
+02:10 Choosing a pot and soil
+04:00 Repotting step by step
+06:30 Aftercare
 
-**Chapters:**  
-0:00 Preview of the finished meal prep sheet  
-1:10 Setting up the Weekly Menu tab  
-3:45 Building your Ingredient Master list  
-6:20 Auto-generating the grocery list with FILTER  
-9:05 Adding checkboxes and phone-friendly view tips
+Music: royalty-free track from the editing app library.
 
-**Resources Mentioned:**  
-- Make a free copy of the finished Google Sheet template: [INSERT LINK]
+If this helped, subscribe for more plant care tutorials.
 
-**Next Step:**  
-Subscribe for more plain-English Google Sheets templates built for everyday home and small-business routines.
-
-#GoogleSheets #MealPrep #SpreadsheetTemplates
+### Chapters
+- 00:00 Introduction
+- 00:45 Signs a plant needs repotting
+- 02:10 Choosing a pot and soil
+- 04:00 Repotting step by step
+- 06:30 Aftercare
 
 ### Pinned Comment
-Grab your free copy of the meal planner template here: [INSERT LINK] — What is one weeknight meal you make almost every single week? Drop it below so everyone can steal a few easy ideas!
+Which plant are you repotting next? Share it below, and tell us if you have a repotting tip that works for you.
 
-### Optional Hashtags
-`#GoogleSheets` `#MealPrep` `#SpreadsheetTemplates` (already placed cleanly at the bottom of the description).
+### Details to Confirm
+- Any links to recommended pots, soil or related videos.

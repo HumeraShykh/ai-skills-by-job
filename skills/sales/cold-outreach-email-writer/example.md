@@ -1,26 +1,36 @@
 # Example: Cold Outreach Email Writer
 
 ## Example input
-Recipient: Operations Lead at Hearthstone Coffee (regional chain of 6 cafes in Oregon that just announced two new locations on their blog). My service: freelance technical writer who turns messy barista and shift-opening routines into clean 1-page visual SOPs. Proof: recently helped a 5-shop bakery cut new-hire onboarding from 3 weeks to 10 days. CTA: ask if they would like to see a 1-page redacted sample.
+Recipient: operations manager at Brightpath Tutoring, Manchester. Observation: they opened a second centre in Stockport last month and are hiring an operations coordinator to manage bookings and tutor schedules.
+My offer: scheduling software for tutoring businesses. Next step: a short call if relevant.
 
 ## Example output
 ### Subject Line Options
-- `New Hearthstone cafe openings`
-- `Barista onboarding SOPs`
+- Scheduling across two centres
+- Bookings and tutor schedules at Brightpath
+- Question about scheduling at Brightpath
 
-### Email Body (82 words)
+### Email Draft
 Hi [Name],
 
-Saw your note about Hearthstone opening two more Oregon locations—congrats to the team.
+I noticed that Brightpath Tutoring recently opened a second centre in Stockport and is hiring an operations coordinator to manage bookings and tutor schedules.
 
-When cafes expand past five shops, keeping shift-opening and barista training consistent across locations usually gets tricky fast. I help multi-location food and coffee teams turn rough training notes into clean, one-page visual SOPs. Recently, a five-shop bakery used this setup to cut new-hire onboarding from three weeks to ten days.
+I work on scheduling software for tutoring businesses, helping teams keep bookings, tutor availability and rooms organised in one place.
 
-Would it be helpful if I sent over a quick one-page redacted sample?
+If scheduling across the two centres and online sessions is something you are reviewing, would a short 15-minute call be useful? If not, no problem at all.
 
-Best,  
-[Your Name]
+Best regards,
+[Your name]
 
-### Why This Stays Respectful
-- **Relevant and concise:** Opens with a real company milestone and stays at 82 words so a busy operations lead can read it in 15 seconds.
-- **Zero pressure:** Offers a useful redacted sample instead of pushing for a 30-minute sales call on the very first touch.
-- **Easy reply:** Gives the recipient a simple yes-or-no question they can answer from their phone in five seconds.
+### Short Follow-Up
+Hi [Name],
+
+I wanted to follow up on my note about scheduling at Brightpath. If it would help, I can send a short overview of how tutoring teams organise bookings and tutor schedules. Would that be useful?
+
+Best regards,
+[Your name]
+
+### Personalisation Notes
+- Confirm the recipient's name and role before sending.
+- Check that the Stockport centre opening is still recent and accurate.
+- Send individually, not as part of a bulk campaign.

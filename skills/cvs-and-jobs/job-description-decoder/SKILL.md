@@ -1,41 +1,46 @@
 ---
 name: job-description-decoder
-description: "Breaks down a pasted job posting into true must-have skills, nice-to-haves, hidden role priorities, resume keywords to emphasize honestly, and smart questions to ask in interviews. Use when tailoring your application or deciding whether to apply."
+description: "Breaks down a pasted job posting into likely must-have requirements, nice-to-haves, role priorities, keywords to reflect honestly in an application and questions to ask in interviews. Use when deciding whether to apply or tailoring a CV and cover letter to a specific role."
 ---
 
 # Job Description Decoder
 
 ## When to use
-- A job posting lists 18 bullet points and you cannot tell which 4 actually matter most.
-- You are unsure whether you meet enough requirements to apply confidently.
-- You want smart, specific questions to ask the recruiter or hiring manager.
+- You are deciding whether a job is worth applying for.
+- You want to tailor your CV to a job posting.
+- A posting is long or unclear about what matters most.
 
 ## Inputs to ask for
-1. The pasted job description text.
-2. Optional brief summary of your own background so gaps and matches can be mapped clearly.
+1. The job posting text.
+2. Your background summary, if tailoring.
+3. Any concerns about fit.
 
 ## Steps
-1. Separate the posting into Core Must-Haves (non-negotiable day-one skills), Nice-to-Haves (trainable or wishlist items), and Likely Day-to-Day Reality.
-2. Identify 5 to 8 plain keywords and tools from the posting that an applicant should highlight on their resume IF they genuinely have that experience.
-3. Spot any vague phrases or potential red flags to clarify politely (such as 'wear many hats', unclear reporting lines, or wide scope for one role).
-4. Draft 3 thoughtful questions the candidate can ask during screening or interviews to evaluate real fit.
-5. If the user shared their background, give a calm, realistic Fit Snapshot noting strengths and honest gaps.
+1. Identify the role's main purpose.
+2. Separate requirements into likely must-haves and nice-to-haves based on wording such as required or preferred.
+3. Identify priorities from repeated themes or responsibilities.
+4. List keywords to reflect honestly if they match your experience.
+5. Compare with your background if provided, noting matches and gaps.
+6. Suggest interview questions.
 
 ## Output format
 Return a Markdown breakdown with:
-- `### Role in Plain English` (2 sentences)
-- `### Must-Haves vs. Nice-to-Haves` (2-column table)
-- `### Keywords to Highlight (If Genuine)` (bulleted list)
-- `### Things to Clarify / Questions to Ask` (3 numbered interview questions)
-Target length: 220 to 360 words.
+- `### Role Summary` (2 sentences)
+- `### Requirements` table: `Requirement | Must-Have or Nice-to-Have | Your Match`
+- `### Role Priorities` (bullets)
+- `### Keywords to Reflect Honestly` (bullets)
+- `### Interview Questions to Ask` (bullets)
+Target length: 220 to 450 words.
 
 ## Quality checklist
-- [ ] Every requirement analyzed comes directly from the pasted posting.
-- [ ] Resume keyword advice explicitly stresses honesty (never claim skills you lack).
-- [ ] Interview questions sound thoughtful, curious, and professional.
-- [ ] Potential ambiguities in the posting are flagged neutrally.
+- [ ] Must-haves and nice-to-haves are separated by wording.
+- [ ] Matches are based on supplied background.
+- [ ] Keywords are suggested only when honest.
+- [ ] Interview questions are relevant.
 
 ## Avoid
-- Advising applicants to lie or paste invisible keyword blocks on their resume.
-- Being overly cynical about normal job-description phrasing.
-- Repeating the entire job posting word for word.
+- Encouraging applicants to claim skills they do not have.
+- Treating every requirement as essential.
+- Ignoring gaps.
+- Guessing company details not in the posting.
+- Missing details (job description decoder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

@@ -1,44 +1,50 @@
 ---
 name: sop-procedure-writer
-description: "Turns a repeatable business routine into a clean Standard Operating Procedure (SOP) with owner, trigger, tools, numbered steps, and quality checks. Use when documenting recurring tasks so staff or contractors can run them consistently."
+description: "Turns a repeatable business routine into a clear standard operating procedure with purpose, owner, trigger, tools, numbered steps, quality checks and troubleshooting, written so a new team member can follow it. Use when documenting recurring tasks so staff or contractors can complete them consistently."
 ---
 
 # SOP Procedure Writer
 
 ## When to use
-- Only one person knows how to run a weekly task and you want it written down clearly.
-- New hires or contractors keep missing small steps in a routine workflow.
-- You have voice notes or rough bullets of a process and need a tidy one-page SOP.
+- A recurring task depends on one person who knows how it works.
+- New staff or contractors need instructions for routine work.
+- A process is done differently each time and causes mistakes.
 
 ## Inputs to ask for
-1. Task name, how often it happens (trigger), and who owns it.
-2. Tools, logins, or templates required to complete it.
-3. Rough bullet points of every step from start to finish.
-4. How you verify the job was done properly and what to do if something goes wrong.
+1. The task and its purpose.
+2. Who performs it and what triggers it.
+3. Steps, tools and access needed.
+4. Common mistakes or quality checks.
 
 ## Steps
-1. Create a compact SOP header block (Title, Owner, Frequency/Trigger, Estimated Time, Last Updated).
-2. List all required tools, folders, or templates upfront so nobody hunts mid-task.
-3. Write 6 to 10 concrete, numbered steps with one action per step and clear decision rules.
-4. Add a 3-item 'Definition of Done' check at the end so the operator can self-verify.
-5. Include a short 'If Something Looks Off' escalation rule naming who to message.
-6. Keep language plain so a brand-new hire could follow it on day one.
+1. Define the purpose and scope of the procedure.
+2. Identify the owner and trigger.
+3. List tools, materials and access.
+4. Write steps in order, one action per step, starting with a verb.
+5. Add decision points where steps vary.
+6. Add quality checks to confirm the task is done correctly.
+7. Add troubleshooting for common problems.
+8. Note review frequency.
 
 ## Output format
-Return a Markdown SOP document with:
-- `### SOP Metadata` (5-row mini table: Owner, Trigger, Time, Tools, Review Cadence)
-- `### Step-by-Step Procedure` (numbered steps)
-- `### Definition of Done` (3 checkboxes)
-- `### Escalation Rule` (1 to 2 sentences)
-Target length: 220 to 380 words.
+Return a Markdown SOP with:
+- `### Purpose and Scope`
+- `### Owner, Trigger and Tools`
+- `### Procedure` (numbered steps)
+- `### Quality Checks` (checklist)
+- `### Troubleshooting` table: `Problem | Action`
+- `### Review`
+Target length: 220 to 450 words.
 
 ## Quality checklist
-- [ ] Every step starts with a direct action verb.
-- [ ] Prerequisites and tool links/paths appear before step 1.
-- [ ] Definition of Done provides objective verification.
-- [ ] No passwords or private secrets are placed inside the SOP.
+- [ ] Steps are in order and contain one action each.
+- [ ] Owner and trigger are stated.
+- [ ] Quality checks confirm completion.
+- [ ] Troubleshooting covers common problems.
 
 ## Avoid
-- Writing long essay paragraphs instead of numbered instructions.
-- Leaving out who to contact when an exception happens.
-- Storing plain-text passwords inside shared SOP files.
+- Writing vague steps that assume prior knowledge.
+- Combining several actions in one step.
+- Leaving out decision points.
+- Including passwords in the procedure.
+- Missing details (sop procedure writer): list them; still draft from supplied facts; mark gaps [confirm ...].

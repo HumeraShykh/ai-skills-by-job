@@ -1,24 +1,48 @@
 # Example: Blog Post Outline Builder
 
 ## Example input
-Topic: How to prepare your home before a kitchen renovation. Reader: first-time homeowners. Target length: 1,000 words. Tone: friendly and practical. Include a tip about setting up a temporary coffee and meal station.
+Topic: how to price handmade products for craft market sellers.
+Reader: new makers who sell at local markets and currently guess prices. Target length: about 1,200 words.
+Goal: help them set a price that covers costs and pays for their time. Must include: materials, labour time, fees, and a simple worked example.
 
 ## Example output
 ### Reader Promise
-After reading this guide, a first-time homeowner will have a practical week-before checklist to protect their home and stay comfortable during a kitchen renovation.
+After reading, a new maker can calculate a price for a handmade product that covers materials, time, fees and a margin.
 
 ### Working Titles
-- How to Prepare Your Home Before a Kitchen Renovation Starts
-- A First-Time Homeowner's Week-Before Kitchen Renovation Checklist
-- 6 Practical Steps to Take Before Your Kitchen Remodel Begins
+- How to Price Handmade Products: A Simple Method for Market Sellers
+- Pricing Your Crafts: Costs, Time and Fees Explained
+- A Step-by-Step Guide to Pricing Handmade Goods
 
-### Section-by-Section Outline
-- **Opening Hook (100 words):** Acknowledge how stressful losing a kitchen feels and explain that two days of prep prevent most daily headaches.
-- **1. Clear Cabinets and Pack by Frequency (180 words):** Separate daily essentials from rarely used cookware; label boxes clearly and store them away from hallways.
-- **2. Set Up a Simple Temporary Kitchen Station (200 words):** Pick a spare table near an outlet and water source for a coffee maker, microwave, electric kettle, and basic dishware.
-- **3. Protect Nearby Rooms and Walkways (160 words):** Lay floor protection from the front door to the kitchen, move fragile art off shared walls, and cover nearby vents.
-- **4. Confirm Access, Parking, and Daily Hours (140 words):** Agree with your contractor on key access, dumpster placement, pet safety, and quiet hours.
-- **5. Plan Easy, Low-Dish Meals for Week One (120 words):** Stock simple breakfast items, prepped freezer meals, and compostable plates for days without a sink.
+### Opening
+Many new makers set prices by looking at the stall next to them. That can lead to prices that do not cover materials or time. This guide walks through a simple pricing method using your own costs, with a worked example for a handmade mug.
 
-### Closing & Next Step (100 words)
-Recap the three highest-impact tasks to finish 48 hours before demo day. Invite readers to print the checklist and walk through each room with their contractor on kickoff morning.
+### Section Outline
+
+**H2: List Your Material Costs** (about 200 words)
+- Include every material used in one item, including small items like packaging and labels.
+- Work out cost per item when materials are bought in bulk.
+- Example: clay, glaze and a box for one mug.
+
+**H2: Put a Value on Your Time** (about 220 words)
+- Choose an hourly rate you want your work to pay.
+- Track time for making, finishing and packing one batch, then divide by the number of items.
+- Example: a batch of 10 mugs taking 5 hours.
+
+**H2: Add Selling Fees and Overheads** (about 180 words)
+- Include market stall fees, card payment fees and travel, spread across expected sales.
+- Example: stall fee divided by the number of items you usually sell.
+
+**H2: Add a Margin** (about 150 words)
+- Explain what a margin is for: remakes, unsold stock and reinvesting in tools.
+- Show how to apply a percentage margin to the total cost.
+
+**H2: Worked Example: Pricing a Mug** (about 250 words)
+- Combine materials, time, fees and margin in one table.
+- Compare the result with prices at similar stalls as a sense check, not a rule.
+
+**H2: When to Review Your Prices** (about 120 words)
+- Review when material costs change, when you get faster, or when items regularly sell out or stay unsold.
+
+### Closing and Next Step
+Pricing handmade work starts with knowing your real costs and time. Next step: fill in the worked example table with the costs for one of your own products.

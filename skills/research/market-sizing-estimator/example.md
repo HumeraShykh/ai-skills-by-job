@@ -1,32 +1,30 @@
 # Example: Market Sizing Estimator
 
 ## Example input
-Service: mobile bicycle tune-up van ($85 average tune-up, 1x per year) serving one mid-sized city. Known facts: city has ~90,000 households; I work solo 4 days/week and can complete at most 6 tune-ups per day (max ~24/week across a 30-week cycling season).
+Business: dog grooming van serving a town. Price: £45 per groom, average every 8 weeks.
+Data: town has 20,000 households. Assumption: 25% to 30% of households own a dog. Assumption: 20% to 35% of dog owners would use a mobile groomer.
+Capacity: van can do 6 grooms a day, 5 days a week.
 
 ## Example output
-### Customer Unit & Pricing
-- **Unit:** Local cycling households paying for an annual mobile tune-up.
-- **Average Ticket:** $85 per visit (once per year).
+### Customer Definition
+Dog-owning households in the town that would use a mobile groomer, with grooming needed about every eight weeks.
 
-### Bottom-Up Math
+### Calculation
 
-| Step | Figure | Source / Status |
-| :--- | :--- | :--- |
-| Total households in service city | 90,000 | `[Provided]` |
-| Households owning at least 1 adult bike (~35%) | 31,500 | `[Assumption — Verify]` |
-| Willing to pay for convenience tune-up (~15% of bike households) | 4,725 | `[Assumption — Verify]` |
-| **Addressable local customer pool** | **~4,725 households/year** | Calculated (`4,725 × $85 = ~$401,625/yr` total pool) |
-| **Solo operational ceiling** (24 bikes/wk × 30 wks) | **720 tune-ups/year** | `[Provided]` capacity limit (`$61,200/yr` max at full booking) |
-
-### Sensitivity Check (Solo First-Year Scenarios)
-Because solo capacity (720/year) is much smaller than the estimated local pool, demand is less likely to be the ceiling than local awareness and booking consistency:
-
-| Scenario | Bookings / Week (30 wks) | Annual Jobs | Gross Revenue Estimate |
+| Step | Low | High | Basis |
 | :--- | :--- | :--- | :--- |
-| Conservative | 6 / week | 180 | $15,300 |
-| Base | 12 / week | 360 | $30,600 |
-| Busy | 18 / week | 540 | $45,900 |
+| Households in town | 20,000 | 20,000 | Supplied data |
+| Dog-owning households | 5,000 | 6,000 | Assumption: 25% to 30% |
+| Would use a mobile groomer | 1,000 | 2,100 | Assumption: 20% to 35% of dog owners |
 
-### What to Verify Next
-- Check local bike-club counts, municipal cycling surveys, and how many existing bike shops have 2+ week repair waitlists in spring.
-- Test real willingness to pay $85 by offering 15 neighborhood pilot slots before investing in van build-out.
+### Reachable Customers
+Capacity is 6 grooms a day, 5 days a week, so 30 grooms a week. If each dog is groomed every 8 weeks, the van can serve about 240 regular dogs. This is well below the estimated 1,000 to 2,100 potential customers, so capacity, not market size, limits reach.
+
+### Revenue Range
+At £45 per groom and about 6.5 grooms per dog per year, 240 regular dogs would mean about 1,560 grooms a year, or roughly £70,200 if fully booked. Actual bookings will depend on demand and scheduling.
+
+### Assumptions to Check
+- Share of households owning a dog, ideally from a local or national survey.
+- Share of dog owners open to mobile grooming, which could be tested with a small local survey.
+- Whether customers book every 8 weeks on average.
+- Travel time between appointments, which may reduce daily capacity.

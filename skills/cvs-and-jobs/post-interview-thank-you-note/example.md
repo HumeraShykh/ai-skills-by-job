@@ -1,22 +1,33 @@
 # Example: Post-Interview Thank-You Note
 
 ## Example input
-Interviewer: David Ortiz, Engineering Support Lead at Northwind Cloud. Role: Technical Support Specialist. Discussed: their shift from email-only tickets to building a self-service help center to cut repeat onboarding questions, and how I wrote clear troubleshooting docs at my last job. Also want to briefly share that I reviewed their public docs after our call and loved their quick-start checklist format.
+Interview: Marketing Coordinator at a food company, with Sarah Khan, marketing manager.
+Discussed: their plan to launch a new product line, my experience writing newsletters and supporting events.
+Next steps: they will contact candidates next week.
+Role: Marketing Coordinator.
 
 ## Example output
+### Subject Line
+Thank you for today's interview
+
 ### Thank-You Email
-**Subject:** Thank you — Technical Support Specialist interview ([Your Name])
+Hi Sarah,
 
-Hi David,
+Thank you for taking the time to speak with me today about the Marketing Coordinator role.
 
-Thank you for taking the time to speak with me today about the Technical Support Specialist role at Northwind Cloud. I really enjoyed hearing about your team's plans to grow the self-service help center so customers can solve routine onboarding questions faster without waiting in an email queue.
+I enjoyed hearing about your plans to launch a new product line. It was helpful to learn how the marketing team supports launches, and it reminded me how much I enjoy planning content around new products.
 
-Writing clear, step-by-step troubleshooting articles was one of my favorite parts of my last support role, so helping build out that knowledge base while handling live tickets sounds like a great fit. I also browsed your public documentation right after our call and really liked the clean quick-start checklist format you are using.
+Our conversation about newsletters and events also connected with my experience writing newsletters and supporting events in my previous role.
 
-Please let me know if any additional questions come up on my background as your team wraps up interviews. I look forward to hearing about next steps!
+I remain very interested in the position and look forward to hearing about next steps.
 
-Best regards,  
-[Your Name]
+Best regards,
+[Your name]
 
-### Quick Timing & Personalization Note
-Send this within 2 to 18 hours of the interview while the conversation is fresh. If you also met a second interviewer, swap paragraph two to reference a distinct topic you discussed with that person rather than sending identical copies.
+### Short Version
+Hi Sarah,
+
+Thank you for speaking with me today about the Marketing Coordinator role. I enjoyed learning about the upcoming product line launch, and I am excited about the opportunity to contribute my newsletter and event experience. I look forward to next steps.
+
+Best regards,
+[Your name]

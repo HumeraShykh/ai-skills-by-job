@@ -1,16 +1,24 @@
 # Example: Title and Meta Writer
 
 ## Example input
-Page type: local service page for Cedar Roof Repair in Boise, Idaho. Main keyword: roof repair Boise. Unique facts: family-owned, same-week leak inspections, free written estimates. Brand: Cedar Roofing.
+Page: service page for a mobile dog grooming business in Bristol. Content: grooming at home for dogs of all sizes, bath, trim, nail clipping, booking online, serves Bristol and nearby areas.
+Brand: Wag & Wash. Current title: "Home | Wag & Wash".
 
 ## Example output
-### Title Tag & Meta Description Options
+### Title Options
 
-| Option | Angle | Title Tag (Chars) | Meta Description (Chars) |
-| :--- | :--- | :--- | :--- |
-| 1 | Direct & Local | `Roof Repair in Boise, ID | Cedar Roofing` (41) | `Need fast roof repair in Boise? Family-owned Cedar Roofing offers same-week leak inspections and free written estimates. Request your visit today.` (146) |
-| 2 | Service-Focused | `Boise Roof Leak Repair & Inspections | Cedar Roofing` (52) | `Fix shingle, flashing, and storm leaks with Cedar Roofing in Boise, ID. Get a same-week inspection and a clear, free written estimate—no pressure.` (146) |
-| 3 | Trust & Clarity | `Trusted Roof Repair Boise, ID | Free Written Estimates` (54) | `Boise homeowners rely on family-owned Cedar Roofing for honest roof repairs and same-week leak checks. Call or book online for a free estimate.` (143) |
+| Title | Characters | Note |
+| :--- | :--- | :--- |
+| Mobile Dog Grooming in Bristol \| Wag & Wash | 42 | Clear service and location, brand at end |
+| Dog Grooming at Home in Bristol \| Wag & Wash | 43 | Emphasises home visits |
+| Mobile Dog Groomer Bristol: Bath, Trim and Nails | 48 | Lists services, no brand |
 
-### Recommended Pick
-**Option 2** works well because it leads with the core search phrase (`Boise Roof Leak Repair`), signals inspections upfront, and stays well under the 60-character title limit and 155-character description limit so neither gets cut off on mobile or desktop.
+### Meta Description Options
+
+| Meta Description | Characters | Note |
+| :--- | :--- | :--- |
+| Mobile dog grooming in Bristol for dogs of all sizes. Baths, trims and nail clipping at home. Book online. | 105 | Accurate summary, could add service area |
+| Wag & Wash brings dog grooming to your home in Bristol and nearby areas. Baths, trims and nail clipping. Book online today. | 121 | Adds service area and brand |
+
+### Recommendation
+Use "Mobile Dog Grooming in Bristol | Wag & Wash" with the second meta description. The title states the service and location clearly, and the description adds the home visit, service area and booking option.

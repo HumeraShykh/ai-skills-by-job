@@ -1,25 +1,36 @@
 # Example: Topic Cluster Mapper
 
 ## Example input
-Core subject: Home Composting for Beginners. Business: small online shop selling countertop compost bins and bokashi supplies. Target reader: apartment renters and suburban homeowners.
+Subject: indoor houseplant care for beginners. Audience: new plant owners.
+Existing pages: "How to Water Indoor Plants", "Best Plants for Low Light".
+Questions: why are my plant leaves turning yellow, how to repot a plant, best soil for indoor plants, how much light do plants need, pet-safe houseplants.
+Capacity: 2 posts per month.
 
 ## Example output
+### Cluster Overview
+The cluster centres on a beginner's guide to indoor houseplant care, supported by pages on watering, light, soil, repotting, yellow leaves and pet safety. At two posts per month, new pages can be published over about two months.
+
 ### Pillar Page
-- **Working Title:** The Beginner's Guide to Home Composting (Apartments & Backyards)
-- **Target Reader:** First-time composters deciding which setup fits their space.
-- **Scope:** Explains how composting works, compares indoor vs. outdoor options at a high level, and links out to detailed how-to guides.
+- Title: Indoor Houseplant Care for Beginners
+- Intent: informational
+- Scope: overview of watering, light, soil, feeding, repotting and common problems, linking to each supporting page.
 
-### Supporting Spoke Articles
+### Supporting Pages
 
-| Order | Working Title | Specific Angle | Links To |
-| :--- | :--- | :--- | :--- |
-| 1 | What You Can and Cannot Compost (Printable Kitchen Chart) | Clear yes/no food-scrap reference for daily cooking. | Pillar + Odor Troubleshooting |
-| 2 | How to Keep a Countertop Compost Bin from Smelling | Practical airflow, filter, and emptying habits. | Pillar + What You Can Compost |
-| 3 | Apartment Composting: 3 Clean Methods Without a Yard | Compares bokashi, worm bins, and city drop-off programs. | Pillar + Bokashi Setup |
-| 4 | Step-by-Step Bokashi Composting for Small Kitchens | Detailed walkthrough of fermenting scraps indoors. | Pillar + Apartment Composting |
-| 5 | Backyard Compost Bin vs. Tumbler: Which Fits Your Space? | Honest pros/cons for suburban yards. | Pillar + Browns vs. Greens |
-| 6 | Greens vs. Browns: Balancing Compost Moisture Easily | Simple 2:1 ratio guide to fix wet or slow piles. | Pillar + Odor Troubleshooting |
-| 7 | How to Know When Homemade Compost Is Ready to Use | Visual, smell, and texture cues plus garden uses. | Pillar + Backyard Bin vs. Tumbler |
+| Page Title | Intent | Scope | Existing, Update or New | Links To |
+| :--- | :--- | :--- | :--- | :--- |
+| How to Water Indoor Plants | Informational | Watering frequency, signs of overwatering | Update | Pillar, yellow leaves |
+| Best Plants for Low Light | Commercial investigation | Plant choices for darker rooms | Update | Pillar, light guide |
+| How Much Light Do Indoor Plants Need? | Informational | Light levels and placement | New | Pillar, low light plants |
+| Best Soil for Indoor Plants | Commercial investigation | Soil types and drainage | New | Pillar, repotting |
+| How to Repot a Houseplant | Informational | Step-by-step repotting | New | Pillar, soil guide |
+| Why Are My Plant Leaves Turning Yellow? | Informational | Common causes and fixes | New | Pillar, watering guide |
+| Pet-Safe Houseplants | Commercial investigation | Plants safer around pets | New | Pillar |
 
-### Overlap Guardrail
-Keep the Pillar Page as a high-level directory (2 to 3 paragraphs per method) so detailed troubleshooting and step-by-step recipes stay exclusively in their dedicated spoke articles.
+### Publishing Order
+1. Publish the pillar page, Indoor Houseplant Care for Beginners.
+2. Update How to Water Indoor Plants and Best Plants for Low Light with links to the pillar.
+3. Publish Why Are My Plant Leaves Turning Yellow?
+4. Publish How Much Light Do Indoor Plants Need?
+5. Publish Best Soil for Indoor Plants and How to Repot a Houseplant.
+6. Publish Pet-Safe Houseplants.

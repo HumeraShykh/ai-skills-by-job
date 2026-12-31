@@ -1,42 +1,47 @@
 ---
 name: content-refresh-auditor
-description: "Reviews an older published article and creates a prioritized update checklist to fix outdated facts, fill reader gaps, and tighten structure. Use when updating aging blog posts instead of writing new ones from scratch."
+description: "Reviews an older published article and produces a prioritised update plan that fixes outdated facts, fills reader gaps, improves structure and lists claims to re-verify. Use when an aging blog post or guide needs updating rather than being rewritten from scratch."
 ---
 
 # Content Refresh Auditor
 
 ## When to use
-- A once-helpful article from 2 or 3 years ago has outdated dates, tools, or advice.
-- You want to refresh existing content without rewriting everything unnecessarily.
-- You need a clear editing brief for yourself or a freelance writer.
+- An article from a few years ago has outdated dates, tools, prices or advice.
+- A post still gets visits but no longer answers current reader questions well.
+- A writer needs a clear editing brief for updating existing content.
 
 ## Inputs to ask for
-1. The full text (or detailed outline) of the existing article.
-2. When it was last updated and its primary topic.
-3. Any known changes in your industry, product, or reader questions since it was published.
+1. The article text or a detailed outline.
+2. Publish or last updated date and the main topic.
+3. Known changes in the industry, product or reader questions.
+4. Performance notes, if available.
 
 ## Steps
-1. Audit the article for outdated years, dead references, superseded steps, or stale examples.
-2. Check the opening 150 words: does it answer the reader's core question quickly or stall with throat-clearing?
-3. Spot missing subtopics, unanswered follow-up questions, or thin sections that lack concrete examples.
-4. Check formatting for mobile readability (long walls of text, missing subheadings, or absent summary boxes).
-5. Group recommended edits into High-Impact Fixes, Content Additions, and Quick Polish.
-6. Flag any factual claims or statistics that the author must re-verify against current primary sources.
+1. Decide whether the topic is still relevant. If search intent has changed, recommend a rewrite or merge instead of small edits.
+2. Find outdated years, discontinued tools, old prices, broken references and stale examples.
+3. Check whether the opening answers the reader's main question quickly.
+4. Identify missing subtopics or questions readers now ask.
+5. Review structure and readability: long paragraphs, missing subheadings, unclear steps.
+6. Group edits by priority: essential fixes, useful additions and minor polish.
+7. List facts and figures that must be re-verified against current primary sources.
+8. Suggest a new updated date only after meaningful changes are made.
 
 ## Output format
 Return a Markdown audit with:
-- `### Refresh Verdict` (Keep & Refresh vs. Major Rewrite + 2-sentence reason)
-- `### Prioritized Update Checklist` table with columns: `Priority | Section | Issue Found | Specific Update`
-- `### Facts to Re-Verify` (2 to 3 bullets)
-Target length: 200 to 360 words.
+- `### Refresh Decision` (Keep and refresh, Rewrite, or Merge, with reason)
+- `### Update Plan` table: `Priority | Section | Issue | Recommended Update`
+- `### Facts to Re-Verify` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Recommendations cite specific parts of the submitted article.
-- [ ] Outdated dates, examples, or gaps are clearly separated from minor style tweaks.
-- [ ] Claims needing external fact-checking are explicitly flagged.
-- [ ] No guaranteed traffic jumps are promised.
+- [ ] The refresh decision is explained.
+- [ ] Recommendations refer to specific parts of the article.
+- [ ] Essential fixes are separated from minor polish.
+- [ ] Facts needing verification are listed.
 
 ## Avoid
-- Telling the user to just change the year in the title without improving the content.
-- Recommending padding the article with extra fluff words to hit an arbitrary word count.
-- Giving generic SEO advice unrelated to the actual text.
+- Changing only the year in the title and calling it updated.
+- Adding filler to increase word count.
+- Giving generic advice unrelated to the article.
+- Promising traffic improvements.
+- Missing details (content refresh auditor): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

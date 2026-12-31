@@ -1,41 +1,46 @@
 ---
 name: tone-and-style-matcher
-description: "Rewrites a rough draft to match a target brand voice or personal writing style demonstrated by sample text. Use when adapting copy written by someone else so it sounds consistent with your brand or voice."
+description: "Rewrites a draft to match a target brand voice or personal writing style shown in sample text, analysing sentence length, vocabulary, warmth and formatting while keeping every original fact. Use when adapting copy written by someone else so it sounds consistent with your brand, publication or personal voice."
 ---
 
 # Tone and Style Matcher
 
 ## When to use
-- A team member drafted a webpage or email that is factually right but sounds stiff or off-brand.
-- You are ghostwriting for a founder or client and want to match their natural rhythm.
-- You need to adapt one message for two different channels (for example, formal report vs. warm email).
+- Copy written by a contractor or colleague does not sound like your brand.
+- You have sample writing you like and want a new draft to match it.
+- Several pieces need a consistent voice before publishing.
 
 ## Inputs to ask for
-1. 1 to 3 short samples of the target voice (100 to 300 words total).
-2. The rough draft that needs rewriting.
-3. Any must-keep facts, names, or phrases.
+1. One to three samples of the target style.
+2. The draft to rewrite.
+3. Any written voice guidelines or words to avoid.
+4. The audience and channel.
 
 ## Steps
-1. Analyze the sample text across 4 traits: sentence length, vocabulary level, warmth/formality, and punctuation habits.
-2. Summarize the target style in 3 brief bullets before rewriting.
-3. Rewrite the draft to mirror those exact traits while keeping every original fact intact.
-4. Read the rewrite aloud mentally to check rhythm and natural flow.
-5. List 3 specific adjustments made so the user can reuse the style rules later.
+1. Analyse the samples for sentence length, vocabulary level, formality, warmth, humour, punctuation and formatting habits.
+2. Summarise the voice in three or four specific traits with short evidence from the samples.
+3. Identify where the draft differs from those traits.
+4. Rewrite the draft to match the traits while keeping all facts, offers and calls to action.
+5. Keep required terms, names and legal wording unchanged.
+6. If the samples conflict with each other, point it out and follow the most recent or the guidelines.
+7. List the main adjustments so the user can apply the style again.
 
 ## Output format
 Return a Markdown response with:
-- `### Voice Profile Detected` (3 bullets)
-- `### Rewritten Draft` (ready-to-use copy)
-- `### Key Style Adjustments` (3 bullets)
-Target length: 180 to 360 words.
+- `### Voice Traits` (3 to 4 bullets with evidence)
+- `### Rewritten Draft`
+- `### Style Adjustments` (3 to 5 bullets)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Every fact from the original draft is preserved.
-- [ ] Rewrite reflects the sample's sentence rhythm and word choice.
-- [ ] Style does not turn into caricature or exaggerated parody.
-- [ ] Voice profile gives reusable traits the user can reference again.
+- [ ] Voice traits are based on the supplied samples.
+- [ ] The rewrite keeps every fact and offer from the draft.
+- [ ] Differences between samples are noted.
+- [ ] Adjustments are specific enough to reuse.
 
 ## Avoid
-- Copying sentences verbatim from the sample into the rewrite.
-- Overdoing quirks (like adding too many exclamation marks or slang).
-- Dropping factual details from the draft while chasing style.
+- Copying sentences directly from the samples.
+- Adding claims or offers to make the draft sound livelier.
+- Imitating a living writer's distinctive style for deceptive purposes.
+- Changing required legal or product wording.
+- Missing details (tone and style matcher): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

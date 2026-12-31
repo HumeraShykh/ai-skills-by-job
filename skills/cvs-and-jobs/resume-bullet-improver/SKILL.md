@@ -1,41 +1,43 @@
 ---
 name: resume-bullet-improver
-description: "Rewrites vague job duties on a resume or CV into clear, action-and-outcome bullet points grounded strictly in the user's real experience without inventing fake metrics. Use when updating your resume for a new role or internship."
+description: "Rewrites vague CV or resume bullets into clear action-and-result statements grounded strictly in the person's real experience, suggesting where real numbers could be added instead of inventing them. Use when updating a CV for a new role, internship or career change."
 ---
 
 # Resume Bullet Improver
 
 ## When to use
-- Your resume bullets read like a job description ('Responsible for managing emails and spreadsheets').
-- You want stronger, tighter phrasing that fits cleanly on one or two lines per bullet.
-- You want to highlight real impact without exaggerating or fabricating numbers.
+- CV bullets read like job duties, starting with phrases such as responsible for.
+- You want bullets that show what you did and the outcome.
+- You want stronger wording without exaggerating.
 
 ## Inputs to ask for
-1. The 3 to 6 current resume bullets (or rough notes on what you actually did in that role).
-2. Your job title and the target role you are applying for.
-3. Any real numbers, tools, team sizes, or observable results you remember (optional).
+1. Current bullets or notes on what you did.
+2. Current and target role.
+3. Real numbers, tools or results, if known.
 
 ## Steps
-1. Review each original bullet to spot weak openings ('Responsible for', 'Helped with', 'Duties included').
-2. Rewrite every bullet using a clean Action Verb + Specific Scope/Method + Real Outcome structure.
-3. Keep strictly to facts the user supplied—if a metric would strengthen a bullet, add a short bracketed suggestion like `[optional: add approximate weekly count]` instead of inventing numbers.
-4. Keep each bullet concise (14 to 24 words) so recruiters can scan a page quickly.
-5. Align vocabulary naturally with the target role without stuffing awkward buzzwords.
-6. List 2 quick follow-up questions that could uncover real numbers the user forgot to mention.
+1. Identify weak openings and vague wording.
+2. Rewrite each bullet with an action verb, specific task and outcome if known.
+3. Use only supplied facts; suggest where real numbers could be added. Do not add context or filler words the user did not supply.
+4. Keep bullets concise.
+5. Align wording with the target role naturally.
+6. List questions to uncover real details.
 
 ## Output format
 Return a Markdown edit with:
-- `### Before & After Bullets` table with columns: `Original | Improved Bullet | What Got Stronger`
-- `### Optional Details to Add If True` (2 short prompts)
-Target length: 180 to 320 words.
+- `### Before and After Bullets` table: `Original | Improved Bullet | What Changed`
+- `### Details to Add If True` (bullets)
+Target length: 180 to 380 words.
 
 ## Quality checklist
-- [ ] Every bullet opens with a specific, active past-tense verb (or present tense for a current role).
-- [ ] Zero fake percentages, dollar figures, or inflated titles are invented.
-- [ ] Each bullet stays tight and scannable (under 25 words).
-- [ ] Word choice connects naturally to the user's target job.
+- [ ] Bullets start with action verbs.
+- [ ] No numbers or results are invented.
+- [ ] Bullets are concise.
+- [ ] Wording fits the target role.
 
 ## Avoid
-- Fabricating numbers like 'increased efficiency by 47%' out of thin air.
-- Using hollow buzzwords like 'synergized', 'spearheaded paradigm shifts', or 'rockstar'.
-- Writing 4-line paragraph bullets.
+- Inventing metrics.
+- Using buzzwords, or adding context or filler words the user did not supply.
+- Writing long paragraph bullets.
+- Changing job titles.
+- Missing details (resume bullet improver): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

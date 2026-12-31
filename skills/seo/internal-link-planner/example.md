@@ -1,30 +1,28 @@
 # Example: Internal Link Planner
 
 ## Example input
-Priority pages: /services/dog-walking and /services/puppy-visits. Existing pages:
-- /services/dog-walking
-- /services/puppy-visits
-- /blog/how-much-exercise-does-a-puppy-need
-- /blog/walking-dogs-in-hot-weather
-- /blog/first-week-with-a-new-puppy
-- /blog/best-harnesses-for-pullers
-- /faq
-- /about
+Site: a home baking blog. Pages: 1. Beginner's Guide to Sourdough Bread (main guide); 2. How to Make a Sourdough Starter; 3. Why Is My Sourdough Flat?; 4. Best Flour for Bread Baking;
+5. Easy Cinnamon Rolls; 6. Sourdough Discard Pancakes; 7. About the Baker.
+Notes: the starter guide links to the main guide with "click here". The flat sourdough article has no links to it. Discard pancakes has no internal links.
 
 ## Example output
-### Recommended Internal Links
+### Link Review
+The sourdough pages form a clear topic group but are weakly connected, and the flat sourdough article and discard pancakes page receive no internal links. The starter guide also uses vague anchor text.
 
-| Source Page | Link To (Target) | Suggested Anchor Text | Placement Note |
-| :--- | :--- | :--- | :--- |
-| `/blog/first-week-with-a-new-puppy` | `/services/puppy-visits` | `midday puppy drop-in visits` | In the section on workday potty schedules. |
-| `/blog/how-much-exercise-does-a-puppy-need` | `/services/puppy-visits` | `age-appropriate puppy visits` | Near the end when discussing short, frequent outings. |
-| `/blog/how-much-exercise-does-a-puppy-need` | `/blog/first-week-with-a-new-puppy` | `first-week puppy routine` | In the opening paragraph for new owners. |
-| `/blog/walking-dogs-in-hot-weather` | `/services/dog-walking` | `shaded local dog walks` | In the summer safety wrap-up section. |
-| `/blog/best-harnesses-for-pullers` | `/services/dog-walking` | `solo and small-group dog walking` | In the section on safe leash handling. |
-| `/services/dog-walking` | `/blog/walking-dogs-in-hot-weather` | `our hot-weather walking checklist` | Inside the safety standards note on the service page. |
-| `/services/puppy-visits` | `/faq` | `common booking and key-access questions` | Right above the booking button to ease doubts. |
-| `/about` | `/services/dog-walking` | `daily dog walking services` | In the team intro paragraph. |
+### Suggested Links
 
-### Priority Page Check
-- `/services/dog-walking` now receives contextual links from two relevant care guides plus `/about` using varied, natural anchor text.
-- `/services/puppy-visits` is directly supported by both puppy blog posts and links smoothly to `/faq` to answer logistics questions.
+| Priority | Source Page | Target Page | Anchor Text | Placement |
+| :--- | :--- | :--- | :--- | :--- |
+| High | How to Make a Sourdough Starter | Beginner's Guide to Sourdough Bread | beginner sourdough bread guide | Replace "click here" in the section on using the starter |
+| High | Beginner's Guide to Sourdough Bread | How to Make a Sourdough Starter | make your own sourdough starter | In the ingredients section, before the recipe |
+| High | Beginner's Guide to Sourdough Bread | Why Is My Sourdough Flat? | why sourdough turns out flat | In the troubleshooting or baking section |
+| Medium | Why Is My Sourdough Flat? | How to Make a Sourdough Starter | check your sourdough starter | Where starter strength is discussed |
+| Medium | Beginner's Guide to Sourdough Bread | Best Flour for Bread Baking | choosing flour for bread | In the ingredients section |
+| Medium | Sourdough Discard Pancakes | How to Make a Sourdough Starter | sourdough starter guide | In the introduction, for readers new to starters |
+| Low | How to Make a Sourdough Starter | Sourdough Discard Pancakes | sourdough discard pancakes | Where leftover discard is mentioned |
+| Low | Easy Cinnamon Rolls | Best Flour for Bread Baking | best flour for bread baking | In the ingredients section |
+
+### Orphan or Underlinked Pages
+- Why Is My Sourdough Flat?: no internal links point to it.
+- Sourdough Discard Pancakes: no internal links point to it.
+- About the Baker: link from the site menu or author box if not already linked.

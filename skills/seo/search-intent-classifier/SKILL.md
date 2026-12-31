@@ -1,42 +1,47 @@
 ---
 name: search-intent-classifier
-description: "Groups a keyword list by search intent—informational, commercial investigation, navigational, or transactional—and suggests the matching page format for each query. Use when turning a raw keyword list into an actionable content plan."
+description: "Groups a keyword list by search intent, such as informational, commercial investigation, navigational or transactional, notes mixed or unclear intent, and suggests a matching page type for each group. Use when turning a raw keyword list into a content plan or deciding which page should target which query."
 ---
 
 # Search Intent Classifier
 
 ## When to use
-- You exported 30 keywords from a tool and do not know which need blog posts vs. product pages.
-- An article gets impressions but poor engagement because its format does not match what searchers expect.
-- You want to prioritize bottom-of-funnel commercial queries separately from educational topics.
+- You have a keyword list and need to decide what kind of page each query needs.
+- Existing pages target keywords whose intent does not match the page format.
+- You are planning content and want to avoid writing the same page for overlapping queries.
 
 ## Inputs to ask for
-1. The list of keywords or search queries (10 to 50 terms).
-2. Your website type (local service, online shop, SaaS, or blog).
-3. Any existing pages you already have for these topics (optional).
+1. The keyword list, with search volumes if available.
+2. The website type and what it offers.
+3. Existing pages, if any.
+4. Search results observations, if available.
 
 ## Steps
-1. Classify every submitted keyword into one of four intents: Informational, Commercial, Transactional, or Navigational.
-2. Identify mixed-intent queries where searchers could want either a guide or a product list, and note the nuance.
-3. Assign the best-fitting page format (how-to guide, comparison page, service page, category page, or tool).
-4. Group near-synonym keywords that belong on the same single page so the user avoids creating duplicate pages.
-5. Highlight the top 3 quick-win page ideas based on clarity and buyer alignment.
-6. Avoid promising search rankings or traffic volumes.
+1. Read each keyword for intent signals: how, what and why suggest informational; best, review and comparison suggest commercial investigation; buy, price, near me and order suggest transactional; brand names suggest navigational.
+2. Where possible, check the search results to confirm intent, because wording alone can mislead.
+3. Mark mixed intent when results show several page types.
+4. Group keywords with the same intent and topic into one page group.
+5. Suggest a page type for each group, such as guide, comparison, product page, category page or local page.
+6. Match groups to existing pages or mark them as new pages.
+7. Prioritise groups by relevance to the business and available data.
 
 ## Output format
 Return a Markdown plan with:
-- `### Intent Classification Table` with columns: `Keyword | Primary Intent | Recommended Page Format | Group With`
-- `### Consolidation Notes` (2 to 3 bullets on combining near-duplicate queries)
-- `### Priority Starting Pages` (3 bullets)
-Target length: 220 to 380 words.
+- `### Intent Summary` (2 sentences)
+- `### Keyword Groups` table: `Group | Keywords | Intent | Suggested Page Type | Existing or New`
+- `### Mixed or Unclear Intent` (bullets)
+- `### Priorities` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Every keyword provided by the user is classified cleanly.
-- [ ] Near-duplicate keywords are grouped onto one page to avoid cannibalization.
-- [ ] Page format fits the searcher's actual intent.
-- [ ] No guaranteed ranking claims appear.
+- [ ] Intent labels are based on query wording and results where available.
+- [ ] Similar keywords are grouped into one page.
+- [ ] Page types match intent.
+- [ ] Mixed intent is flagged.
 
 ## Avoid
-- Recommending a separate blog post for every tiny spelling variation.
-- Sending informational searchers straight to a hard-sell checkout page.
-- Guessing fake monthly search volumes or keyword difficulty scores.
+- Assigning intent from a single word without considering context.
+- Creating separate pages for keywords with the same intent.
+- Ignoring existing pages that already match.
+- Promising rankings.
+- Missing details (search intent classifier): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

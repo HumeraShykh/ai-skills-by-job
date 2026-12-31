@@ -1,42 +1,47 @@
 ---
 name: carousel-slide-outliner
-description: "Breaks a practical topic into an 8-to-10-slide carousel for LinkedIn or Instagram with concise slide headlines, short body copy, and visual layout cues. Use when turning a guide, checklist, or comparison into swipeable slides."
+description: "Breaks a practical topic into a swipeable carousel of 6 to 10 slides for LinkedIn or Instagram, with a cover hook, one idea per slide, short copy, visual cues and a closing slide. Use when turning a guide, checklist, lesson or comparison into slides people can read quickly."
 ---
 
 # Carousel Slide Outliner
 
 ## When to use
-- You want to design a clean educational carousel in Canva or Figma without overcrowding slides.
-- You have a checklist or process and want one clear idea per slide.
-- Your past slides had tiny walls of text that nobody swiped through on mobile.
+- A guide or checklist would work better as slides than as a long caption.
+- A carousel draft has too much text on each slide or no clear flow.
+- You want to reuse a blog post or talk as a visual summary.
 
 ## Inputs to ask for
-1. Topic or checklist to turn into a carousel.
-2. Platform (LinkedIn PDF or Instagram square/portrait).
-3. Target audience and slide count (default: 8 to 10 slides).
-4. Desired final-slide call to action.
+1. The topic and source material.
+2. Platform (LinkedIn or Instagram) and audience.
+3. Goal of the carousel, such as saves, replies or link clicks.
+4. Brand or design notes, if any.
 
 ## Steps
-1. Design Slide 1 as a high-contrast cover with a clear 5-to-8-word headline and short subtitle.
-2. Build Slide 2 to frame the problem or promise quickly so readers keep swiping.
-3. Assign exactly one concrete point to each middle slide (max 25 to 35 words per slide for mobile legibility).
-4. Include a simple visual cue for each slide (icon, mini table, before/after box, or numbered badge).
-5. Create a clean recap slide near the end followed by a friendly final CTA slide.
-6. Write a short accompanying post caption (2 to 4 lines).
+1. Choose one takeaway for the carousel.
+2. Write a cover slide headline that states the benefit or problem clearly.
+3. Break the content into one idea per slide, in a logical order.
+4. Keep slide text short: a headline and one to three short lines.
+5. Add visual cues, such as icons, numbered steps or simple diagrams.
+6. Plan a closing slide with a recap and one call to action suited to the goal.
+7. Write a caption that adds context and does not repeat every slide.
+8. Check readability on a phone: large text, strong contrast.
 
 ## Output format
-Return a Markdown slide deck plan with:
-- `### Slide-by-Slide Copy` table with columns: `Slide | Headline | Body Copy (Max 35 Words) | Visual Cue`
-- `### Accompanying Post Caption` (2 to 4 lines)
-Target length: 220 to 380 words.
+Return a Markdown outline with:
+- `### Carousel Goal` (1 sentence)
+- `### Slides` table: `Slide | Headline | Body Text | Visual Cue`
+- `### Caption`
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Every slide stays under 35 words so typography stays large on phones.
-- [ ] Each middle slide teaches one distinct, useful point.
-- [ ] Slide 1 clearly states who it is for or what the reader learns.
-- [ ] Final CTA matches the user's stated goal.
+- [ ] The cover states a clear benefit or problem.
+- [ ] Each slide has one idea.
+- [ ] Slide text is short enough to read on a phone.
+- [ ] The closing slide has one call to action.
 
 ## Avoid
-- Pasting 100-word paragraphs onto a single slide.
-- Making Slide 1 vague ('Read this!') with no topic clarity.
-- Repeating the same tip across multiple slides to pad slide count.
+- Putting paragraphs of text on slides.
+- Using clickbait covers that the slides do not deliver.
+- Adding several calls to action.
+- Using low-contrast text.
+- Missing details (carousel slide outliner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

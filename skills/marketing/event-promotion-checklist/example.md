@@ -1,26 +1,35 @@
 # Example: Event Promotion Checklist
 
 ## Example input
-Event: Beginner Sourdough Workshop (in-person at a community kitchen in Chicago), Saturday May 23, $45 ticket, 16 seats max. Lead time: 3 weeks. Channels: email list (600 subscribers), Instagram, and 2 local coffee shop bulletin boards.
+Event: free evening talk, "Starting a Vegetable Garden on a Balcony", at a community centre on Thursday 14 May 2026. Capacity 40.
+Audience: local residents, mostly reached through the centre's email list, Instagram and two neighbourhood Facebook groups.
+Team: coordinator and one volunteer. Today is 16 April 2026. Partners: local garden shop offered to share.
 
 ## Example output
-### Event Snapshot
-- **Event:** Beginner Sourdough Workshop — Saturday, May 23 ($45, 16 seats)
-- **Lead Time:** 3 weeks
-- **Active Channels:** Email list (600), Instagram, 2 local coffee shops
+### Promotion Overview
+Promotion runs for four weeks, starting with an announcement and ending with reminders in the final days. Email, Instagram, neighbourhood groups and the garden shop each have dated tasks.
 
-### Promotion Timeline
+### Week-by-Week Plan
 
-| Timing | Channel | Specific Action | Message Angle |
-| :--- | :--- | :--- | :--- |
-| 3 weeks out | Email list | Send main announcement with signup link and what attendees take home (starter + dough). | Clear details: date, $45 price, 16-seat small group. |
-| 3 weeks out | Coffee shops | Hang clean 1-page flyers with a QR code to the ticket page. | Local neighborhood weekend activity. |
-| 2.5 weeks out | Instagram | Post a short photo carousel of past loaves and list 3 things beginners learn. | Demystify sourdough—no fancy gear required. |
-| 2 weeks out | Instagram Stories | Run a quick Q&A sticker answering common questions (apron, ingredients, skill level). | Remove hesitation for first-time bakers. |
-| 10 days out | Email list | Send a brief check-in highlighting remaining seat count and workshop FAQ. | Honest availability update (only state real seats left). |
-| 4 days out | Instagram | Share a behind-the-scenes clip feeding the sourdough starter for Saturday's class. | Warm, visual reminder for last-minute signups. |
-| 24 hours out | Email (attendees) | Send logistics note: kitchen address, parking tips, what to bring (bowl and towel). | Smooth arrival and zero confusion. |
+| Week | Date | Channel | Task | Owner |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | 16 April | Event page | Publish event details and registration link | Coordinator |
+| 1 | 17 April | Email list | Send announcement with date, topic and registration link | Coordinator |
+| 1 | 18 April | Instagram | Post announcement image with key details | Volunteer |
+| 2 | 23 April | Partner | Send garden shop a ready-to-share message and image | Coordinator |
+| 2 | 25 April | Facebook groups | Share the event in both neighbourhood groups, following group rules | Volunteer |
+| 3 | 1 May | Instagram | Post a short preview of what attendees will learn | Volunteer |
+| 3 | 4 May | Email list | Send reminder with speaker details | Coordinator |
+| 4 | 11 May | Email list | Send reminder to registered attendees with directions | Coordinator |
+| 4 | 13 May | Instagram and groups | Post a final reminder the day before | Volunteer |
 
-### Post-Event Follow-Up
-- Within 24 hours, email attendees the written recipe card and baking timeline promised in class.
-- Ask attendees to reply with a photo of their first home bake and mention whether they want early notice for the next workshop.
+### Assets Needed
+- Event page with registration link.
+- Announcement image sized for Instagram and Facebook.
+- Partner message and image for the garden shop.
+- Directions and arrival details for registered attendees.
+
+### After the Event
+- Send a thank-you email to attendees with a short feedback request.
+- Share photos only with permission from people shown.
+- Invite attendees to join the email list for future events.

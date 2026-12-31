@@ -1,27 +1,26 @@
 # Example: Customer Complaint Responder
 
 ## Example input
-Complaint: Customer ordered a custom engraved wooden cutting board for her sister's anniversary; it arrived with a misspelled last name ('Thompsen' instead of 'Thompson') two days before the party. Fact: our engraving operator missed the spelling on the order ticket. Resolution we can offer: engrave a corrected board today and ship overnight free so it arrives tomorrow by 5 PM, OR issue a full immediate refund if she prefers, and she can keep the misprinted board.
+Channel: email. Customer: ordered a custom birthday cake for Saturday, collected it and found the message on top was misspelled. They are upset because it was for a party.
+Options: partial refund or remake if time allows. Bakery confirmed the spelling error was its mistake.
 
 ## Example output
-### Customer Reply Email
-**Subject:** Re: Order #4812 — Fixing your engraved cutting board right away
+### Situation Summary
+A customer collected a custom birthday cake with a misspelled message, caused by the bakery's mistake, and is upset because it was for a party.
 
-Hi [Customer Name],
+### Reply Draft
+Hi [Name],
 
-I am genuinely sorry for misspelling your sister's last name on the cutting board—especially with her anniversary party just two days away. That was completely our mistake at the engraving bench, and you should not have had to deal with that stress.
+Thank you for letting us know, and I am sorry the message on your birthday cake was misspelled. I understand how disappointing this must have been, especially for a celebration.
 
-Here is how we can fix this immediately—please let me know which option works best for you:
-1. **Free Overnight Replacement:** We can engrave a new board with the correct spelling (**Thompson**) this afternoon and ship it via overnight courier at no charge so it arrives tomorrow by 5:00 PM.
-2. **Immediate Full Refund:** If you would rather not risk overnight shipping before the party, we will issue a 100% refund right away today.
+This was our mistake. We would like to offer you a partial refund, or a remake if that would be more helpful and timing allows. Please let us know which option you prefer.
 
-Either way, please keep or donate the misprinted board—no need to pack or return anything. Just reply with **Option 1** or **Option 2** by 2:00 PM today so we can get the overnight shipment out if you want it.
+We will also review how cake messages are checked before collection so this does not happen again.
 
-Again, I am very sorry for the slip-up, and I hope your sister has a wonderful anniversary.
+Kind regards,
+[Your name]
 
-Warmly,  
-[Your Name], [Shop Name]
-
-### Internal Follow-Up Check
-- Hold a blank board and priority laser slot until 2:00 PM so the replacement can ship the moment she replies.
-- Double-check the spelling verification step on the engraving ticket checklist before tomorrow's orders.
+### Internal Follow-Up
+- Check how the spelling error happened.
+- Add a message check step before custom cakes are handed over.
+- Record the resolution chosen by the customer.

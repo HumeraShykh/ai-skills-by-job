@@ -1,41 +1,48 @@
 ---
 name: onboarding-email-sequence
-description: "Writes a helpful 4-email welcome sequence that guides new signups or customers through their first week smoothly. Use when new users sign up for a newsletter, free tool, or service and need clear next steps."
+description: "Writes a helpful welcome email sequence that guides new sign-ups or customers through their first days, with timing, goals, subject lines and one action per email. Use when new users join a newsletter, course, app or service and need clear next steps to get started."
 ---
 
 # Onboarding Email Sequence
 
 ## When to use
-- New signups join your list or product and hear nothing until a random newsletter weeks later.
-- New customers struggle with the same first-week setup steps.
-- You want a warm, useful welcome series that builds trust without hard-selling.
+- New subscribers or customers sign up but do not take the next step.
+- A welcome sequence is missing or is a single generic email.
+- New customers ask the same getting-started questions.
 
 ## Inputs to ask for
-1. Product, service, or newsletter name and what new signups just signed up for.
-2. The single quick win you want them to achieve in their first 3 days.
-3. One common sticking point or FAQ during week one.
-4. Preferred send spacing (for example, Day 0, Day 2, Day 5, Day 7).
+1. What people signed up for and what success looks like in the first week.
+2. The first actions new users should take.
+3. Common questions or problems early on.
+4. Tone, sender name and any links or resources available.
 
 ## Steps
-1. Assign each of the 4 emails one clear job: 1) Deliver what was promised & welcome, 2) Guide one quick win, 3) Answer a common sticking point, 4) Check in and invite a reply or next step.
-2. Write a clean subject line (under 50 characters) and short body (60 to 110 words) for each email.
-3. Keep exactly one link or action per email so readers are not overwhelmed.
-4. Maintain a calm, helpful tone that respects the reader's inbox.
-5. Confirm all facts, links, and promises match the user's input.
+1. Define the first success moment, such as completing a profile, attending a first class or reading the starter guide.
+2. Plan three to five emails across the first week or two, each with one goal.
+3. Send the first email immediately: confirm what they signed up for and give one clear first step.
+4. Use later emails to help with setup, answer common questions, share a useful resource and invite a reply.
+5. Give each email one main action, with a link label that says what it does.
+6. Space emails so readers are not overwhelmed, adjusting timing to how quickly people usually get started.
+7. Keep claims factual and avoid pressure tactics.
+8. Add a note on what to measure, such as clicks on the first-step link, without inventing benchmarks.
 
 ## Output format
 Return a Markdown sequence with:
-- `### Sequence Map` (4-row table: `Email | Timing | Goal`)
-- `### Email 1` through `### Email 4`, each with `**Subject:**` and ready-to-send body copy
-Target length: 280 to 480 words.
+- `### Sequence Goal` (1 to 2 sentences)
+- `### Sequence Overview` table: `Email | Timing | Goal | Subject Line`
+- `### Email Drafts` (each with subject line, body and action link label)
+Target length: 300 to 550 words.
 
 ## Quality checklist
-- [ ] All 4 emails have distinct purposes and clear send timing.
-- [ ] Each email asks for at most one simple action.
-- [ ] Subject lines are natural and free of hype or spam triggers.
-- [ ] Copy stays concise and mobile-friendly.
+- [ ] Each email has one goal and one main action.
+- [ ] The first email confirms the sign-up and gives a first step.
+- [ ] Common early questions are answered.
+- [ ] Timing is spaced sensibly.
+- [ ] No invented results or pressure tactics.
 
 ## Avoid
-- Dumping every feature or link into Email 1.
-- Pushing an aggressive sales pitch before helping the reader first.
-- Writing 500-word essays inside onboarding emails.
+- Sending several emails in one day without a reason.
+- Including multiple competing actions in one email.
+- Using guilt or false urgency to push action.
+- Ignoring common questions new users ask.
+- Missing details (onboarding email sequence): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

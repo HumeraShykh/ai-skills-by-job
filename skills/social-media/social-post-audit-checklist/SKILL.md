@@ -1,41 +1,48 @@
 ---
 name: social-post-audit-checklist
-description: "Reviews a draft social media post for hook clarity, readability, audience relevance, and call-to-action fit, then delivers a tightened rewrite. Use when reviewing right before publishing an important announcement or educational post."
+description: "Reviews a draft social media post for opening clarity, readability, audience fit, accuracy, accessibility and call-to-action fit, then provides a tightened rewrite and a checklist of changes. Use when reviewing an important announcement, launch or educational post before publishing."
 ---
 
 # Social Post Audit Checklist
 
 ## When to use
-- You wrote a draft post for LinkedIn, Instagram, or X and want a fast second pair of eyes before posting.
-- Your post feels rambling or tries to say three unrelated things at once.
-- You want concrete feedback plus one ready-to-publish improved version.
+- An important post is ready and you want a final review.
+- A draft feels unclear, too long or off-tone for the audience.
+- You want to check accessibility details such as alt text and captions.
 
 ## Inputs to ask for
-1. The draft social post text.
-2. Target platform (LinkedIn, Instagram, X, Facebook, or Threads).
-3. Target reader and the single goal of the post (inform, spark replies, or share an offer).
+1. The draft post, including caption and any visual description.
+2. Platform and audience.
+3. Goal of the post.
+4. Brand voice notes.
 
 ## Steps
-1. Score the draft quickly across 4 practical checks: Opening Hook, Clarity & Focus, Mobile Readability, and CTA Alignment.
-2. Identify the top 3 concrete issues (such as buried main point, dense paragraph, or competing calls to action).
-3. Produce one tightened rewrite that fixes every flagged issue while keeping the author's natural voice.
-4. Compare before and after length briefly.
-5. Keep all facts strictly faithful to the user's draft.
+1. Check the opening: does the first line make the topic clear?
+2. Check readability: paragraph length, line breaks and clarity.
+3. Check audience fit and tone.
+4. Check accuracy of facts, dates, prices and links.
+5. Check accessibility: alt text for images, captions for video, readable hashtags.
+6. Check the call to action: one clear action that matches the goal.
+7. Rewrite the post with improvements.
+8. List changes and any facts to confirm.
 
 ## Output format
-Return a Markdown review with:
-- `### 4-Point Audit` table with columns: `Check | Rating (Strong / Needs Work) | Specific Note`
-- `### Tightened Rewrite` (ready-to-post version)
-- `### Why It Works Better` (2 to 3 short bullets)
-Target length: 180 to 320 words.
+Return a Markdown audit with:
+- `### Review Summary` (2 sentences)
+- `### Checklist` table: `Check | Finding | Suggestion`
+- `### Revised Post`
+- `### Facts to Confirm` (dates, prices or links to verify)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Feedback cites specific lines from the user's draft.
-- [ ] Tightened rewrite fits the chosen platform's norms and limits.
-- [ ] Author's natural voice and facts are preserved.
-- [ ] Only one clear call to action appears at the end.
+- [ ] The opening is checked for clarity.
+- [ ] Accessibility details are reviewed.
+- [ ] The revised post keeps the original facts.
+- [ ] Facts to confirm are listed.
 
 ## Avoid
-- Turning a friendly personal post into stiff marketing jargon.
-- Giving vague praise like 'Looks great!' without actionable improvements.
-- Adding fake stats or exaggerated promises.
+- Rewriting in a voice that does not fit the brand.
+- Adding claims or offers not in the draft.
+- Ignoring alt text and captions.
+- Adding too many hashtags.
+- Missing details (social post audit checklist): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

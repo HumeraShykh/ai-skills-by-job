@@ -1,27 +1,32 @@
 # Example: Account Research Snapshot
 
 ## Example input
-Company: Meadowlark Pet Nutrition (makes freeze-dried dog treats, sold direct online and in ~40 independent pet stores in the Midwest). Recent public notes: launched a new cat-treat line 2 months ago; currently hiring a part-time fulfillment coordinator; their homepage FAQ mentions shipping takes 4–6 business days and still only mentions dog treats. My offer: freelance Shopify CRO & product-page copywriter.
+Company: Brightpath Tutoring, a tutoring company in Manchester. Website: offers maths and English tutoring for ages 11 to 16, in person and online.
+News: opened a second centre in Stockport last month. Job posting: hiring a part-time operations coordinator to manage bookings and tutor schedules.
+My offer: scheduling software for tutoring businesses. Call purpose: intro call with the operations manager.
 
 ## Example output
-### Company Snapshot
-- **Business:** Meadowlark Pet Nutrition — freeze-dried pet treats sold direct-to-consumer online and in ~40 independent Midwest pet stores.
-- **Recent Launch:** Expanded into a new cat-treat line two months ago.
-- **Operations Signal:** Currently hiring a part-time fulfillment coordinator.
-- **Website Observation:** Homepage FAQ still references dog treats exclusively and lists a 4–6 business day shipping window.
+### Company Overview
+Brightpath Tutoring provides maths and English tutoring for students aged 11 to 16, both in person and online. It recently opened a second centre in Stockport.
 
-### Observed Signals & Hypotheses
+### Recent Signals
 
-| Public Signal | Possible Priority (Verify on Call) | Relevance to Your Offer |
+| Signal | Source | Possible Relevance |
 | :--- | :--- | :--- |
-| New cat-treat line launched 2 months ago | Growing online awareness and repeat orders for the new category | Updating homepage messaging and FAQ so cat owners immediately feel included. |
-| Hiring part-time fulfillment coordinator | Order volume is growing and small team is stretched thin | Clearer product pages and updated shipping FAQs can reduce repetitive support emails while they scale. |
-| FAQ still dog-only | Small team has not had time to refresh site copy after launch | Quick, low-lift copy refresh win before their next seasonal promo. |
+| Opened a second centre in Stockport | News | More tutors, rooms and bookings to coordinate |
+| Hiring a part-time operations coordinator for bookings and tutor schedules | Job posting | Scheduling is a recognised operational task |
 
-### 2 Natural Conversation Openers
-- "Congrats on expanding into cat treats—how has the response been online compared to your dog line so far?"
-- "I noticed your homepage FAQ still only mentions dog treats; has the team been stretched thin with fulfillment since the new launch?"
+### Likely Priorities
+- Hypothesis: coordinating bookings and tutor schedules across two centres and online sessions may be getting more complex.
+- Hypothesis: the new operations coordinator may be reviewing current scheduling processes.
 
-### Gaps to Ask About
-- What share of sales comes from their Shopify store versus the 40 wholesale pet boutiques?
-- Who currently updates website copy and product pages on the team?
+### Questions for the Call
+- How do you currently manage bookings and tutor schedules across the two centres and online sessions?
+- What changed operationally after opening the Stockport centre?
+- Which scheduling tasks take the most time each week?
+- Who is involved in choosing scheduling tools?
+
+### Research Gaps
+- Current tools used for booking and scheduling.
+- Number of tutors and weekly sessions.
+- Whether parents book online or by phone.

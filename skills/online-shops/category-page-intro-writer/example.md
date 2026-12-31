@@ -1,18 +1,23 @@
 # Example: Category Page Intro Writer
 
 ## Example input
-Category: Linen Bedding Sets (duvet covers, fitted sheets, pillowcases made from 100% European flax linen, pre-washed for softness, available in Twin to California King across 8 earth tones). Shoppers usually wonder how linen feels year-round and how to choose between percale cotton and linen.
+Category: Linen Bedding.
+Products: linen duvet covers, pillowcases, fitted sheets in several colours and sizes.
+Shoppers: people looking for breathable, relaxed bedding.
+Differences: colours, sizes, bundles.
+Tone: calm and simple.
 
 ## Example output
-### Top Collection Intro (Above the Grid — 34 Words)
-Breathable 100% European flax linen duvet covers, sheets, and pillowcases—pre-washed so they feel soft from night one. Browse by size or color below to mix and match across eight calm earth tones.
+### Category Intro
+Our linen bedding is made for a relaxed, breathable sleep. Choose from duvet covers, pillowcases and fitted sheets in a range of colours and sizes, or pick a bundle to dress the whole bed.
 
-### Optional Buying Guide (Below the Grid — 104 Words)
-**How to Choose Your Linen Bedding**  
-European flax linen is naturally airy, making it a comfortable year-round layer that stays cool on warm nights and cozy under a quilt in winter. Unlike crisp cotton percale, linen has a relaxed, lightly textured drape that looks lived-in straight out of the dryer—no ironing needed. Every piece in our collection is pre-washed and available from Twin through California King, and you can pair matching sets or combine complementary shades like Oat, Sage, and Terracotta. Wash cold on a gentle cycle and line dry or tumble dry low; the fibers continue softening with every wash.
+### Buying Guidance
+**Choosing linen bedding**
+- Start with size: check your mattress and duvet measurements before ordering.
+- Choose colours that suit your room; linen has a soft, slightly textured look.
+- Consider a bundle if you want matching duvet covers and pillowcases.
+- Linen softens with washing over time.
 
-### Suggested Shopper Filters
-- **Item Type:** Duvet Covers, Sheet Sets, Fitted Sheets, Pillowcases
-- **Bed Size:** Twin, Full, Queen, King, California King
-- **Color:** Oat, Terracotta, Sage, Charcoal, White, Sand
-- **Price:** Under $100, $100–$200, $200+
+### Notes
+- Keep the intro above the product grid to two or three lines on mobile.
+- Place buying guidance below the product grid.

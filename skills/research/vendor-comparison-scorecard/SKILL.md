@@ -1,44 +1,48 @@
 ---
 name: vendor-comparison-scorecard
-description: "Builds a weighted comparison table to evaluate 2 to 5 software tools, freelancers, or service providers objectively. Use when evaluating options before signing a contract or choosing a tool when options feel hard to compare."
+description: "Builds a weighted comparison table to evaluate two to five software tools, freelancers or service providers against agreed criteria, using supplied facts and marking gaps. Use when choosing a tool, supplier or contractor and the options are hard to compare fairly."
 ---
 
 # Vendor Comparison Scorecard
 
 ## When to use
-- You are choosing between 3 software tools or agencies and want a fair, structured decision.
-- Your team keeps debating features without agreeing on what matters most.
-- You need a clean scorecard you can paste straight into a spreadsheet or proposal.
+- You need to choose between several vendors, tools or freelancers.
+- A decision is being driven by one factor, such as price, and other factors need weighing.
+- A team needs a transparent record of how a choice was made.
 
 ## Inputs to ask for
-1. What you are buying or hiring (category and main use case).
-2. Names of the 2 to 5 vendors/options you are comparing (and any known facts about each).
-3. Your top 5 to 6 decision criteria (such as price, ease of use, support, or integrations).
-4. Any hard deal-breakers (budget ceiling, required integration, or location).
+1. The options being compared.
+2. The criteria that matter and their relative importance.
+3. Known facts about each option, such as price, features, availability or references.
+4. Must-have requirements.
 
 ## Steps
-1. List any hard pass/fail deal-breakers first so disqualified options are caught immediately.
-2. Assign percentage weights totaling 100% across the 5 to 6 criteria based on the user's priorities.
-3. Define a clear 1-to-5 scoring rubric so scores are consistent rather than arbitrary.
-4. Populate the scorecard table strictly with facts provided by the user—mark unknown cells as `[Verify]` instead of guessing current vendor specs.
-5. Show the weighted score formula clearly so the user can finish scoring in Excel or Sheets.
-6. List 3 smart verification questions to ask the top two finalists before deciding.
+1. List must-have requirements and mark options that fail them.
+2. Choose five to eight criteria and assign weights that add up to 100.
+3. Define a simple scoring scale, such as 1 to 5, with meaning for low and high scores.
+4. Score each option using supplied facts only, and mark missing information as Unknown.
+5. Calculate weighted scores and totals.
+6. Check sensitivity: see whether changing a weight would change the leader.
+7. Summarise strengths, weaknesses and open questions for the top options.
+8. Recommend next steps, such as trials or reference checks, without deciding beyond the evidence.
 
 ## Output format
 Return a Markdown scorecard with:
-- `### Hard Deal-Breakers` (bulleted list)
-- `### Weighted Scorecard` table with columns: `Criterion | Weight | Option A | Option B | Option C`
-- `### Scoring Guide (1–5)` (3 concise anchor points)
-- `### Questions for Finalists` (3 bullets)
-Target length: 220 to 380 words.
+- `### Must-Have Check` table: `Option | Meets Must-Haves | Notes`
+- `### Weighted Scores` table: criteria and weights as rows, options as columns, totals at bottom
+- `### Summary` (strengths, weaknesses, open questions for top options)
+- `### Next Steps` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Criteria weights sum cleanly to 100%.
-- [ ] Unknown vendor facts are marked `[Verify]` rather than invented.
-- [ ] Deal-breakers are separated from weighted preferences.
-- [ ] Finalist questions target real hidden risks (onboarding, cancellation, hidden fees).
+- [ ] Weights add up to 100.
+- [ ] Scores are based on supplied facts.
+- [ ] Unknown information is marked.
+- [ ] Must-have failures are identified.
 
 ## Avoid
-- Inventing current pricing or feature availability from outdated assumptions.
-- Giving every criterion equal weight when budget or reliability clearly matters more.
-- Including 20 minor criteria that hide the main trade-off.
+- Scoring options on information that was not provided.
+- Choosing criteria after seeing which option would win.
+- Treating small score differences as decisive.
+- Ignoring must-have requirements.
+- Missing details (vendor comparison scorecard): list them; still draft from supplied facts; mark gaps [confirm ...].

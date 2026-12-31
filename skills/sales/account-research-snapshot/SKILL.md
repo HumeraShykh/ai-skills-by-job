@@ -1,42 +1,49 @@
 ---
 name: account-research-snapshot
-description: "Organizes pasted public facts about a target company (website copy, recent news, job postings, or LinkedIn notes) into a crisp one-page pre-call briefing for a salesperson or freelancer. Use when preparing tailored outreach or an executive call."
+description: "Organises pasted public facts about a target company, such as website copy, news, job postings and public profiles, into a one-page pre-call briefing with likely priorities, relevant observations and open questions. Use when preparing tailored outreach or a sales or partnership call."
 ---
 
 # Account Research Snapshot
 
 ## When to use
-- You gathered scattered notes from a prospect's website and recent announcements and want one clean briefing.
-- You want to spot 2 or 3 genuine, relevant conversation starters before reaching out.
-- You want to avoid guessing or bringing up irrelevant pitch angles.
+- You have a call or outreach planned with a company and need a quick briefing.
+- Research notes are scattered across tabs and need organising.
+- You want to personalise outreach based on public information.
 
 ## Inputs to ask for
-1. Company name and website description or pasted 'About' text.
-2. Any recent public updates you found (product launches, hiring notes, store openings, or press items).
-3. What you offer (so the briefing highlights relevant connection points).
+1. Public information about the company, pasted as text with sources.
+2. Your product or service and what you offer.
+3. Purpose of the call or outreach.
+4. Known contacts and their roles.
 
 ## Steps
-1. Synthesize strictly the supplied public facts into a crisp 4-row Company Snapshot (What They Do, Audience, Size/Stage, Recent Signals).
-2. Identify 2 to 3 likely business priorities implied by those public signals—clearly labeling inferences as hypotheses to verify on the call.
-3. Draft 2 thoughtful, natural conversation openers tied directly to real company facts.
-4. Flag 2 unknown gaps to ask about respectfully instead of assuming.
-5. Never fabricate revenue figures, funding rounds, or executive names not present in the input.
+1. Separate facts from assumptions, and keep source notes for each fact.
+2. Summarise what the company does, who it serves and how it makes money.
+3. Note recent changes, such as new products, locations, hiring or leadership.
+4. Infer likely priorities cautiously, labelling them as hypotheses.
+5. Identify observations relevant to your offer.
+6. Prepare open questions to confirm hypotheses during the call.
+7. Avoid personal information about individuals beyond their professional role.
+8. List gaps in research.
 
 ## Output format
-Return a Markdown one-page briefing with:
-- `### Company Snapshot` (4-bullet summary)
-- `### Observed Signals & Hypotheses` table with columns: `Public Signal | Possible Priority (Verify on Call) | Relevance to Your Offer`
-- `### 2 Natural Conversation Openers`
-- `### Gaps to Ask About` (2 bullets)
-Target length: 200 to 340 words.
+Return a Markdown briefing with:
+- `### Company Overview` (2 to 3 sentences)
+- `### Recent Signals` table: `Signal | Source | Possible Relevance`
+- `### Likely Priorities` (bullets, labelled as hypotheses)
+- `### Questions for the Call` (bullets)
+- `### Research Gaps` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Every stated fact comes strictly from the user's supplied notes.
-- [ ] Hypotheses are clearly labeled as assumptions to verify, not proven facts.
-- [ ] Conversation openers sound observant and natural, not creepy or sycophantic.
-- [ ] Briefing fits comfortably on one screen for pre-call review.
+- [ ] Facts are separated from hypotheses.
+- [ ] Sources are noted.
+- [ ] Questions help confirm priorities.
+- [ ] Only professional public information is used.
 
 ## Avoid
-- Inventing unverified company revenue, headcount, or news.
-- Forcing a flimsy connection between unrelated company news and your pitch.
-- Writing a 1,000-word dossier nobody reads before a call.
+- Presenting guesses as facts.
+- Collecting private personal information.
+- Using information gathered against a site's terms.
+- Writing generic briefings that ignore the supplied facts.
+- Missing details (account research snapshot): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

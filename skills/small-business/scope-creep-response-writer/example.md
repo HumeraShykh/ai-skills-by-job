@@ -1,28 +1,36 @@
 # Example: Scope Creep Response Writer
 
 ## Example input
-Original scope: 5-page Squarespace website build ($2,400, launching May 20). New request: client just emailed asking to also design a matching 12-page downloadable PDF lead magnet and set up a 5-email Mailchimp automation before launch. Options to offer: Option A: add PDF design + Mailchimp setup for $650 and shift launch to May 27; Option B: launch the 5-page site on time May 20 and tackle the PDF + emails right after in June. Tone: warm, collaborative.
+Agreed scope: website with 5 pages for a yoga studio.
+New request: client asks for a blog setup and 3 extra pages for workshops.
+Impact: about 1 extra week and additional cost (quote to be prepared).
+Options: add-on quote, swap pages, or phase 2 after launch.
 
 ## Example output
-### Recommended Email / Message
-**Subject:** Re: Website updates + lead magnet idea
+### Scope Check
+The agreed scope covers a 5-page website. The blog setup and three workshop pages are outside that scope.
 
-Hi [Client Name],
+### Reply Draft
+Hi [Name],
 
-That downloadable guide and welcome email series is a great idea—it will pair nicely with the new site.
+Thank you for sharing the ideas for a blog and workshop pages. These would be useful additions to the site.
 
-Because our current $2,400 scope covers the 5-page Squarespace site build (targeting May 20), designing the 12-page PDF and setting up the 5-email Mailchimp automation would sit outside the current package. Here are two easy ways we can handle it:
+The agreed project covers the 5 pages we planned together. Adding a blog setup and three workshop pages would be extra work, which I estimate would add about one week to the timeline and involve additional cost.
 
-- **Option A (Add now):** Include the PDF design and Mailchimp setup as a **$650 add-on**, shifting our site launch by one week to **May 27**.
-- **Option B (Phase 2):** Keep the 5-page site right on schedule for **May 20**, then kick off the PDF and email setup in early June.
+There are a few ways we could handle this:
+1. I prepare an add-on quote for the blog and workshop pages.
+2. We swap some planned pages for the new pages, if any are no longer needed.
+3. We launch the current 5-page site first and add the blog and workshop pages as a second phase.
 
-Which option feels better for your timeline? Once you let me know, I will adjust our plan accordingly.
+Please let me know which option suits you best.
 
-Best,  
-[Your Name]
+Best regards,
+[Your name]
 
-### Shorter Chat / Slack Version
-Love the guide + Mailchimp idea! Since that sits outside our 5-page website scope, we can either add it now for $650 (moving launch to May 27) or launch the site on May 20 as planned and tackle the PDF + emails right after. Which sounds better to you?
+### Options Summary
 
-### Boundary Tip
-Always pause extra work until the client explicitly replies confirming their chosen option in writing.
+| Option | What It Means | Impact |
+| :--- | :--- | :--- |
+| Add-on quote | Add blog and workshop pages to the current project | About 1 extra week and additional cost |
+| Swap pages | Replace planned pages with new pages | Depends on which pages are swapped |
+| Phase 2 | Add new pages after launch | No change to current launch timeline |

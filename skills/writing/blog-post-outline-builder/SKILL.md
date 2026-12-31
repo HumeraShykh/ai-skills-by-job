@@ -1,44 +1,50 @@
 ---
 name: blog-post-outline-builder
-description: "Creates a structured, reader-focused outline for an educational or practical blog post with headings, key points, and word targets. Use when planning an article so the first draft flows logically without rambling."
+description: "Creates a reader-focused outline for an educational or practical blog post, with a reader promise, working titles, ordered sections, key points, examples and word targets. Use when planning an article so the first draft follows a clear logic, or when a draft rambles and needs restructuring."
 ---
 
 # Blog Post Outline Builder
 
 ## When to use
-- You have a blog topic in mind but stare at a blank page unsure how to organize it.
-- You are briefing a freelance writer and want every section agreed on upfront.
-- An article idea covers too much ground and needs a clear angle and flow.
+- You have a topic idea but no clear structure for the article.
+- A draft wanders, repeats points or buries the answer readers came for.
+- A writer or freelancer needs a brief that defines sections before drafting.
 
 ## Inputs to ask for
-1. Working topic or question the article answers.
-2. Target reader (who they are and what they already know).
-3. Target word count and desired tone (practical, conversational, or formal).
-4. Any specific points, examples, or call to action to include.
+1. The topic and the main question the reader wants answered.
+2. The reader: who they are and what they already know.
+3. Target length and the goal of the post, such as teaching, comparing or guiding a decision.
+4. Key points, sources or examples that must be included.
 
 ## Steps
-1. Write a one-sentence reader promise stating what the reader will be able to do or understand after reading.
-2. Draft 3 clear, non-clickbait working title options.
-3. Design an opening hook (3 to 4 lines) that names the reader's problem directly.
-4. Break the body into 4 to 6 H2 sections, each with 2 to 3 concrete bullet points and a suggested example or visual.
-5. Allocate approximate word counts to each section so the piece stays balanced.
-6. Close with a brief summary takeaway and one natural next step.
+1. Write the reader promise: what the reader will know or be able to do afterwards.
+2. Match depth to the reader: beginners need definitions early; experienced readers want specifics sooner.
+3. Choose a structure: steps for how-to posts, criteria for comparisons, causes for explainers.
+4. Draft three clear working titles without exaggeration.
+5. Plan an opening of three or four lines naming the problem and what the post covers.
+6. Build four to seven H2 sections in reader order, each with key points and an example idea.
+7. Give each section a word target so the draft stays balanced.
+8. Plan a close with a short recap and one natural next step.
 
 ## Output format
 Return a Markdown outline with:
 - `### Reader Promise` (1 sentence)
 - `### Working Titles` (3 bullets)
-- `### Section-by-Section Outline` (H2 headings with bullets and word targets)
-- `### Closing & Next Step` (2 sentences)
-Target length: 200 to 360 words.
+- `### Opening` (3 to 4 lines)
+- `### Section Outline` (H2 headings with key points, example idea and word target)
+- `### Closing and Next Step` (2 sentences)
+Target length: 250 to 420 words.
 
 ## Quality checklist
-- [ ] Every section supports the stated reader promise.
-- [ ] Headings are specific rather than generic ('Introduction', 'Body').
-- [ ] Word counts add up close to the user's target length.
-- [ ] No fluff sections or repetitive points appear.
+- [ ] The reader promise matches the main question.
+- [ ] Sections follow the order the reader needs information.
+- [ ] Each section has concrete points and an example idea.
+- [ ] Word targets add up to roughly the target length.
+- [ ] Titles are clear and free of hype.
 
 ## Avoid
-- Starting with broad dictionary definitions or 'In today's fast-paced world...'.
-- Stuffing ten subtopics into a single short article.
-- Writing clickbait titles that overpromise.
+- Using a generic introduction, body, conclusion structure throughout.
+- Adding sections that repeat the same point in different words.
+- Promising results the article cannot support.
+- Writing the full draft when an outline was requested.
+- Missing details (blog post outline builder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

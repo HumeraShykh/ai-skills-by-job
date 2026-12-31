@@ -1,24 +1,31 @@
 # Example: Content Repurposing Planner
 
 ## Example input
-Source: 1,200-word blog post titled '5 Mistakes Small Shops Make When Photographing Products at Home' covering: 1) mixing warm indoor bulbs with window light, 2) cluttered backgrounds, 3) shooting too far away, 4) skipping a scale reference, 5) inconsistent cropping on collection pages. Channels: Instagram, Email Newsletter, Pinterest.
+Source: 40-minute podcast episode, "Running a small bakery: lessons from year one", with a transcript.
+Strong parts: 05:10 choosing a smaller menu, 14:30 pricing mistakes, 22:00 hiring the first part-time baker, 31:15 building regular customers through pre-orders.
+Channels: Instagram, LinkedIn, email newsletter. Time: about 3 hours a week. Goal: grow newsletter sign-ups.
 
 ## Example output
-### Core Angles Extracted
-- **Quick Lighting Fix:** Turning off overhead yellow bulbs and using one side window immediately fixes muddy colors.
-- **Scale Reference:** Showing a hand or everyday object next to a product prevents 'smaller than expected' returns.
-- **Grid Consistency:** Matching aspect ratios makes a shop collection page look calmer and more trustworthy.
-- **5-Point Pocket Checklist:** A printable before-you-shoot reminder for busy shop owners.
+### Source Summary
+The episode shares lessons from the first year of running a small bakery, including menu choices, pricing, hiring and building regular customers. Four sections stand out as standalone ideas for other channels.
 
-### Repurposing Schedule
+### Repurposing Plan
 
-| Day | Channel | Format | Hook / Title | Key Points to Include |
+| Piece | Channel | Format | Angle | Source Section |
 | :--- | :--- | :--- | :--- | :--- |
-| Day 1 | Email Newsletter | Short tip email | The 10-second fix for yellow product photos | Share Mistake #1 (turning off indoor lamps near a window) as a quick tip, then link the full 5-mistake guide. |
-| Day 3 | Instagram | 7-slide Carousel | 5 quick fixes for DIY product photos | One mistake + one simple fix per slide using plain visual before/after descriptions. |
-| Day 5 | Pinterest | Checklist Pin | Home Product Photo Checklist (5 Checks) | Tall graphic listing all 5 checks linking straight to the blog post. |
-| Day 8 | Instagram | 30-second Reel | Why customers think your item looks 'smaller in person' | Demonstrate Mistake #4 by showing a mug alone vs. held in a hand for instant scale. |
-| Day 11 | Pinterest | Single-tip Pin | How to Make Your Shop Grid Look Cohesive | Focus solely on Mistake #5 (consistent square or 4:5 cropping) linking to the guide. |
+| Smaller menu lesson | LinkedIn | Text post | Why cutting menu items made daily work manageable | 05:10 |
+| Pricing mistakes | Instagram | Carousel, 7 slides | Three pricing mistakes from year one and what changed | 14:30 |
+| First hire story | LinkedIn | Text post | What to prepare before hiring your first part-time helper | 22:00 |
+| Pre-order tip | Instagram | Short video clip, 45 seconds | How pre-orders built a base of regular customers | 31:15 |
+| Episode recap | Email newsletter | Summary with 4 lessons | Year-one lessons for small food businesses, linking to the full episode | Whole episode |
 
-### Reuse Tip
-Save the Instagram carousel slides as a pinned highlight under 'Shop Tips' so new followers see it months later.
+### Production Order
+1. Pull the 45-second clip from 31:15 and write captions while the transcript is open.
+2. Build the pricing carousel from 14:30, reusing the clip's visual style.
+3. Write both LinkedIn posts.
+4. Write the newsletter recap last, linking to the published posts and full episode.
+
+### Checks Before Publishing
+- Confirm the guest agrees to clips and quotes being reused on social channels.
+- Check any numbers mentioned in the pricing section against the transcript.
+- Make sure each post links to the newsletter sign-up only where it fits naturally.

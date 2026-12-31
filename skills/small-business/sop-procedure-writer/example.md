@@ -1,31 +1,45 @@
 # Example: SOP Procedure Writer
 
 ## Example input
-Task: Weekly Friday Shop Inventory Low-Stock Check for a small bakery supply store. Owner: Assistant Manager. Trigger: Every Friday at 2:00 PM. Tools: Square POS dashboard, Google Sheet 'Reorder_Log', supplier email list. Rough steps: export low-stock report (items under 10 units), compare against open orders in Reorder_Log so we do not double-order, add any genuinely low items to the sheet with supplier name and qty needed, send supplier order emails before 4:00 PM Friday cutoff, mark status 'Ordered'. If a top-5 bestseller is out of stock completely, text the owner immediately.
+Task: processing online orders for a small candle shop.
+Trigger: new order notification each morning.
+Owner: shop assistant.
+Steps: check orders, print packing slip, pick items, check items, pack safely, add thank-you card, print label, mark as shipped, place in collection box.
+Problems: item out of stock, damaged item found.
 
 ## Example output
-### SOP Metadata
+### Purpose and Scope
+This procedure explains how to process and pack online orders so customers receive the correct items, packed safely. It covers orders from the online shop only.
 
-| Field | Details |
+### Owner, Trigger and Tools
+- Owner: shop assistant
+- Trigger: new order notifications, checked each morning
+- Tools: order system, printer, packing materials, thank-you cards, collection box
+
+### Procedure
+1. Open the order system and review new orders.
+2. Check each order for item availability.
+3. Print the packing slip.
+4. Pick the items listed on the packing slip.
+5. Check that picked items match the packing slip.
+6. Pack items securely with protective material.
+7. Add a thank-you card.
+8. Print and attach the shipping label.
+9. Mark the order as shipped in the order system.
+10. Place the parcel in the collection box.
+
+### Quality Checks
+- [ ] Items match the packing slip.
+- [ ] Items are packed securely.
+- [ ] Shipping label is correct.
+- [ ] Order is marked as shipped.
+
+### Troubleshooting
+
+| Problem | Action |
 | :--- | :--- |
-| **Owner** | Assistant Manager |
-| **Trigger** | Every Friday at 2:00 PM |
-| **Estimated Time** | 25 to 35 minutes |
-| **Tools Needed** | Square POS Dashboard, `Reorder_Log` Google Sheet, Supplier Email Directory |
-| **Review Cadence** | Quarterly |
+| Item out of stock | Contact the customer with options before shipping |
+| Damaged item found | Replace with an undamaged item and record the damage |
 
-### Step-by-Step Procedure
-1. Open the Square POS Dashboard and run the **Low-Stock Report** filtered for items with fewer than **10 units** on hand.
-2. Export or open the report alongside the `Reorder_Log` Google Sheet.
-3. Check every item on the Low-Stock Report against rows marked `Ordered` in `Reorder_Log` so you do not place duplicate orders.
-4. For each genuinely low item not yet on order, add a new row to `Reorder_Log` with today's date, SKU, current stock count, supplier name, and standard reorder quantity.
-5. Draft and send purchase order emails to each listed supplier **before the 4:00 PM Friday cutoff** so shipments leave Monday.
-6. Update the Status column in `Reorder_Log` from `Pending` to `Ordered` and paste the supplier confirmation number when it arrives.
-
-### Definition of Done
-- [ ] Every item under 10 units is accounted for in `Reorder_Log`.
-- [ ] All required supplier emails were sent before 4:00 PM Friday.
-- [ ] No duplicate orders were placed for items already in transit.
-
-### Escalation Rule
-If any top-5 bestselling SKU hits **0 units** on hand—or if a supplier replies that an item is backordered past 7 days—text the store owner immediately rather than waiting for Monday.
+### Review
+Review this procedure every six months or when the order system changes.

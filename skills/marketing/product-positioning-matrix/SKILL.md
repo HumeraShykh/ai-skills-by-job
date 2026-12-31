@@ -1,42 +1,48 @@
 ---
 name: product-positioning-matrix
-description: "Maps how your offering compares to 2 to 4 real alternatives across the criteria buyers actually care about, without bashing competitors. Use when building a comparison page, sales battlecard, or pricing strategy."
+description: "Maps how an offering compares with two to four real alternatives across the criteria buyers care about, using supplied facts, and turns the comparison into a fair positioning statement and messaging notes. Use when building a comparison page, sales notes, pricing discussion or launch messaging."
 ---
 
 # Product Positioning Matrix
 
 ## When to use
-- Prospects frequently ask how you differ from two well-known alternatives.
-- You want to write an honest 'Compare' page on your website.
-- Your team needs clarity on where you stand out and where another option fits better.
+- Buyers compare your product or service with specific alternatives, including doing nothing.
+- A comparison page or sales sheet needs a fair, factual structure.
+- You need to explain where your offering fits without criticising competitors.
 
 ## Inputs to ask for
-1. Your product or service and its core strengths.
-2. 2 to 4 real alternatives buyers consider (including 'doing it manually' if relevant).
-3. The 5 to 6 criteria buyers use to decide (price, setup time, support, features, or learning curve).
-4. Factual strengths of the alternatives (so the comparison stays honest).
+1. Your offering, price and key features or service details.
+2. Two to four alternatives buyers consider, with known facts about them.
+3. The criteria buyers use to decide.
+4. Evidence for any comparison claims.
 
 ## Steps
-1. Select 5 to 6 objective buyer criteria based on the user's input.
-2. Build a side-by-side Markdown comparison table with concrete, verifiable cells (no vague checkmarks alone).
-3. Acknowledge at least one genuine strength for each alternative so buyers trust the comparison.
-4. Write a 'Choose Us If...' and 'Consider Another Option If...' summary block.
-5. Flag any cell where the user should double-check current competitor pricing or specs before publishing.
+1. List the alternatives buyers actually consider, including substitutes such as doing it themselves.
+2. Choose four to seven decision criteria based on buyer needs, not on where your offering wins.
+3. Fill the matrix with supplied facts; mark unknown cells as Unknown rather than guessing.
+4. Look for criteria where your offering genuinely differs, and where alternatives are stronger.
+5. Acknowledge competitor strengths honestly, which keeps the comparison credible.
+6. Write a positioning statement naming the audience, the need, the offering and the main difference.
+7. Suggest messaging notes for a comparison page, including what not to claim.
 
 ## Output format
-Return a Markdown positioning guide with:
-- `### Side-by-Side Matrix` (table: `Criterion | Your Offering | Alternative 1 | Alternative 2`)
-- `### Best-Fit Summary` (`Choose Us If...` vs. `Choose an Alternative If...` bullets)
-- `### Fact-Check Reminder` (1 to 2 lines)
-Target length: 220 to 380 words.
+Return a Markdown comparison with:
+- `### Comparison Matrix` table: criteria as rows, your offering and alternatives as columns
+- `### Where We Differ` (bullets)
+- `### Where Alternatives Are Stronger` (bullets)
+- `### Positioning Statement` (1 to 2 sentences)
+- `### Messaging Notes` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Tone is fair and factual rather than attacking competitors.
-- [ ] Criteria reflect what real buyers evaluate.
-- [ ] Both strengths and honest trade-offs are shown.
-- [ ] No competitor pricing or claims are fabricated.
+- [ ] Criteria reflect buyer needs.
+- [ ] Unknown facts are marked, not guessed.
+- [ ] Competitor strengths are acknowledged.
+- [ ] The positioning statement names audience, need and difference.
 
 ## Avoid
-- Giving yourself all green checks and competitors all red Xs.
-- Inventing competitor flaws or outdated pricing.
-- Using biased criteria nobody actually cares about.
+- Choosing only criteria that favour your offering.
+- Making negative or unverifiable claims about competitors.
+- Filling unknown competitor details with assumptions.
+- Using superlatives such as best or leading without evidence.
+- Missing details (product positioning matrix): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

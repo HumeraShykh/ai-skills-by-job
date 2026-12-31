@@ -1,42 +1,49 @@
 ---
 name: renewal-check-in-planner
-description: "Prepares a proactive value-review agenda and check-in email 30 to 60 days ahead of a client retainer or contract renewal. Use when keeping renewals smooth, transparent, and grounded in real work delivered."
+description: "Prepares a value review agenda, summary of work delivered and check-in email 30 to 60 days before a client retainer or contract renewal, using real records and open questions about future needs. Use when keeping renewals clear, transparent and based on work actually delivered."
 ---
 
 # Renewal Check-In Planner
 
 ## When to use
-- A client retainer or annual contract renews in 45 days and you want to review results proactively.
-- You want to surface any quiet concerns early instead of getting a surprise cancellation email.
-- You need a clean 20-minute review agenda plus a friendly scheduling email.
+- A client retainer or contract renewal is coming up in the next one to two months.
+- You want to review delivered work with a client before discussing renewal.
+- Renewal conversations have been rushed or left too late.
 
 ## Inputs to ask for
-1. Client name, service provided, and renewal date.
-2. 2 to 4 concrete deliverables or milestones completed during the current term.
-3. Any known bumps, open items, or upcoming priorities for the next term.
-4. Whether pricing/terms stay the same or change on renewal.
+1. Contract or retainer details and renewal date.
+2. Work delivered during the period, with records.
+3. Client goals and feedback received.
+4. Any proposed changes to scope or pricing.
 
 ## Steps
-1. Draft a warm, brief check-in email (under 100 words) inviting the client to a 20-minute renewal review without pressure.
-2. Build a balanced 20-minute call agenda: 1) Quick Recap of Work Delivered, 2) Honest Check on What Could Be Better, 3) Next-Term Priorities, 4) Clear Renewal Terms.
-3. Include 3 thoughtful check-in questions that invite candid feedback early.
-4. Note how to communicate any rate or scope change transparently and well before the renewal date.
-5. Keep all wins factual and grounded strictly in the user's supplied notes.
+1. Confirm the renewal date and plan the check-in 30 to 60 days before.
+2. Summarise work delivered using records only.
+3. Compare delivered work with the client's original goals.
+4. Note feedback, issues and how they were handled.
+5. Prepare questions about the client's future needs.
+6. List proposed changes to scope or pricing, if any, with reasons.
+7. Draft a check-in email inviting a review meeting.
+8. Plan next steps after the meeting.
 
 ## Output format
-Return a Markdown renewal kit with:
-- `### Renewal Check-In Email` (Subject + concise body)
-- `### 20-Minute Review Call Agenda` (4 timed blocks)
-- `### 3 Candid Feedback Questions` (bullets)
-Target length: 200 to 340 words.
+Return a Markdown plan with:
+- `### Renewal Overview` (2 sentences)
+- `### Work Delivered` (bullets)
+- `### Review Meeting Agenda` table: `Time | Topic | Questions`
+- `### Check-In Email`
+- `### Next Steps` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Check-in happens proactively ahead of the renewal date.
-- [ ] Agenda makes room for honest client feedback, not just a highlight reel.
-- [ ] Delivered milestones come strictly from user input.
-- [ ] Pricing or scope adjustments are handled transparently.
+- [ ] Work delivered is based on records.
+- [ ] The check-in is planned well before renewal.
+- [ ] Questions explore future needs.
+- [ ] Changes to scope or pricing are explained.
 
 ## Avoid
-- Waiting until 48 hours before auto-renewal to reach out.
-- Sending a defensive or boastful 'look how great we are' email.
-- Surprising a loyal client with an unannounced price hike.
+- Inventing results or metrics.
+- Waiting until the renewal date to start the conversation.
+- Pressuring the client to renew.
+- Hiding price changes until the last moment.
+- Missing details (renewal check in planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

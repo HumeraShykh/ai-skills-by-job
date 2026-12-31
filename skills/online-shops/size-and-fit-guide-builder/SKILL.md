@@ -1,42 +1,48 @@
 ---
 name: size-and-fit-guide-builder
-description: "Creates a practical garment or gear sizing table, plain-English measurement instructions, and between-sizes guidance to help online shoppers pick the right fit and reduce avoidable returns. Use when launching apparel, footwear, or wearable accessories."
+description: "Creates a practical sizing table, plain measurement instructions and between-sizes guidance for clothing, footwear or wearable accessories, using the store's actual measurements and flagging gaps. Use when launching apparel or wearable products to help shoppers choose the right size."
 ---
 
 # Size and Fit Guide Builder
 
 ## When to use
-- Apparel or accessory shoppers keep ordering two sizes and returning one.
-- Your current size chart only says 'S / M / L' without actual inch or centimeter measurements.
-- You want clear 'How to Measure at Home' steps and honest fit notes (relaxed vs. fitted).
+- A store sells clothing, shoes or wearable accessories and needs a size guide.
+- Customers often ask which size to choose.
+- An existing size guide is unclear or missing measurement instructions.
 
 ## Inputs to ask for
-1. Product type (t-shirt, jacket, ring, dog harness, or shoe) and fit style (slim, regular, or relaxed).
-2. Your actual garment or body measurements by size (exact numbers provided by the user).
-3. Fabric notes (stretch, shrinkage, or layering room) and between-sizes advice.
+1. Product type and available sizes.
+2. Measurement chart from the maker or store.
+3. Fit notes, such as relaxed or fitted.
+4. Units used, such as cm or inches.
 
 ## Steps
-1. State the overall Fit Profile clearly in 2 lines (whether it runs true to size, snug, or roomy, and whether numbers are garment measurements vs. body measurements).
-2. Format the user's supplied measurements into a clean, scannable table (showing inches and/or centimeters clearly).
-3. Write 3 to 4 plain 'How to Measure' steps using an everyday soft tape measure or a favorite garment laid flat.
-4. Add an unmistakable 'Between Sizes?' rule so undecided shoppers know whether to size up or down.
-5. Include fabric/shrinkage notes if supplied—never invent measurements the user did not provide.
+1. Use the store's actual measurements; do not invent sizes.
+2. Create a table with sizes and key measurements.
+3. Write clear instructions for taking measurements.
+4. Add fit notes.
+5. Give between-sizes guidance based on fit notes.
+6. Include unit conversion if helpful.
+7. Flag missing measurements.
 
 ## Output format
-Return a Markdown sizing guide with:
-- `### Fit Profile` (2 sentences)
-- `### Size Chart` (clean Markdown table using user's exact figures)
-- `### How to Measure` (3 to 4 numbered steps)
-- `### Between Sizes & Care Fit Note` (2 bullets)
-Target length: 200 to 340 words.
+Return a Markdown guide with:
+- `### Size Chart` table
+- `### How to Measure` (numbered)
+- `### Fit Notes`
+- `### Between Sizes`
+- `### Missing Details` (bullets, or "None")
+Target length: 180 to 420 words.
 
 ## Quality checklist
-- [ ] Every single measurement matches the user's provided numbers accurately.
-- [ ] Clearly distinguishes body measurements vs. flat garment measurements.
-- [ ] Between-sizes guidance gives a direct, unambiguous recommendation.
-- [ ] Instructions are easy to follow at home in under two minutes.
+- [ ] Measurements come from supplied data.
+- [ ] Instructions are clear.
+- [ ] Fit notes are included.
+- [ ] Missing details are flagged.
 
 ## Avoid
-- Inventing generic size chart numbers that do not match the store's actual inventory.
-- Forgetting to specify inches vs. centimeters.
-- Hiding whether a garment shrinks slightly after the first wash.
+- Inventing measurements.
+- Assuming sizing is the same across brands.
+- Giving unclear measurement instructions.
+- Promising fewer returns.
+- Missing details (size and fit guide builder): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

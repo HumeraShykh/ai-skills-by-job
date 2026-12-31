@@ -1,24 +1,30 @@
 # Example: Mobile Layout Reviewer
 
 ## Example input
-Review our desktop pricing page for mobile: full-screen hero photo (700px tall) with text at the bottom, then a 4-column comparison table with 12 rows, a floating live-chat bubble at bottom-right, a sticky newsletter bar at the bottom, and 13px footnote text under the prices.
+Page: mobile homepage of Harbour Yoga Studio, viewed at 375 px wide.
+Notes: a full-screen photo slider takes the whole first screen; the "Book a class" button sits below it.
+Top menu shows 7 links in one row, text about 11 px, links touching each other. Class timetable is a wide table that runs off the right edge.
+A newsletter popup opens on load and covers most of the screen. Body text is 14 px.
 
 ## Example output
-### Top 3 Mobile Risks
-- **Invisible call to action on load:** A 700px hero photo pushes the headline and pricing completely below the fold on a phone.
-- **Unreadable 4-column table:** Four columns crammed into 375px force tiny text or awkward horizontal scrolling.
-- **Blocked screen bottom:** Combining a sticky newsletter bar with a floating chat bubble covers buttons and content.
+### Mobile Summary
+On phones, the first screen shows only the photo slider, so visitors must scroll to find the booking button, and a popup covers the page on load. The menu is hard to tap and the timetable overflows sideways; fixing these should make booking easier to reach.
 
-### Section-by-Section Fixes
+### Issues and Fixes
 
-| Area | Problem on Small Screens | Practical Fix |
-| :--- | :--- | :--- |
-| Hero image | 700px height fills the entire phone screen before showing value. | Reduce hero height on mobile to 240–300px or place the headline and CTA above the image. |
-| 4-column pricing table | Text wraps into narrow, tall strips and columns lose alignment. | Stack each plan as a full-width card on mobile, with a toggle or accordion for the 12 feature rows. |
-| Sticky newsletter bar + chat bubble | Two fixed elements overlap and eat 20–25% of the viewport. | Hide the sticky newsletter bar on mobile (keep signup in the footer) and delay the chat bubble until after scrolling. |
-| 13px footnotes | Hard to read without pinching to zoom. | Raise body and footnote copy to at least 15–16px with generous line spacing (1.5). |
+| Priority | Area | Problem | Recommended Fix |
+| :--- | :--- | :--- | :--- |
+| High | Popup | Newsletter popup covers most of the screen on load | Show it after a delay or on exit intent, or replace it with an inline signup near the footer |
+| High | First screen | Full-screen slider pushes "Book a class" below the fold | Replace the slider with one image at about half screen height, with the heading and booking button visible |
+| High | Navigation | 7 links in one row at about 11 px, touching each other | Use a menu button that opens a vertical list with large, spaced links |
+| Medium | Timetable | Wide table runs off the right edge | Show each day as a stacked card on phones, or allow horizontal scrolling with a visible cue |
+| Medium | Body text | 14 px body text is small for comfortable reading | Increase body text to about 16 px with line height around 1.5 |
 
-### Quick Phone Test Checklist
-- Open the page on your own phone and check if the main headline and one button are visible without scrolling.
-- Swipe left and right to confirm the page does not wobble horizontally.
-- Tap every button with one thumb to verify nothing triggers the wrong link.
+### Quick Wins
+- Delay or remove the newsletter popup on mobile.
+- Swap the slider for a single image and move the booking button into the first screen.
+- Increase body text size in the theme settings.
+
+### Needs a Developer
+- Build a stacked card version of the timetable for narrow screens, if the theme has no responsive table option.
+- Adjust the mobile menu if the theme cannot switch to a menu button.

@@ -1,42 +1,47 @@
 ---
 name: re-engagement-email-writer
-description: "Drafts a polite 2-email check-in sequence for quiet email subscribers or past customers to confirm interest and keep your list clean. Use when trimming inactive contacts or reconnecting after a quiet stretch."
+description: "Drafts a polite two-email check-in for inactive subscribers or past customers, offering a clear choice to stay, update preferences or leave, with subject lines and timing. Use when reconnecting with quiet contacts or cleaning a list while respecting consent and unsubscribes."
 ---
 
 # Re-Engagement Email Writer
 
 ## When to use
-- Part of your email list has not opened an email in 90+ days and you want to clean it respectfully.
-- You paused sending updates for a few months and want to restart without awkwardness.
-- You want to reconnect with past clients gently without sounding needy.
+- Subscribers have not opened or clicked emails for several months.
+- Past customers have not returned and you want to check whether they are still interested.
+- You want to clean an email list without surprising people.
 
 ## Inputs to ask for
-1. Who the recipients are (newsletter readers, past buyers, or dormant free users).
-2. How long they have been quiet (or how long since you last emailed).
-3. One genuinely helpful resource, update, or simple question to offer.
-4. Whether inactive subscribers will be automatically unsubscribed if they do not click.
+1. Who the inactive contacts are and how long they have been inactive.
+2. What they originally signed up for or bought.
+3. Any useful updates, content or options you can offer.
+4. Tone and sender name.
 
 ## Steps
-1. Write Email 1 as a warm, zero-guilt check-in sharing one useful update or asking a simple preference question.
-2. Write Email 2 (sent 5 to 7 days later to non-responders) as a clear, polite 'Should we stay in touch?' note with an easy one-click Stay or Unsubscribe choice.
-3. Keep both emails short (50 to 100 words each) so they respect the reader's time.
-4. Avoid guilt-trip subject lines ('Why did you leave us?') or fake urgency.
-5. Include a brief list-hygiene note explaining what to do with non-openers afterward.
+1. Define inactivity using your own data, such as no opens or clicks in six months, noting that privacy features can affect open tracking.
+2. Write a first email that reminds contacts what they signed up for and offers something useful.
+3. Give clear choices: stay subscribed, update preferences, or unsubscribe.
+4. Write a second email, sent about a week later, that calmly confirms what will happen if there is no response.
+5. Keep subject lines honest and friendly, without guilt or false urgency.
+6. Respect consent: only email contacts who opted in, and make unsubscribing easy.
+7. Suggest how to handle non-responders, such as stopping regular sends.
 
 ## Output format
-Return a Markdown pack with:
-- `### Email 1: Warm Check-In` (Subject + Body)
-- `### Email 2: Simple Stay-or-Go Note (5–7 Days Later)` (Subject + Body)
-- `### List Cleanup Note` (2 sentences)
-Target length: 180 to 320 words.
+Return a Markdown sequence with:
+- `### Audience and Timing` (2 sentences)
+- `### Email 1` (subject line options, body)
+- `### Email 2` (subject line options, body)
+- `### After the Sequence` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] Tone is respectful with zero guilt-tripping.
-- [ ] Unsubscribe or opt-out option is clear and frictionless.
-- [ ] Email 1 leads with genuine value or helpful clarity.
-- [ ] Both emails stay under 110 words.
+- [ ] Both emails offer clear choices, including unsubscribing.
+- [ ] Subject lines are honest and free of guilt.
+- [ ] The second email explains what happens next.
+- [ ] Consent and easy unsubscribe are respected.
 
 ## Avoid
-- Using passive-aggressive lines like 'We noticed you have been ignoring us'.
-- Tricking people into opening with 'Re:' or 'Urgent account notice'.
-- Keeping non-responders on the list after promising to remove them.
+- Shaming contacts for not engaging.
+- Emailing contacts who never opted in.
+- Hiding the unsubscribe link.
+- Using fake deadlines to force a response.
+- Missing details (re engagement email writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

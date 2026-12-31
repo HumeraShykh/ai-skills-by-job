@@ -1,41 +1,47 @@
 ---
 name: client-intake-questionnaire
-description: "Creates a focused, client-friendly onboarding questionnaire that gathers every essential detail, asset, and preference before project work begins. Use when welcoming a newly signed client so kickoff calls stay productive."
+description: "Creates a focused, client-friendly onboarding questionnaire that gathers goals, scope details, assets, preferences, contacts and approvals before project work begins, with question types and notes on what to ask later. Use when welcoming a newly signed client so kickoff conversations are productive and fewer details are missed."
 ---
 
 # Client Intake Questionnaire
 
 ## When to use
-- You signed a new client and want to collect logins, preferences, and background cleanly in one form.
-- Your kickoff calls waste 30 minutes collecting basic info that could have been filled out ahead of time.
-- Your current intake form is 40 questions long and clients procrastinate filling it out.
+- A new client has signed and you need key details before kickoff.
+- Kickoff calls spend too long collecting basic information.
+- Projects stall because assets, access or approvals were not collected early.
 
 ## Inputs to ask for
-1. Your service type (web design, bookkeeping, coaching, photography, or consulting).
-2. What you genuinely need before starting work (goals, files, brand assets, or access).
-3. Target completion time for the client (usually 5 to 10 minutes).
+1. Your service and typical project type.
+2. Information you need before starting work.
+3. Assets, access or approvals required.
+4. Preferred format, such as form or document.
 
 ## Steps
-1. Write a warm 2-sentence welcome header stating how long the form takes and how answers will be used.
-2. Organize 8 to 12 essential questions into 3 tidy sections (Basics & Contacts, Project Goals & Preferences, Assets & Logistics).
-3. Indicate the ideal field type for each question (Short text, Multiple choice, Checkbox, or File upload) so the user can build it fast in Google Forms or Typeform.
-4. Cut any question that is better discussed live on the kickoff call.
-5. Close with a clean 'What Happens Next' confirmation note.
+1. List what you must know to start work, and separate what can wait until kickoff.
+2. Group questions into sections: about the client, goals, project details, assets and access, preferences, contacts and approvals.
+3. Write clear questions with examples where helpful.
+4. Choose answer types: short text, long text, multiple choice or file upload.
+5. Mark required questions and keep the total manageable.
+6. Avoid asking for sensitive information that is not needed.
+7. Add a short introduction explaining why the questions are asked and how long it takes.
+8. Note which answers to review before kickoff.
 
 ## Output format
-Return a Markdown form blueprint with:
-- `### Form Intro Copy` (2 sentences)
-- `### Questions by Section` (numbered list of 8 to 12 questions with `[Field Type]` tags)
-- `### Submission Confirmation Message` (2 sentences)
-Target length: 200 to 340 words.
+Return a Markdown questionnaire with:
+- `### Introduction` (2 sentences)
+- `### Questions` table: `Section | Question | Answer Type | Required`
+- `### Review Before Kickoff` (bullets)
+Target length: 220 to 450 words.
 
 ## Quality checklist
-- [ ] Total questions stay focused (8 to 12) so clients finish in under 10 minutes.
-- [ ] Field types make the form effortless to recreate in Google Forms or Tally.
-- [ ] Every question collects information the service provider actually uses.
-- [ ] No sensitive passwords are requested via plain text form fields.
+- [ ] Questions cover what is needed to start work.
+- [ ] Questions are grouped and clearly worded.
+- [ ] Required questions are marked.
+- [ ] No unnecessary sensitive information is requested.
 
 ## Avoid
-- Asking 35 essay questions before a small project even starts.
-- Asking clients to paste raw banking or admin passwords into a web form.
-- Using internal agency jargon clients do not understand.
+- Asking too many questions before kickoff.
+- Using jargon clients may not understand.
+- Requesting passwords through a questionnaire.
+- Leaving asset and access needs until later.
+- Missing details (client intake questionnaire): list them; still draft from supplied facts; mark gaps [confirm ...].

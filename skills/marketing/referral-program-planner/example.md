@@ -1,28 +1,33 @@
 # Example: Referral Program Planner
 
 ## Example input
-Business: TidyPaws mobile dog grooming ($95 average appointment). Affordable reward: $20 off next grooming for both the referrer and the friend. Completed when: friend completes their first paid appointment. Tracking: friend mentions referrer's name on booking form.
+Business: home cleaning service with regular fortnightly clients. Customers sometimes recommend us to neighbours.
+Reward idea: £15 credit for the referrer and £15 off the first clean for the new customer. Tracking: new customers can mention a name when booking. Channels: WhatsApp and word of mouth.
 
 ## Example output
-### Offer Structure
-- **For the Friend:** $20 off their first mobile grooming appointment.
-- **For the Referrer:** $20 credit applied automatically to their next grooming visit once the friend completes their first paid appointment.
-- **Tracking:** Ask new clients to type the referrer's name in the 'Referred by' box on the booking form.
+### Programme Summary
+A simple two-sided referral offer thanks regular clients who recommend the cleaning service and gives new customers a reason to try it. Referrals are tracked by asking new customers who referred them when booking.
 
-### Simple Program Rules
-- Valid for new TidyPaws households within our normal mobile service area.
-- The $20 credit is issued after the referred friend completes and pays for their first visit.
-- Credits have no cash value and apply automatically on your next booking.
-- There is no limit on how many neighbors or friends you can refer.
+### Rewards and Rules
+- Referrer reward: £15 credit towards a future clean.
+- New customer reward: £15 off their first clean.
+- Who can refer: current clients.
+- What counts: a new customer who books and completes their first clean.
+- When rewards are given: after the new customer's first clean is completed.
+- Rewards are for referrals only, not for reviews.
 
-### Best Moment to Ask
-Send the referral invite in your follow-up text or email the morning after a happy grooming visit, right while their dog still looks and smells fresh.
+### Tracking Steps
+1. When a new customer books, ask "Did someone recommend us?" and note the name.
+2. Match the name to an existing client.
+3. After the first clean is completed, add £15 credit to the referrer's account.
+4. Confirm the new customer's £15 discount was applied to their first clean.
+5. Send the referrer a short thank-you message.
 
-### Invitation Email
-**Subject:** Give a neighbor $20 off dog grooming (and get $20 too)
+### Share Messages
+- "I've been using a local cleaning service I really like. If you book, mention my name and you'll get £15 off your first clean."
+- "If you're looking for help with cleaning, I can recommend the team I use. New customers get £15 off their first clean if they mention who referred them."
 
-Hi [Name],
-It was great seeing [Dog's Name] yesterday! If you have a friend or neighbor who would enjoy stress-free driveway grooming, share your name with them—they will get $20 off their first visit, and we will take $20 off your next appointment after they come in.
-
-### Forwardable Friend Note
-"Hey! If you ever want a mobile dog groomer who comes right to your driveway, we love TidyPaws. Mention my name when you book and they will take $20 off your first visit."
+### Review Plan
+- After three months, count referrals received and rewards given.
+- Ask clients whether the offer was clear.
+- Adjust the reward or message if clients find it confusing.

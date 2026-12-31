@@ -1,26 +1,30 @@
 # Example: LinkedIn Story Post Writer
 
 ## Example input
-Situation: I am a freelance copywriter. Last quarter I spent 4 hours writing a free sample for a prospect before confirming their budget; they loved it but their budget was 1/4 of my rate. Now I always share my starting price range on the first email before doing any custom work. Reader: other freelancers and consultants.
+Experience: I manage a small design team. Last quarter we kept missing internal deadlines because requests came through chat, email and meetings. We created one request form and a weekly planning meeting. Deadlines became easier to track. Lesson: make requests visible in one place.
+Audience: team leads. Tone: reflective.
 
 ## Example output
-### LinkedIn Post Draft
-Last quarter I spent four hours writing a custom sample for a prospect before asking about budget.
+### Post Draft
+Last quarter, my design team kept missing internal deadlines.
 
-They liked the draft, praised the tone, and then told me their budget was a quarter of my standard rate. That was not their fault—it was mine for skipping an awkward two-line question early on.
+The work itself was not the problem. The requests were. They came through chat messages, emails and quick conversations in meetings, so it was hard to see everything the team had committed to.
 
-Since then, I changed one simple step in my inquiry replies:
-- I share my starting price range in the very first email, right after confirming I can help.
-- I keep unpaid discovery calls to 15 minutes focused on scope and fit.
-- If a client wants a paid test piece before a larger project, we scope and invoice that small trial upfront.
+We made two changes. First, we created one request form for all internal design work. Second, we started a short weekly planning meeting to review new requests and agree priorities.
 
-Being clear about numbers early has not scared away good-fit clients—it actually made our first calls calmer because nobody is guessing.
+Since then, deadlines have been easier to track, because everyone can see the same list.
 
-Fellow freelancers: when in your process do you first bring up pricing?
+Three takeaways for team leads:
+1. Collect requests in one place, so the team can see every commitment.
+2. Review new requests on a regular schedule before agreeing priorities.
+3. When deadlines slip, look at how work enters the team before looking at how fast people work.
 
-### Alternative First Lines
-- Sharing my starting price in the first email saved me hours of mismatched discovery calls.
-- Four hours on a free sample taught me one simple freelance rule.
+How does your team collect and prioritise incoming requests?
 
-### Optional Hashtags
-`#Freelancing` `#ClientWork` `#SoloBusiness`
+### Alternative Opening Lines
+- Missed deadlines are not always about speed; sometimes they are about visibility.
+- We fixed a deadline problem by changing how requests reached our design team.
+
+### Notes
+- No numbers were provided, so the post describes the change without metrics.
+- Confirm the team is comfortable with the story being shared publicly.

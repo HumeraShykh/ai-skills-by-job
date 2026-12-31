@@ -1,28 +1,34 @@
 # Example: Case Study Story Writer
 
 ## Example input
-Client: Cedar Creek Coffee Roasters (specialty coffee shop and online roaster, 6 staff). Problem: wholesale cafes placed orders by text and email, causing packing mistakes and 5 hours of manual spreadsheet entry every week. What we did: built a simple password-protected wholesale order form on their existing Shopify store, standardized SKU names, and set automated packing-slip emails to the roastery printer. Timeline: 3 weeks. Outcome: manual order entry dropped from 5 hours to under 45 minutes a week, and packing errors dropped to zero in the first month. Quote: 'Monday mornings used to be chaos. Now orders print cleanly and we roast on time.' - Tariq, Head Roaster.
+Project: website redesign for a family-run garden centre. Permission: client happy to be named (Greenway Garden Centre).
+Challenge: old site not mobile friendly, workshop dates posted as images, phone bookings only.
+Work: new mobile-friendly site, workshop booking form, seasonal events page, staff trained to update events.
+Outcome: workshops can now be booked online; staff update events themselves; owner says phone calls about dates dropped (no numbers recorded).
+Quote: none yet.
 
 ## Example output
-### Headline
-How Cedar Creek Coffee Roasters Cut Weekly Wholesale Order Entry from 5 Hours to 45 Minutes
+### Title
+Greenway Garden Centre: A Mobile-Friendly Site with Online Workshop Booking
 
-### Project Snapshot
-- **Client:** Cedar Creek Coffee Roasters (6-person specialty roaster)
-- **Timeline:** 3 weeks
-- **Main Result:** Weekly order entry reduced from 5 hours to under 45 minutes; zero packing errors in month one
+### Summary
+Greenway Garden Centre replaced an outdated website with a mobile-friendly site where customers can book workshops online. Staff can now update seasonal events themselves instead of relying on outside help.
 
 ### The Challenge
-Cedar Creek supplies beans to local cafes, but every wholesale buyer ordered differently—some sent text messages, others emailed rough lists. Each Monday, staff spent roughly five hours copying orders into spreadsheets, which led to occasional wrong-grind packing mistakes.
+Greenway Garden Centre, a family-run business, had a website that was difficult to use on phones. Workshop dates were posted as images, which were hard to read on small screens and awkward to update. Customers who wanted to join a workshop had to call, so questions about dates and availability came in by phone.
 
-### What We Did
-1. **Standardized product SKUs:** Cleaned up bag sizes, roast names, and grind options so every item had one clear code.
-2. **Launched a private wholesale form:** Built a password-protected order page directly inside their existing Shopify store so cafes could reorder in two minutes.
-3. **Automated packing slips:** Connected confirmed orders to email clean packing slips straight to the roastery printer.
+### The Approach
+- Designed a mobile-friendly layout so customers could browse workshops and events easily on their phones.
+- Replaced workshop images with readable event pages that show dates and details as text.
+- Added a workshop booking form so customers can reserve a place online.
+- Built a seasonal events page that staff can edit without technical help.
+- Trained staff to update events and workshop listings themselves.
 
 ### The Outcome
-Within the first month of switching wholesale buyers to the new form, manual spreadsheet entry fell from five hours to under 45 minutes per week. The roastery also recorded zero packing errors across its first four weekly cycles.
+Customers can now book workshops online instead of calling. Staff update seasonal events and workshop dates themselves, which keeps listings current. The owner reports that phone calls asking about dates have dropped, although no figures were recorded.
 
-### Client Perspective
-> "Monday mornings used to be chaos. Now orders print cleanly and we roast on time."
-> — Tariq, Head Roaster, Cedar Creek Coffee Roasters
+### Client Quote
+[Add an approved client quote here.]
+
+### Next Step
+If your business needs a website that is easy to use on phones and simple to update, get in touch to talk about your project.

@@ -1,41 +1,45 @@
 ---
 name: abandoned-cart-email-series
-description: "Writes a respectful 2-email abandoned-cart reminder sequence that helps shoppers pick up where they left off without fake scarcity or pushy guilt trips. Use when setting up automated cart recovery flows in Shopify, WooCommerce, or Klaviyo."
+description: "Writes a respectful two or three email abandoned cart reminder series that helps shoppers return to their cart, answers common hesitations and avoids fake scarcity, guilt or pressure. Use when setting up automated cart recovery emails in an online store platform or email tool."
 ---
 
 # Abandoned Cart Email Series
 
 ## When to use
-- Shoppers add items to cart and get distracted, and you want a helpful automated reminder.
-- Your current cart emails sound pushy with fake countdown timers ('ACT NOW OR LOSE IT!').
-- You want clean, trust-building copy that answers common checkout doubts like shipping or returns.
+- Shoppers add items to their cart but leave without buying.
+- A store has no cart reminder emails or uses pushy ones.
+- You want reminders that answer common questions about shipping, returns or sizing.
 
 ## Inputs to ask for
-1. Store name and what you sell.
-2. Key checkout reassurances (shipping speed/cost, return policy, or customer support email).
-3. Whether Email 2 includes a modest honest incentive (such as free shipping or 10% off—optional; no fake offers).
+1. Store type and products.
+2. Common reasons shoppers hesitate, if known.
+3. Shipping, returns and support details.
+4. Timing preferences and any genuine offer.
 
 ## Steps
-1. Write Email 1 (sent 2 to 4 hours after abandonment): light, helpful reminder noting their cart is saved, with a single clear button back to cart and a quick offer to answer questions.
-2. Write Email 2 (sent 24 to 36 hours later): calmly address top checkout hesitations (shipping, returns, sizing/fit) and include the user's optional real incentive if provided.
-3. Keep both emails short (60 to 100 words), clean, and mobile-friendly.
-4. Provide 2 honest subject line options per email.
-5. Explicitly exclude fake scarcity ('Only 1 left!' when stock is plentiful) or guilt phrasing ('Your cart is crying!').
+1. Plan two or three emails with timing, such as a few hours, one day and three days after abandonment.
+2. Write the first email as a helpful reminder with a link back to the cart.
+3. Use the second email to answer common hesitations, such as shipping costs, delivery times or returns.
+4. Use the third email, if included, as a final polite reminder, including a genuine offer only if one exists.
+5. Keep subject lines clear and honest.
+6. Include support contact for questions.
+7. Avoid fake countdown timers or invented scarcity.
 
 ## Output format
-Return a Markdown email sequence with:
-- `### Email 1: Helpful Reminder (2–4 Hours Later)` (2 subject options + body + CTA button)
-- `### Email 2: Reassurance & Final Nudge (24–36 Hours Later)` (2 subject options + body + CTA button)
-- `### Automation Guardrail` (1 to 2 sentences)
-Target length: 200 to 340 words.
+Return a Markdown series with:
+- `### Series Overview` table: `Email | Timing | Purpose | Subject Line`
+- `### Email Drafts` (each with subject line, preview text and body)
+Target length: 250 to 480 words.
 
 ## Quality checklist
-- [ ] Both emails stay respectful, helpful, and under 100 words.
-- [ ] Only real policies or discounts supplied by the user appear.
-- [ ] Clear link to return to cart and easy way to ask a support question are included.
-- [ ] Zero fake urgency or manipulative guilt appears.
+- [ ] Each email has a clear purpose.
+- [ ] Subject lines are honest.
+- [ ] Hesitations are answered with real store policies.
+- [ ] No fake scarcity or pressure is used.
 
 ## Avoid
-- Sending 5 cart emails in 48 hours.
-- Claiming stock is 'almost gone' if your automation does not check real inventory.
-- Training every shopper to abandon carts just to get a steep discount.
+- Using fake urgency or countdown timers.
+- Offering discounts that do not exist.
+- Sending too many reminders.
+- Guilt-tripping shoppers.
+- Missing details (abandoned cart email series): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

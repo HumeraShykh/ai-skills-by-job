@@ -1,30 +1,43 @@
 # Example: Research Brief Scoper
 
 ## Example input
-Decision: Should our local coworking space add quiet phone booths or expand the open lounge seating with our $8,000 Q3 budget? Participants: our 95 current monthly members. Time: 2 weeks, run by 1 community manager with $0 research budget.
+Organisation: local library. Decision: whether to extend opening hours on weekday evenings.
+Known: evening visits are requested in feedback forms, but no data on who would come.
+Resources: 4 weeks, one staff member part-time. Access: library visitors, email list of members.
 
 ## Example output
 ### Decision to Inform
-Determine how to allocate $8,000 in Q3 workspace upgrades—specifically whether members get more daily value from adding quiet phone booths or expanding open lounge seating.
+Decide whether to extend library opening hours on weekday evenings.
 
-### Core Research Questions
-1. How often do members struggle to find a quiet spot for video or phone calls during peak hours?
-2. How often do members want casual lounge seating and find it full?
-3. Which upgrade would most improve members' weekly satisfaction and renewal likelihood?
-4. Are there low-cost layout tweaks (like booking rules) that solve part of the friction?
+### Research Questions
+1. Who would use the library on weekday evenings, and for what purposes?
+2. Which weekday evenings would be most useful?
+3. What currently prevents people from visiting during existing hours?
+4. What concerns do staff have about evening opening?
 
-### Scope Boundaries
-- **In Scope:** Current monthly members' weekday workspace habits, peak-hour crowding observations, and preference between booths vs. lounge seating.
-- **Out of Scope:** Pricing changes, new memberships, kitchen/coffee upgrades, or structural wall remodeling.
+### Scope
+- In scope: current members, visitors and nearby residents; weekday evenings.
+- Out of scope: weekend hours, new services unrelated to opening times, other library branches.
 
-### Method & Timeline
+### Method and Participants
+- Short survey sent to the member email list and offered in the library, to measure interest and preferred evenings.
+- Six to eight short interviews with visitors and staff to understand reasons and concerns.
+- Review of existing feedback forms.
 
-| Phase | Activity | Timing |
+### Timeline
+
+| Stage | Timing | Output |
 | :--- | :--- | :--- |
-| Week 1 (Mon–Fri) | Run a 4-question member poll (email + QR at front desk) and log booth/lounge occupancy at 10 AM and 2 PM daily. | Days 1–5 |
-| Week 2 (Mon–Wed) | Hold 6 informal 10-minute chats with a mix of frequent callers and lounge regulars. | Days 6–8 |
-| Week 2 (Thu–Fri) | Synthesize poll counts, occupancy logs, and quotes into a 1-page recommendation memo. | Days 9–10 |
+| Preparation | Week 1 | Survey questions and interview guide |
+| Collection | Weeks 2 and 3 | Survey responses and interviews |
+| Analysis | Week 3 | Summary of patterns |
+| Reporting | Week 4 | Short report with recommendation |
 
-### Deliverable & Risks
-- **Deliverable:** 1-page decision memo with vote breakdown, peak-hour occupancy counts, and recommended $8,000 split.
-- **Bias to Watch:** Vocal heavy callers may reply faster to polls; pairing poll results with actual 10 AM / 2 PM headcounts keeps the recommendation balanced.
+### Deliverables
+- A short report summarising interest, preferred evenings, barriers and staff concerns.
+- A recommendation for decision-makers.
+
+### Risks and Open Decisions
+- Survey respondents may be mostly existing visitors; consider reaching nearby residents.
+- Decide whether to include non-members.
+- Staff availability for interviews needs confirming.

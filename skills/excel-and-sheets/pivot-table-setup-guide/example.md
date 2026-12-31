@@ -1,27 +1,35 @@
 # Example: Pivot Table Setup Guide
 
 ## Example input
-App: Excel. Table headers: Order_ID, Order_Date, Channel, Category, Status, Units, Revenue. Question: show total Revenue and order count by Category for each month, excluding Status = 'Refunded'.
+App: Excel. Table "Orders" with columns: Order ID, Order date, Channel (Online, Market stall, Wholesale), Product category, Quantity, Order value, Refunded (Yes/No). About 1,200 rows for 2026.
+Question: How much revenue did each channel bring in each month, excluding refunded orders?
 
 ## Example output
-### Before You Insert the Pivot Table
-- Confirm your table has no blank header cells, merged cells, or manual total rows at the bottom.
-- Click any cell inside your data, press `Ctrl+T` (or `Cmd+T` on Mac) to format it as an Excel Table, then choose **Insert > PivotTable** on a new worksheet.
+### Question Answered
+Show monthly revenue for each sales channel in 2026, excluding refunded orders.
 
-### Exact Field Placement
+### Data Preparation
+- Confirm there is one header row and no blank rows inside the table.
+- Check that Order date contains real dates, not text.
+- Convert the range to an Excel table (Ctrl+T) so the pivot includes new rows after a refresh.
 
-| Pivot Area | Field Name | Setting / Aggregation |
+### Pivot Setup
+
+| Area | Field | Setting |
 | :--- | :--- | :--- |
-| Rows | `Category` | Default grouping |
-| Columns | `Order_Date` | Right-click any date in the pivot > **Group** > select **Months** (and **Years** if spanning multiple years) |
-| Values | `Revenue` | Summarize by **Sum**; format as Currency (`$#,##0`) |
-| Values | `Order_ID` | Summarize by **Count** (shows number of orders); rename header to `Order Count` |
-| Filters | `Status` | Click filter dropdown > uncheck **Refunded** |
+| Rows | Order date | Group by Months |
+| Columns | Channel | Show Online, Market stall, Wholesale |
+| Values | Order value | Sum, formatted as currency |
+| Filters | Refunded | Set to No |
 
-### Sorting & Formatting
-1. Click any cell in the **Grand Total** column for Revenue, then choose **Data > Sort Largest to Smallest** so top categories appear at the top.
-2. Go to **Design > Report Layout > Show in Tabular Form** for cleaner column labels.
-3. Right-click inside the pivot > **PivotTable Options** > set *For empty cells show:* `0`.
+### Build Steps
+1. Click inside the Orders table and choose Insert > PivotTable, then place it on a new worksheet.
+2. Drag Order date to Rows, Channel to Columns, Order value to Values and Refunded to Filters.
+3. Check that Values shows Sum of Order value; if it shows Count, change the field setting to Sum.
+4. Right-click a date in the pivot and choose Group, then select Months (and Years if the data spans more than one year).
+5. In the Refunded filter, select No.
+6. Apply currency formatting to the values.
 
-### Sanity Check
-Filter your raw table to exclude `Refunded` and check the sum of `Revenue` in the Excel status bar—it should match your Pivot Table's Grand Total to the cent.
+### Check the Result
+- Compare the pivot grand total with ``=SUMIFS(Orders[Order value], Orders[Refunded], "No")`` on the source table; they should match.
+- Refresh the pivot after adding new orders.

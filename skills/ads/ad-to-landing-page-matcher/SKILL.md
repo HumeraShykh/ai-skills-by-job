@@ -1,41 +1,47 @@
 ---
 name: ad-to-landing-page-matcher
-description: "Audits message consistency between a paid ad and its destination landing page to spot mismatches in promises, pricing, headlines, or calls to action. Use when checking ad alignment before spending ad budget to prevent wasted clicks and bounce-offs."
+description: "Audits how well a paid ad and its landing page match in promise, offer, wording, audience, visuals and call to action, and recommends specific fixes to either side. Use when checking message consistency before launching ads or when visitors click ads but leave the landing page quickly."
 ---
 
 # Ad-to-Landing-Page Matcher
 
 ## When to use
-- Your ad gets clicks, but visitors bounce within seconds of hitting your landing page.
-- You updated an ad offer or headline and forgot to check whether the landing page matches.
-- You want a fast pre-launch QA check before turning on ad spend.
+- An ad campaign gets clicks but few conversions.
+- A new ad or landing page is ready and you want to check they match.
+- Ads and landing pages were created by different people or at different times.
 
 ## Inputs to ask for
-1. The exact ad copy (headline, primary text/description, and CTA button).
-2. The landing page's above-the-fold text (headline, subheadline, button text, and key offer details).
-3. What action counts as a conversion on the page.
+1. The ad text and creative description.
+2. The landing page content or link description.
+3. The campaign goal and audience.
+4. Any performance notes.
 
 ## Steps
-1. Compare the ad and landing page across 5 alignment checks: Core Promise, Specific Offer/Price, Audience Framing, CTA Continuity, and Next-Step Clarity.
-2. Score each dimension as Aligned, Partial Mismatch, or Clear Mismatch.
-3. Pinpoint any 'message drop' where the ad promises something (like a free quote, specific product, or discount) that is missing or buried on the landing page.
-4. Provide exact, copy-paste replacement lines for either the landing page hero or the ad copy to close every gap.
-5. List 1 quick friction check (load speed, popup blocking, or form length) to verify before launching.
+1. Identify the ad's main promise, offer and call to action.
+2. Check whether the landing page headline repeats or clearly continues the ad's promise.
+3. Compare offer details: price, discount, dates and conditions.
+4. Check audience fit: does the page speak to the same people as the ad?
+5. Compare visuals and tone.
+6. Check that the call to action on the page matches the ad's action.
+7. Look for distractions, such as extra navigation or competing offers.
+8. Recommend fixes, noting whether to change the ad or the page.
 
 ## Output format
 Return a Markdown audit with:
-- `### Alignment Scoreboard` table with columns: `Check | Ad Says | Landing Page Says | Status`
-- `### Recommended Copy Fixes` (numbered list of exact before/after edits)
-- `### Pre-Launch Check` (2 short bullets)
-Target length: 200 to 360 words.
+- `### Match Summary` (2 sentences)
+- `### Match Check` table: `Element | Ad | Landing Page | Match | Fix`
+- `### Priority Fixes` (numbered)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Every mismatch cites exact wording from both the ad and landing page.
-- [ ] Suggested fixes are concrete and ready to paste.
-- [ ] No new offers or unverified claims are introduced.
-- [ ] Audit stays focused on clarity and trust.
+- [ ] The ad promise is compared with the landing page headline.
+- [ ] Offer details are checked for consistency.
+- [ ] Each fix says whether to change the ad or page.
+- [ ] Fixes are prioritised.
 
 ## Avoid
-- Recommending a complete website rebuild when a 2-line hero edit fixes the mismatch.
-- Ignoring price or free-shipping discrepancies between the ad and page.
-- Giving vague advice like 'improve conversion rate'.
+- Judging design quality without checking message match.
+- Recommending changes that make claims not supported by the offer.
+- Ignoring differences in price or conditions.
+- Promising conversion improvements.
+- Missing details (ad to landing page matcher): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

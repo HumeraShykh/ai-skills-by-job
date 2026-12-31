@@ -1,44 +1,45 @@
 ---
 name: sales-call-recap-writer
-description: "Turns rough sales call notes into a crisp, client-ready recap email confirming buyer goals, agreed priorities, open questions, and exact next actions with dates. Use when sending a follow-up within two hours of a sales call to keep momentum high."
+description: "Turns rough sales or client call notes into a clear recap email confirming goals, priorities, decisions, open questions and next actions with owners and dates, marking anything unclear for confirmation. Use when sending a follow-up soon after a sales or consultation call to keep a shared understanding."
 ---
 
 # Sales Call Recap Writer
 
 ## When to use
-- You just wrapped a productive discovery or demo call and want to send a thoughtful recap fast.
-- You want to make sure your prospect can easily forward your summary to a co-founder or boss.
-- You want agreed next steps and dates written down cleanly so the deal does not stall.
+- A sales or consultation call has ended and the client should receive a recap.
+- Call notes are rough and need organising into clear next steps.
+- You want both sides to confirm the same understanding.
 
 ## Inputs to ask for
-1. Prospect's name, company, and attendees.
-2. Rough notes from the call (their goals, main pain points, questions raised, and timeline).
-3. Agreed next steps with exact owners and dates.
+1. Call notes or transcript.
+2. Attendees and date.
+3. Agreed next steps and dates.
+4. Tone and sender details.
 
 ## Steps
-1. Write a concise, searchable subject line naming the company and topic.
-2. Thank the prospect briefly in one natural sentence (skip over-the-top flattery).
-3. Summarize their 2 to 3 stated goals/priorities in clean bullets using their own terminology.
-4. Answer or list any open questions raised on the call honestly.
-5. Close with an unmistakable Next Steps block listing Owner and Date for every action.
-6. Keep total email length under 180 words so busy stakeholders can skim it in 30 seconds.
+1. Identify the client's goals and priorities from the notes.
+2. Separate agreed decisions from ideas discussed.
+3. List next actions with owners and dates; mark missing details as to be confirmed.
+4. List open questions.
+5. Write a friendly recap email with clear sections.
+6. Invite the client to correct anything that does not match their understanding.
+7. Keep the email concise.
 
 ## Output format
-Return a Markdown email with:
-- `**Subject:**`
-- Greeting + 1-line opener
-- `**What We Heard (Your Priorities)**` (2 to 3 bullets)
-- `**Agreed Next Steps**` (bulleted list with Owner + Date)
-- Friendly sign-off
-Target length: 160 to 260 words.
+Return a Markdown recap with:
+- `### Recap Email` (subject line and body with sections for goals, decisions, next steps and open questions)
+- `### Items to Confirm` (bullets, or "None")
+Target length: 180 to 400 words.
 
 ## Quality checklist
-- [ ] Summary reflects the prospect's actual words rather than generic sales language.
-- [ ] Every next step has a clear owner and specific date.
-- [ ] Email is easy for the prospect to forward to an internal decision-maker.
-- [ ] Length stays tight and skimmable.
+- [ ] Goals and decisions reflect the notes.
+- [ ] Next steps have owners and dates or are marked to confirm.
+- [ ] Open questions are listed.
+- [ ] The client is invited to correct the recap.
 
 ## Avoid
-- Repasting your entire product brochure inside a recap email.
-- Ending with vague lines like 'Let's touch base soon!'.
-- Adding commitments or discounts never agreed on during the call.
+- Adding commitments not made on the call.
+- Leaving next steps without owners.
+- Writing long summaries of every topic.
+- Guessing dates.
+- Missing details (sales call recap writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

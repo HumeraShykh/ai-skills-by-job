@@ -1,30 +1,35 @@
 # Example: Follow-Up Email Drafter
 
 ## Example input
-Context: Sent a $3,500 website redesign proposal 6 days ago to Marco at Peak Physiotherapy after a positive discovery call. His goal was launching the refreshed site before his September back-to-school clinic campaign. Helpful detail: happy to split the project into Phase 1 (homepage + booking flow) if he wants a lighter starting scope.
+Context: I sent a website design proposal to a local bakery 8 days ago after a call.
+No reply.
+Proposal included two package options.
+I could offer a short call to compare the options.
 
 ## Example output
-### Option A: Helpful Nudge (Day 6)
-**Subject:** Re: Peak Physiotherapy website proposal
+### Follow-Up Email
+Subject: Website proposal for your bakery
 
-Hi Marco,
+Hi [Name],
 
-Wanted to check in on the website redesign proposal I sent over last week. If you have any questions on the timeline to stay comfortably ahead of your September clinic campaign—or if you would prefer starting with a lighter Phase 1 focused just on the homepage and booking flow—I am happy to adjust the scope.
+I hope your week is going well. I wanted to follow up on the website design proposal I sent last week, which included two package options.
 
-No rush at all; let me know what feels most helpful on your end.
+If it would help, I am happy to have a short call to compare the options and answer any questions. You are also welcome to reply with any changes you would like.
 
-Best,  
-[Your Name]
+Best regards,
+[Your name]
 
-### Option B: Polite Loop-Close (Day 14)
-**Subject:** Re: Peak Physiotherapy website proposal
+### Final Check-In
+Subject: Closing the loop on the website proposal
 
-Hi Marco,
+Hi [Name],
 
-I know clinic weeks fill up fast, so I will assume website timing shifted for now and pause my follow-ups. If you want to pick this back up later this summer—or just want a quick second look at your booking page—just reply anytime.
+I wanted to check in one last time about the website design proposal. If now is not the right time, that is completely fine. If you would like to revisit it later, just reply to this email.
 
-Wishing you a smooth month ahead,  
-[Your Name]
+Best regards,
+[Your name]
 
-### Timing Note
-Reply directly inside the existing proposal email thread so Marco does not have to search his inbox for your earlier attachment. Wait at least 5 to 7 business days between Option A and Option B.
+### Timing Notes
+- Waiting 8 days is reasonable for a first follow-up after a proposal.
+- If there is no reply, send the final check-in about a week later.
+- Stop following up after the final check-in unless they reply.

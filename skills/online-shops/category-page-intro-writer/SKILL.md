@@ -1,41 +1,46 @@
 ---
 name: category-page-intro-writer
-description: "Drafts concise, helpful intro copy and optional below-the-grid buying guidance for ecommerce collection and category pages. Use when launching a new store collection so shoppers quickly understand the range without pushing products below the fold."
+description: "Writes concise, helpful intro copy and optional buying guidance for online store category and collection pages, explaining the range, helping shoppers choose and keeping products visible. Use when launching or improving a collection page so shoppers quickly understand what is available."
 ---
 
 # Category Page Intro Writer
 
 ## When to use
-- Your collection pages have zero explanation, leaving shoppers unsure how products differ.
-- Someone stuffed a 400-word SEO essay at the top of a collection page, hiding the actual products.
-- You want a crisp 2-sentence header intro plus an optional helpful footer note below the product grid.
+- A new collection or category page needs a short introduction.
+- Category pages have no copy or long text that pushes products down.
+- Shoppers need help choosing between similar products in a category.
 
 ## Inputs to ask for
-1. Collection/category name and the types of products inside it.
-2. Who shops this category and the main choice shoppers face (size, material, weight, or use case).
-3. Key store details (price range, materials, or shipping/filter highlights).
+1. Category name and products included.
+2. Who buys from this category and what they look for.
+3. Key differences between products.
+4. Tone and length preferences.
 
 ## Steps
-1. Write a tight Top Intro strictly between 25 and 45 words (2 sentences max) so products remain visible above the fold on mobile.
-2. State clearly what is in the collection and how to narrow choices (by size, style, or use).
-3. Draft an optional Bottom Buying Guide (80 to 130 words) placed BELOW the product grid answering 2 common shopper selection questions.
-4. Suggest 3 to 4 clean sidebar/top filter labels that match how real customers narrow this category.
-5. Keep tone helpful and straightforward with natural phrasing—no robotic keyword stuffing.
+1. Identify what shoppers want to know when they land on the category.
+2. Write a short intro of two to four sentences describing the range, leading with the practical benefit to shoppers and grounding it in supplied facts.
+3. Mention key differences, such as materials, sizes or uses.
+4. Add optional buying guidance below the product grid if helpful.
+5. Use natural keywords without stuffing.
+6. Keep the intro short so products remain visible.
+7. Avoid unsupported claims.
 
 ## Output format
-Return a Markdown copy kit with:
-- `### Top Collection Intro (Above the Grid — 25–45 Words)`
-- `### Optional Buying Guide (Below the Grid — 80–130 Words)`
-- `### Suggested Shopper Filters` (3 to 4 bullets)
-Target length: 180 to 300 words.
+Return a Markdown copy set with:
+- `### Category Intro`
+- `### Buying Guidance` (optional, below the grid)
+- `### Notes` (bullets)
+Target length: 150 to 380 words.
 
 ## Quality checklist
-- [ ] Top intro stays under 45 words so products stay prominent on mobile.
-- [ ] Bottom guide gives genuinely useful selection advice rather than filler.
-- [ ] Language uses natural shopper terms without awkward keyword repetition.
-- [ ] Filters match how buyers compare products in this category.
+- [ ] The intro describes the range clearly.
+- [ ] The intro is short enough to keep products visible.
+- [ ] Buying guidance helps shoppers choose.
+- [ ] Keywords are used naturally.
 
 ## Avoid
-- Placing a 300-word block of text above the product thumbnails.
-- Repeating the category name six times in three sentences.
-- Inventing product attributes or warranties not supplied by the user.
+- Writing long introductions above the product grid.
+- Stuffing keywords.
+- Making unsupported claims.
+- Repeating product descriptions.
+- Missing details (category page intro writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

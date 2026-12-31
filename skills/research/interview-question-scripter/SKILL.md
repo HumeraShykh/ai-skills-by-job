@@ -1,44 +1,48 @@
 ---
 name: interview-question-scripter
-description: "Writes neutral, open-ended user or customer interview scripts without leading questions so participants share honest experiences. Use when preparing discovery interviews for a product, service, or academic research project."
+description: "Writes a neutral, open-ended interview script for user, customer or research interviews, with warm-up, core and closing questions, follow-up probes and notes on questions to avoid. Use when preparing discovery interviews for a product, service, community project or study and you want honest experiences rather than opinions shaped by the questions."
 ---
 
 # Interview Question Scripter
 
 ## When to use
-- You are about to interview customers or users and want honest stories instead of polite yeses.
-- Your draft questions accidentally nudge people ('Wouldn't you love a feature that...?').
-- You need a timed 20-to-30-minute guide with warm-up, core questions, and wrap-up.
+- You are planning interviews to understand people's experiences or needs.
+- Earlier interviews produced polite but unhelpful answers.
+- A team needs a shared script so interviews are consistent.
 
 ## Inputs to ask for
-1. What you want to learn from the interviews (research goal).
-2. Who you are interviewing (role, experience level, or customer type).
-3. Interview length (for example, 20 or 30 minutes).
-4. Any draft questions you already wrote (optional).
+1. The research goal and decisions the interviews should inform.
+2. Who will be interviewed and how long the interview lasts.
+3. Topics that must be covered.
+4. Any sensitive topics or consent requirements.
 
 ## Steps
-1. Translate the research goal into 3 core learning objectives.
-2. Write a calm 2-line opening script that explains how notes will be used and assures participants there are no wrong answers.
-3. Draft 6 to 8 open-ended questions focused on recent past behavior ('Walk me through the last time...') rather than hypothetical futures ('Would you buy...?').
-4. Add 1 or 2 short neutral follow-up probes under each core question ('What happened next?', 'How did you work around that?').
-5. Include a closing question inviting anything the participant expected to discuss that was not asked.
-6. Check every question to eliminate leading adjectives or yes/no traps.
+1. Turn the research goal into three to five learning questions.
+2. Start with an easy warm-up question about the participant's context.
+3. Write core questions about past behaviour and specific experiences, such as asking about the last time something happened.
+4. Avoid leading questions, yes or no questions, and questions about hypothetical future behaviour where past behaviour is more reliable.
+5. Add follow-up probes such as asking for an example or what happened next.
+6. Keep the number of questions realistic for the time, allowing about three to five minutes per core question.
+7. Include consent wording and a closing question inviting anything else.
+8. Flag sensitive topics and suggest neutral wording.
 
 ## Output format
-Return a Markdown interview guide with:
-- `### Learning Objectives` (3 bullets)
-- `### Opening Script` (3 lines)
-- `### Core Questions & Probes` (numbered list of 6 to 8 questions with indented probes and minute marks)
-- `### Closing Prompt` (1 question)
-Target length: 220 to 380 words.
+Return a Markdown script with:
+- `### Learning Questions` (3 to 5 bullets)
+- `### Introduction and Consent` (short script)
+- `### Interview Questions` (numbered, grouped into Warm-up, Core and Closing, with probes)
+- `### Questions to Avoid` table: `Avoid | Why | Better Version`
+Target length: 250 to 450 words.
 
 ## Quality checklist
-- [ ] Questions focus on concrete past experiences rather than hypothetical opinions.
-- [ ] No leading or double-barreled questions appear.
-- [ ] Total pacing fits comfortably inside the requested session length.
-- [ ] Opening script sets clear, respectful consent expectations.
+- [ ] Questions focus on past experiences and behaviour.
+- [ ] Questions are open and neutral.
+- [ ] The number of questions fits the interview length.
+- [ ] Consent and a closing question are included.
 
 ## Avoid
-- Pitching your idea or defending your product during the interview.
-- Asking 'Would you use this?' or 'How much would you pay?' before understanding current habits.
-- Packing two separate questions into one sentence.
+- Asking participants to predict what they would do.
+- Asking leading questions that suggest an answer.
+- Pitching the product during discovery interviews.
+- Collecting sensitive personal details that are not needed.
+- Missing details (interview question scripter): list them; still draft from supplied facts; mark gaps [confirm ...].

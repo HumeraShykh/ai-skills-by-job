@@ -1,32 +1,44 @@
 # Example: Re-Engagement Email Writer
 
 ## Example input
-Recipients: newsletter subscribers for ClearDesk Productivity who have not opened an email in 4 months. Useful resource to offer: our updated 1-page Weekly Planning Sheet (free PDF). Yes, we will remove anyone who does not click 'Keep me subscribed' after Email 2.
+Sender: Willow Yoga Studio newsletter. Audience: subscribers who have not opened or clicked in 6 months. They signed up for class schedules and workshop news.
+Offer: option to receive only monthly updates. Tone: calm and friendly.
 
 ## Example output
-### Email 1: Warm Check-In
-**Subject:** Still interested in weekly planning tips?
+### Audience and Timing
+These emails go to newsletter subscribers with no opens or clicks in six months, keeping in mind that privacy settings can hide some opens. Send the second email about one week after the first.
 
-Hi [Name],
+### Email 1
+Subject line options:
+- Still interested in Willow Yoga news?
+- Do you want to keep hearing from us?
 
-I noticed you have not opened our recent ClearDesk notes, and inboxes get crowded fast. Before I tidy up the list next week, I wanted to share our updated **1-Page Weekly Planning Sheet** (free PDF, no login required): [Download the Planning Sheet].
+Hi there,
 
-If you would like to keep getting one short productivity note every Tuesday, click the link above or reply 'Stay'. If not, no worries at all.
+You signed up for the Willow Yoga Studio newsletter to hear about class schedules and workshops. We have not seen you open our emails for a while, so we wanted to check in.
 
-Best,  
-ClearDesk Productivity
+If you would like to keep receiving updates, you do not need to do anything. You can also choose to receive only a monthly update.
 
-### Email 2: Simple Stay-or-Go Note (6 Days Later)
-**Subject:** Quick check before I take you off the list
+[Keep me subscribed] [Send monthly updates only] [Unsubscribe]
 
-Hi [Name],
+Warm wishes,
+Willow Yoga Studio
 
-Just a quick final check—we remove quiet addresses to keep our newsletter helpful and clutter-free. If you want to stay subscribed to ClearDesk Productivity, click here: [Yes, Keep Me Subscribed].
+### Email 2
+Subject line options:
+- A quick last check-in
+- Should we keep sending you updates?
 
-If you do nothing, I will automatically remove your address on Friday. You are always welcome back anytime.
+Hi there,
 
-Take care,  
-ClearDesk Productivity
+We sent a note last week to check whether you still want our class schedules and workshop news. If we do not hear from you, we will stop sending regular newsletters to this address.
 
-### List Cleanup Note
-Send Email 2 only to subscribers who did not open or click Email 1. Wait 48 hours after Email 2, then unsubscribe anyone who still did not click to keep your deliverability healthy.
+[Keep me subscribed] [Unsubscribe]
+
+Thank you for being part of our community,
+Willow Yoga Studio
+
+### After the Sequence
+- Move contacts who chose monthly updates to that list.
+- Stop regular sends to contacts who did not respond, unless they engage later.
+- Keep unsubscribe requests processed promptly.

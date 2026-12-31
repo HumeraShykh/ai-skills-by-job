@@ -1,42 +1,48 @@
 ---
 name: invoice-reminder-sequence
-description: "Writes three courteous, clear payment reminder emails for upcoming (pre-due), due-today, and overdue client invoices without damaging client relationships. Use when setting up calm, professional billing follow-ups."
+description: "Writes courteous payment reminder emails for upcoming, due and overdue client invoices, with clear invoice details, payment instructions and escalating firmness while keeping the relationship respectful. Use when setting up professional billing follow-ups or chasing late payments calmly."
 ---
 
 # Invoice Reminder Sequence
 
 ## When to use
-- A client missed an invoice due date and you feel awkward asking for payment.
-- You want reusable, polite reminder templates for your accounting tool or email drafts.
-- You want reminders to stay firm and clear while assuming good faith first.
+- Client invoices are due soon or overdue and need reminders.
+- Payment reminders are inconsistent or sound awkward.
+- You want a standard sequence that stays polite.
 
 ## Inputs to ask for
-1. Your business name and typical invoice payment terms (for example, Net 15 or Net 30).
-2. Accepted payment methods (bank transfer, card link, or check).
-3. Whether late fees or work pauses apply after a certain number of days overdue (optional).
+1. Invoice number, amount, due date and client name.
+2. Payment methods and instructions.
+3. Reminder timing preferences.
+4. Any late payment terms agreed.
 
 ## Steps
-1. Write Email 1 (3 days before due date): brief, friendly heads-up with invoice number, amount, due date, and payment link.
-2. Write Email 2 (3 to 5 days overdue): polite assumption that it slipped past a busy week, re-attaching the invoice clearly.
-3. Write Email 3 (14+ days overdue): calm, firmer check-in requesting a specific payment date and noting any standard work-pause policy if the user specified one.
-4. Keep every email short, factual, and easy for an accounts-payable team to forward.
-5. Never include legal threats or legal advice—keep it purely administrative and courteous.
+1. Confirm invoice details before writing.
+2. Write a friendly reminder before the due date.
+3. Write a polite reminder on or just after the due date.
+4. Write a firmer but respectful overdue reminder, asking for a payment date.
+5. Include invoice number, amount, due date and payment instructions in each email.
+6. Offer help if there is a problem with the invoice.
+7. Mention late fees only if agreed in the contract.
+8. Suggest when to escalate, such as a phone call.
 
 ## Output format
-Return a Markdown template pack with:
-- `### Email 1: Friendly Pre-Due Heads-Up (3 Days Before)`
-- `### Email 2: Polite Overdue Check-In (3–5 Days Past Due)`
-- `### Email 3: Firm Follow-Up (14 Days Past Due)`
-- `### Practical Billing Tip` (1 to 2 sentences)
-Target length: 200 to 340 words.
+Return a Markdown sequence with:
+- `### Reminder 1: Before Due Date`
+- `### Reminder 2: Due Date`
+- `### Reminder 3: Overdue`
+- `### Timing and Escalation` (bullets)
+Target length: 220 to 450 words.
 
 ## Quality checklist
-- [ ] Every email includes clear placeholders for Invoice #, Amount, Due Date, and Payment Link.
-- [ ] Tone progresses naturally from light reminder to calm, clear firmness.
-- [ ] No emotional guilt or aggressive threats appear.
-- [ ] Payment instructions are effortless to find in every message.
+- [ ] Each reminder includes invoice details and payment instructions.
+- [ ] Tone becomes firmer gradually while staying respectful.
+- [ ] Late fees are mentioned only if agreed.
+- [ ] Escalation steps are suggested.
 
 ## Avoid
-- Apologizing for asking to be paid for completed work.
-- Writing angry or sarcastic overdue emails.
-- Forgetting to re-attach the PDF or include the direct payment link.
+- Using threatening or shaming language.
+- Adding late fees not agreed with the client.
+- Sending reminders with incorrect invoice details.
+- Giving legal advice about debt collection.
+- Missing details (invoice reminder sequence): list them; still draft from supplied facts; mark gaps [confirm ...].

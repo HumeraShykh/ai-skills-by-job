@@ -1,42 +1,46 @@
 ---
 name: linkedin-headline-and-about
-description: "Writes a clear, searchable LinkedIn headline (max 220 chars) and natural first-person About summary aligned with a target job or freelance specialty. Use when refreshing your LinkedIn profile for a job search, promotion, or client discovery."
+description: "Writes a clear LinkedIn headline within the 220-character limit and a natural first-person About section aligned with a target role or freelance specialty, using only real experience. Use when refreshing a LinkedIn profile for a job search, promotion, career change or finding clients."
 ---
 
 # LinkedIn Headline and About
 
 ## When to use
-- Your LinkedIn headline just says 'Student' or 'Looking for opportunities' and does not show what you do.
-- Your About section is blank or written in stiff third-person ('Jane is a results-driven professional...').
-- You want recruiters or clients to understand your strengths in 15 seconds.
+- Your LinkedIn headline is just a job title or unclear.
+- Your About section is empty, outdated or too formal.
+- You are targeting a new role or clients and want your profile to reflect it.
 
 ## Inputs to ask for
-1. Target role(s) or freelance service you want to be found for.
-2. Your real experience, top 4 to 6 skills/tools, and 2 concrete highlights or projects.
-3. Location or work preference (remote/hybrid/city, optional).
-4. Whether you are job seeking, open to freelance work, or building peer connections.
+1. Current role and experience.
+2. Target role or clients.
+3. Key skills and achievements, with real details.
+4. Tone preferences.
 
 ## Steps
-1. Write 3 distinct LinkedIn Headline options staying strictly under 220 characters (aiming for 80 to 160 chars so key words show on mobile).
-2. Draft a warm, first-person About section (130 to 200 words) structured in 4 crisp beats: 1) Clear opening line stating what you do, 2) 2 concrete real highlights, 3) Core skills/tools list, 4) Simple closing line on how to connect.
-3. Include exact character count for every headline.
-4. Keep vocabulary natural and searchable without stuffing buzzwords ('passionate guru', 'visionary leader').
-5. Stick 100% to verified experience provided by the user.
+1. Identify the target audience and what they should understand quickly.
+2. Write three headline options within 220 characters, including role, specialty and value.
+3. Write an About section in first person, starting with what you do.
+4. Include relevant experience and skills with real examples.
+5. End with what you are looking for or how to connect.
+6. Avoid buzzwords and unsupported claims.
+7. Provide character counts for headlines.
 
 ## Output format
-Return a Markdown profile kit with:
-- `### 3 Headline Options (Max 220 Chars)` (numbered list with char counts)
-- `### First-Person About Section` (ready to paste)
-- `### Quick Profile Polish Tip` (1 to 2 sentences)
-Target length: 200 to 340 words.
+Return a Markdown profile set with:
+- `### Headline Options` table: `Headline | Characters`
+- `### About Section`
+- `### Notes` (bullets)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Every headline is well under 220 characters and puts the target role first.
-- [ ] About section uses natural first-person ('I') voice.
-- [ ] Skills and achievements come strictly from user input.
-- [ ] Zero cliches like 'results-driven', 'ninja', or 'seeking opportunities' alone.
+- [ ] Headlines are within 220 characters.
+- [ ] About section is in first person.
+- [ ] Content uses real experience.
+- [ ] Tone is natural.
 
 ## Avoid
-- Writing a third-person biography on a personal LinkedIn profile.
-- Listing 40 keywords separated by pipes (`|`) in the headline.
-- Exaggerating titles or inventing years of experience.
+- Using buzzwords such as guru or ninja.
+- Inventing achievements.
+- Writing in third person unless requested.
+- Keyword stuffing.
+- Missing details (linkedin headline and about): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

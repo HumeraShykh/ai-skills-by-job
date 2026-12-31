@@ -1,26 +1,42 @@
 # Example: Ideal Customer Profile Builder
 
 ## Example input
-Product: $49/month scheduling and client-reminder tool for solo music teachers. Best customers: independent piano and guitar teachers with 20–45 weekly students who currently juggle text messages and paper calendars. Triggers: double-booking a student or losing income from last-minute no-shows. Hesitations: worried it takes too long to set up or parents will not use a new app.
+Business: online bookkeeping service for small businesses, £60 a month.
+Notes: most clients are solo tradespeople and small shop owners. Common phrases: "I hate doing receipts", "I got a penalty last year", "I don't know if I'm making money". Many sign up in January before the tax deadline or after a penalty letter. Objections: "Can I afford it?", "Will I lose control?". Poor fits: businesses wanting full payroll management.
 
 ## Example output
-### Buyer Snapshot
-Independent music teachers (piano, guitar, voice) teaching 20 to 45 private students per week from a home studio or local space. They handle all admin themselves between lessons and currently manage schedules via text threads and paper calendars.
+### Profile Summary
+The best-fit customer is a solo tradesperson or small shop owner who finds receipts and records stressful and wants to understand their finances. Many start looking around tax deadlines or after a penalty.
 
-### Goals, Frustrations & Triggers
+### Best-Fit Customer
+- Situation: runs a small business alone or with a few staff and handles the books personally.
+- Goals: stay organised, avoid penalties and know whether the business is making money.
+- Frustrations: receipts piling up, late-night admin, uncertainty about profit.
 
-| Category | Key Details |
+### Triggers
+- The tax deadline approaching in January.
+- Receiving a penalty letter.
+- Realising they do not know if the business is profitable.
+
+### Decision Factors and Objections
+
+| Factor or Objection | Evidence |
 | :--- | :--- |
-| Top Goals | Spend less evening time texting parents about reschedules; reduce missed lessons; keep weekly income predictable. |
-| Daily Frustrations | Digging through SMS threads to confirm lesson times; awkward conversations about cancellation policies; double-booking slots. |
-| Buying Triggers | A week with two forgotten lessons, a double-booked Saturday morning, or expanding past 25 students where manual tracking breaks down. |
-| Where They Look | Music-teacher Facebook groups, peer recommendations, and Google searches for 'lesson reminder app'. |
+| Relief from receipt admin | "I hate doing receipts" |
+| Avoiding penalties | "I got a penalty last year" |
+| Understanding profit | "I don't know if I'm making money" |
+| Objection: cost | "Can I afford it?" |
+| Objection: control | "Will I lose control?" |
 
-### Common Objections & Honest Answers
-- **'Setup will eat my whole weekend.'** Show a 15-minute import walkthrough where they only enter current student names, emails, and lesson slots.
-- **'Parents will refuse to download another app.'** Highlight that parents receive simple SMS or email reminders with no app download or login required.
-- **'Is $49/month worth it?'** Frame it neutrally: preventing even two missed lessons a month typically covers the subscription cost.
+### Poor-Fit Customers
+- Businesses that mainly want full payroll management.
 
-### Poor-Fit Signals
-- Hobby tutors teaching 2 to 4 students casually who do not mind manual texting.
-- Multi-location music schools needing payroll and complex multi-room billing.
+### Messaging Implications
+- Emphasise less time spent on receipts and admin.
+- Explain how organised records help avoid missed deadlines.
+- Show how monthly figures help owners see profit.
+- Address cost with clear pricing and explain how owners keep visibility of their finances.
+
+### Assumptions to Check
+- Where best-fit customers look for information, such as trade groups or referrals.
+- Whether shop owners and tradespeople have different priorities.

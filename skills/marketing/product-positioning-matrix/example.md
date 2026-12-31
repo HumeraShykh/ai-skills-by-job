@@ -1,27 +1,36 @@
 # Example: Product Positioning Matrix
 
 ## Example input
-Our service: Local Porch Bakery (weekly artisan sourdough delivery in one city, $14/loaf, baked same morning, limited to 4 bread types). Alternatives: 1) Grocery store bakery ($6/loaf, convenient, wide selection, baked from frozen dough), 2) National mail-order bread box ($22/loaf with shipping, wide specialty flavors, arrives 2–3 days old).
+Offering: local meal-prep service delivering fresh vegetarian meals twice a week, £7.50 per meal, menu changes weekly, delivery within the city only.
+Alternatives: national meal-kit company (ingredients and recipes delivered, customer cooks, nationwide delivery); supermarket ready meals (cheap, available anytime, limited vegetarian choice); cooking at home.
+Buyer criteria: time needed, price, freshness, dietary fit, delivery area.
 
 ## Example output
-### Side-by-Side Matrix
+### Comparison Matrix
 
-| Criterion | Local Porch Bakery | Grocery Store Bakery | National Mail-Order Box |
-| :--- | :--- | :--- | :--- |
-| Typical Price | $14 per loaf (local delivery included) | ~$6 per loaf | ~$22 per loaf (with shipping) |
-| Freshness | Baked the same morning it arrives | Often baked from par-baked or frozen dough | Typically 2–3 days old on arrival |
-| Variety | Focused menu of 4 sourdough loaves | Large selection of breads and rolls | Wide catalog of specialty flavors |
-| Convenience | Weekly doorstep drop-off | Grab anytime during errands | Ships anywhere in the country |
-| Best Known For | Fresh local crust and fermented flavor | Low price and everyday availability | Gifting or specialty flavors outside local area |
+| Criterion | Local Meal-Prep Service | National Meal-Kit Company | Supermarket Ready Meals | Cooking at Home |
+| :--- | :--- | :--- | :--- | :--- |
+| Time needed | None, meals arrive ready | Cooking required | Heating only | Shopping and cooking |
+| Price | £7.50 per meal | Unknown | Usually lower | Depends on ingredients |
+| Freshness | Fresh, delivered twice a week | Fresh ingredients | Chilled or frozen | Fresh if cooked soon |
+| Dietary fit | Vegetarian menu, changes weekly | Unknown | Limited vegetarian choice | Full control |
+| Delivery area | Within the city only | Nationwide | Not applicable | Not applicable |
 
-### Best-Fit Summary
-**Choose Local Porch Bakery if:**
-- You want true same-day artisan sourdough delivered to your porch without driving across town.
-- You prefer a small, rotating menu baked fresh in small batches.
+### Where We Differ
+- Meals arrive ready to eat, unlike meal kits that require cooking.
+- The menu is fully vegetarian and changes weekly.
+- Delivery is local, twice a week.
 
-**Choose an alternative if:**
-- You need budget-friendly sandwich bread on short notice today (Grocery Store Bakery).
-- You live outside our delivery area or want to ship a gift box nationwide (National Mail-Order Box).
+### Where Alternatives Are Stronger
+- Supermarket ready meals are usually cheaper and available at any time.
+- The national meal-kit company delivers nationwide.
+- Cooking at home gives full control over ingredients and cost.
 
-### Fact-Check Reminder
-Before publishing on a public website, verify current local grocery prices and competitor shipping rates so every figure stays accurate.
+### Positioning Statement
+For busy city residents who want vegetarian meals without cooking, the local meal-prep service delivers fresh, ready-to-eat vegetarian meals twice a week with a menu that changes weekly.
+
+### Messaging Notes
+- Emphasise ready-to-eat convenience and the vegetarian focus.
+- Be clear about the city-only delivery area.
+- Avoid price comparisons with supermarkets unless current prices are checked.
+- Do not describe competitors negatively.

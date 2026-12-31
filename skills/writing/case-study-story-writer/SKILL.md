@@ -1,47 +1,52 @@
 ---
 name: case-study-story-writer
-description: "Turns raw client project notes into a clear Challenge-Approach-Outcome case study with factual metrics and a client quote slot. Use when showcasing real client work on a website, portfolio, or sales deck."
+description: "Turns raw client project notes into a clear challenge, approach and outcome case study, using only supplied facts, with results and a slot for an approved client quote. Use when showcasing real client work on a website, portfolio, proposal or sales deck."
 ---
 
 # Case Study Story Writer
 
 ## When to use
-- You finished a successful client project and have rough notes sitting in a doc.
-- Prospective clients keep asking for concrete examples of past work.
-- You want a balanced, believable story rather than a boastful ad.
+- A finished client project should become a portfolio or website case study.
+- Project notes exist but the story of the problem, work and outcome is unclear.
+- A proposal needs a short, factual example of similar past work.
 
 ## Inputs to ask for
-1. Client name (or anonymized label like 'Midwest Printing Co.') and industry.
-2. The problem they faced before working with you.
-3. What you actually did (3 to 5 specific actions).
-4. Observed outcomes or numbers (only real facts the user provides).
-5. Optional direct quote from the client.
+1. Client or project background, and permission to name the client.
+2. The challenge or goal the client had before the work.
+3. What was done, including key decisions and deliverables.
+4. Outcomes, with real figures only if available, and any approved client quote.
 
 ## Steps
-1. Write a factual headline naming the client type and concrete outcome.
-2. Open with a 3-line Snapshot box (Client, Industry, Timeline, Key Result).
-3. Describe the starting challenge clearly so readers recognize their own situation.
-4. Walk through the approach in 3 to 4 concrete steps without burying it in jargon.
-5. Present the verified results accurately—never invent percentages or client quotes.
-6. If no client quote was supplied, leave a clean bracketed prompt showing what to ask the client.
+1. Check permission first. If the client cannot be named, use a description such as a regional bakery.
+2. Separate facts from impressions in the notes, and use only facts.
+3. Write the challenge from the client's point of view, including what was at stake.
+4. Describe the approach as three to five decisions or actions, explaining why each mattered.
+5. Report outcomes with the figures supplied. If no figures exist, describe observable changes, such as a new booking process, without inventing numbers.
+6. Insert the client quote only if supplied and approved; otherwise add a clearly marked quote slot.
+7. Write a short summary at the top for readers who skim.
+8. End with a relevant next step, such as contacting the business about similar work.
 
 ## Output format
 Return a Markdown case study with:
-- `### Headline`
-- `### Project Snapshot` (4-row table or bullet summary)
+- `### Title`
+- `### Summary` (2 sentences)
 - `### The Challenge`
-- `### What We Did`
+- `### The Approach` (3 to 5 bullets)
 - `### The Outcome`
-- `### Client Perspective` (exact quote if provided, or a 1-line interview question to gather one)
-Target length: 240 to 420 words.
+- `### Client Quote` (approved quote or a marked slot)
+- `### Next Step` (1 sentence)
+Target length: 250 to 450 words.
 
 ## Quality checklist
-- [ ] Every number and outcome comes directly from the user's notes.
-- [ ] The client's problem is specific and relatable.
-- [ ] Actions taken are concrete enough to show real craft.
-- [ ] No exaggerated claims or guaranteed future results appear.
+- [ ] Client naming follows the permission status.
+- [ ] Every claim comes from the supplied notes.
+- [ ] The approach explains decisions, not just a list of tasks.
+- [ ] Outcomes use real figures or observable changes.
+- [ ] Quotes are approved or clearly marked as a slot.
 
 ## Avoid
-- Making up metrics, timeframes, or fake client quotes.
-- Turning the story into a self-congratulatory pitch instead of focusing on the client.
-- Skipping the specific steps that produced the result.
+- Inventing percentages, revenue or client praise.
+- Naming a client who has not agreed to be featured.
+- Describing the work as a list of services without the client's problem.
+- Using dramatic language that overstates the outcome.
+- Missing details (case study story writer): list them; still draft from supplied facts; mark gaps [confirm ...].

@@ -1,44 +1,49 @@
 ---
 name: product-description-writer
-description: "Writes clear, scannable ecommerce product descriptions combining practical everyday benefits, exact specifications, and honest care instructions. Use when listing new products on Shopify, Etsy, WooCommerce, or Amazon."
+description: "Writes clear, scannable online store product descriptions that combine practical benefits, accurate specifications, materials, sizing and care details, using only supplied product facts. Use when listing new products or improving descriptions that are vague, copied from suppliers or missing key details."
 ---
 
 # Product Description Writer
 
 ## When to use
-- You are uploading new products to your online store and only have supplier bullet points.
-- Customers keep emailing to ask basic sizing, material, or care questions before buying.
-- Your current product pages sound robotic or full of empty hype adjectives.
+- New products need descriptions for an online store or marketplace.
+- Existing descriptions are vague or copied from suppliers.
+- Customers ask questions that the description should answer.
 
 ## Inputs to ask for
-1. Product name, price, and what it is made of.
-2. Who buys it and the main everyday situation where they use it.
-3. Exact factual specs (dimensions, weight, capacity, colors, or what is in the box).
-4. Care instructions, warranty, or shipping/use caveats.
+1. Product name, type and key features.
+2. Materials, dimensions, sizes and care details.
+3. Target customer and use.
+4. Tone and platform.
 
 ## Steps
-1. Write a crisp 1-sentence product hook explaining who it is for and why it stands out.
-2. Write a short 2-to-3-sentence lifestyle paragraph showing how the item feels and works in real life.
-3. List 4 to 5 scannable feature-to-benefit bullets (lead with the practical benefit, then the factual feature).
-4. Organize exact specs and care instructions into a clean quick-reference block.
-5. Include any honest limit or note (such as hand-wash only or indoor use) so buyers know exactly what they are getting.
-6. Keep total copy clean and easy to read on a phone product page.
+1. Identify the product's main use and customer.
+2. Write a short opening that describes the product and its main benefit.
+3. Write benefit-led highlights: start each key feature with the practical benefit, then the supplied feature that supports it.
+4. List specifications clearly.
+5. Include sizing and care details.
+6. Use only supplied facts and flag missing details.
+7. Keep formatting scannable.
 
 ## Output format
-Return a Markdown product listing with:
-- `### Short Hook` (1 sentence)
-- `### Overview` (2 to 3 sentences)
-- `### Key Highlights` (4 to 5 bullets)
-- `### Specs & Care` (clean bulleted list)
-Target length: 180 to 320 words.
+Return a Markdown description with:
+- `### Product Title`
+- `### Short Description` (2 to 3 sentences)
+- `### Key Features` (benefit-led bullets: practical benefit, then the supplied feature)
+- `### Specifications` table: `Detail | Information`
+- `### Care`
+- `### Missing Details` (bullets, or "None")
+Target length: 180 to 420 words.
 
 ## Quality checklist
-- [ ] Every dimension, material, and care fact comes strictly from user input.
-- [ ] Bullets connect physical specs to practical everyday usefulness.
-- [ ] Honest caveats (sizing, care, compatibility) are clearly stated.
-- [ ] Zero empty fluff words ('luxury', 'must-have', 'world-class') appear.
+- [ ] Description uses supplied facts only.
+- [ ] Benefits are linked to features.
+- [ ] Specifications are complete or flagged.
+- [ ] Formatting is easy to scan.
 
 ## Avoid
-- Inventing materials, certifications, or waterproof ratings the user did not supply.
-- Writing a 400-word wall of unbroken text.
-- Copying generic manufacturer blurbs word for word.
+- Copying supplier descriptions.
+- Inventing materials or features.
+- Using hype words.
+- Leaving out sizing or care details.
+- Missing details (product description writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

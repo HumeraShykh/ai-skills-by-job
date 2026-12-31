@@ -1,24 +1,23 @@
 # Example: Short Video Script Writer
 
 ## Example input
-Topic: How to fold a fitted bedsheet neatly in 20 seconds without rolling it into a ball. Duration: 45 seconds. Style: hands-on demo filmed on a phone tripod. Closing action: save for laundry day.
+Topic: how to stop herbs wilting quickly by storing them like flowers.
+Audience: home cooks. Platform: Instagram Reels, about 30 seconds.
+Visuals: kitchen counter, fresh parsley and mint. End action: save the tip.
 
 ## Example output
-### Script Details
-- **Target Length:** 45 seconds
-- **Spoken Word Count:** ~102 words (comfortable speaking pace)
-- **Style:** Hands-on phone tripod demo over a bed or table
+### Video Goal
+Show home cooks a simple way to keep fresh herbs fresh for longer, in about 30 seconds.
 
-### Timed Shot-by-Shot Script
+### Script
 
-| Time | Visual / Action | Spoken Line | On-Screen Text |
+| Time | Shot | Spoken Line | On-Screen Text |
 | :--- | :--- | :--- | :--- |
-| 0:00–0:03 | Hold up a crumpled ball of fitted sheet, then cut to a neatly folded square. | Stop shoving fitted sheets into a ball—here is the twenty-second fold. | 20-Second Fitted Sheet Fold |
-| 0:03–0:13 | Slip hands inside the two top corners like mittens, elastic facing you. | Start standing up. Put your hands inside the two top corners with the seams facing out. | Step 1: Tuck top corners |
-| 0:13–0:23 | Flip the right corner neatly over the left corner, then pick up the bottom two corners and tuck them in the same way. | Flip the right corner over the left. Now scoop up the bottom corners and tuck them inside the same pocket so all four corners sit together. | Step 2: Stack all 4 corners |
-| 0:23–0:35 | Lay the clean C-shaped rectangle flat on the bed. Fold in thirds lengthwise, then in thirds across. | Lay it flat—you will see a neat rectangle with the elastic tucked in an L-shape. Fold into thirds one way, then thirds the other. | Step 3: Fold in thirds |
-| 0:35–0:45 | Place the tidy folded square onto a linen stack and smile. | Flat, stackable, and takes less than half a minute. Save this for your next laundry day. | Save for laundry day |
+| 0-3 s | Close-up of wilted herbs next to fresh ones | Want your herbs to last longer than a few days? | Keep herbs fresh longer |
+| 3-10 s | Hands trimming herb stems | Trim the ends of the stems, like you would with flowers. | Step 1: Trim the stems |
+| 10-18 s | Herbs placed in a glass of water | Put them in a glass with a little water. | Step 2: Add water |
+| 18-25 s | Glass placed in the fridge, loosely covered | Cover loosely with a bag and keep them in the fridge. Basil prefers room temperature. | Step 3: Cover and chill |
+| 25-30 s | Fresh herbs on a chopping board | Save this tip for your next bunch of herbs. | Save for later |
 
-### Caption & Filming Tip
-- **Caption:** No more fitted sheet avalanches in the linen closet. Tuck all four corners together first and the rest folds flat.
-- **Filming Tip:** Use a solid-colored sheet (not white on a white bed) so viewers can clearly see the elastic corners.
+### Caption
+A simple way to store parsley, mint and coriander: trim the stems, place them in a little water, cover loosely and keep them in the fridge. Basil does better at room temperature. Save this for your next shop.

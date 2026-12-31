@@ -1,26 +1,40 @@
 # Example: Sales Call Recap Writer
 
 ## Example input
-Prospect: Rachel Kim, Marketing Director at HarborFit Studios (3 boutique gyms). Notes: She wants to launch a monthly member email newsletter starting June 1 to reduce membership churn and promote small-group workshops. Currently their list of 4,200 members only gets billing receipts. She asked whether we also set up basic Mailchimp templates (yes, included in setup). Next steps: I will send a 2-option monthly retainer quote by tomorrow (Thursday, May 7); Rachel will share her current Mailchimp login details only if they approve, and will review the quote with her owner by Monday, May 11.
+Call: 14 April 2026 with Hannah, owner of a yoga studio.
+Notes: wants a new website to make class booking easier and show the timetable clearly.
+Likes simple, calm design.
+Decided: start with homepage, timetable and booking page. I will send a proposal by Friday 17 April.
+Hannah will send logo files and class photos, date not agreed. Question: can online payments be added later?
 
 ## Example output
-**Subject:** HarborFit Studios — Member Newsletter Call Recap & Next Steps
+### Recap Email
+Subject: Recap of our call on 14 April
 
-Hi Rachel,
+Hi Hannah,
 
-Great speaking with you today about getting HarborFit's monthly member newsletter off the ground ahead of June 1.
+Thank you for your time today. Here is a short recap of what we discussed.
 
-**What We Heard (Your Priorities)**
-- Start sending a consistent monthly newsletter to your 4,200 members (currently receiving billing emails only).
-- Focus each issue on member retention tips and promoting upcoming small-group workshops across all three studios.
-- Include a clean, reusable Mailchimp template setup so future issues stay on-brand (confirmed: included in our initial setup).
+**Your goals**
+- Make class booking easier for students.
+- Show the class timetable clearly.
+- Use a simple, calm design.
 
-**Agreed Next Steps**
-- **My action (by Thursday, May 7):** Send over a 1-page proposal with two monthly retainer options plus the one-time Mailchimp template setup.
-- **Your action (by Monday, May 11):** Review both options with the studio owner and let me know if either fits your Q2 budget.
-- **Optional follow-up:** If you decide to move forward, we can grab 15 minutes early next week to connect Mailchimp and map out the June 1 issue.
+**Decisions**
+- Start with the homepage, timetable and booking page.
 
-Let me know if I missed anything from our conversation—otherwise I will have the options in your inbox tomorrow.
+**Next steps**
+- I will send a proposal by Friday, 17 April.
+- You will send logo files and class photos (date to be confirmed).
 
-Best,  
-[Your Name]
+**Open questions**
+- Can online payments be added later?
+
+Please let me know if anything here does not match your understanding.
+
+Best regards,
+[Your name]
+
+### Items to Confirm
+- Date for Hannah to send logo files and class photos.
+- Answer on adding online payments later.

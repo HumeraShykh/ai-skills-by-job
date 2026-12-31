@@ -1,44 +1,50 @@
 ---
 name: value-proposition-clarifier
-description: "Sharpens what a product or service does, who it helps, and how it differs from common alternatives in clear, jargon-free sentences. Use when your homepage headline or elevator pitch sounds vague or confusing."
+description: "Sharpens what a product or service does, who it helps, the problem it solves and how it differs from common alternatives, producing clear statements, a homepage headline and supporting points. Use when a homepage headline, bio or elevator pitch sounds vague, generic or full of jargon."
 ---
 
 # Value Proposition Clarifier
 
 ## When to use
-- People visit your site or hear your pitch and still ask, 'Wait, what do you actually do?'
-- Your current tagline relies on buzzwords instead of plain outcomes.
-- You want three testable variations of a clear headline and subheadline.
+- Visitors cannot tell quickly what you offer and who it is for.
+- Your pitch sounds similar to competitors or relies on buzzwords.
+- You are preparing a homepage, profile or pitch and need a clear core message.
 
 ## Inputs to ask for
-1. What your product or service does in everyday terms.
-2. Who your main customer is.
-3. What customers currently use instead (competitors, spreadsheets, or doing it manually).
-4. The 1 or 2 concrete advantages your offering provides.
+1. What you offer and how it works.
+2. Who it is for and the problem it solves.
+3. Alternatives customers use instead.
+4. Current headline or pitch, and proof you can mention.
 
 ## Steps
-1. Strip out buzzwords and write one plain-English 'What it is' sentence a 12-year-old would understand.
-2. Compare the offering against the customer's current alternative (the status quo).
-3. Draft a structured core positioning statement (For / Who / Product / That / Unlike).
-4. Write 3 distinct homepage headline + subheadline pairs (Outcome-focused, Problem-focused, and Direct-category).
-5. Provide a 2-sentence spoken elevator pitch for networking or intros.
-6. Verify that no hype words or unprovable promises crept in.
+1. Identify the customer and the problem in their words.
+2. Describe what the offer does in concrete terms, avoiding vague claims.
+3. Compare with alternatives customers actually use, including doing nothing.
+4. Find the difference that matters most to the customer, supported by facts.
+5. Write a one-sentence value proposition: who it helps, what it helps them do, and how. Also write the structured statement: For, Who, product or service, That, Unlike.
+6. Draft three homepage headline options with distinct angles: outcome-focused, problem-focused and direct-category, each with a supporting sentence.
+7. Add three supporting points with proof where available.
+8. Flag claims that need evidence. Add an optional two-sentence spoken pitch when it helps.
 
 ## Output format
-Return a Markdown sheet with:
-- `### Plain-English Summary` (1 sentence)
-- `### Core Value Statement` (structured 4-line block)
-- `### 3 Homepage Headline & Subheadline Options` (numbered list)
-- `### 2-Sentence Spoken Pitch`
-Target length: 200 to 340 words.
+Return a Markdown message set with:
+- `### Value Proposition` (1 sentence)
+- `### Core Value Statement` (For / Who / product or service / That / Unlike)
+- `### Headline Options` (3 bullets with distinct angles, each with a supporting sentence)
+- `### Supporting Points` (3 bullets)
+- `### Spoken Pitch` (optional, 2 sentences)
+- `### Claims to Check` (bullets, or "None")
+Target length: 200 to 400 words.
 
 ## Quality checklist
-- [ ] A first-time reader immediately understands what the product is.
-- [ ] Each of the 3 headline options takes a distinct angle.
-- [ ] Comparison to the customer's current alternative is clear.
-- [ ] Zero buzzwords or guaranteed-outcome claims appear.
+- [ ] The value proposition names the customer and the benefit.
+- [ ] Wording is concrete and free of jargon.
+- [ ] The difference is supported by supplied facts.
+- [ ] Claims needing evidence are flagged.
 
 ## Avoid
-- Using vague phrases like 'empowering next-generation solutions'.
-- Hiding what category the product belongs to.
-- Making broad claims like 'the best on the market'.
+- Using vague buzzwords instead of concrete details.
+- Claiming to be the best or leading without proof.
+- Writing for everyone instead of a clear customer.
+- Describing features without the customer benefit.
+- Missing details (value proposition clarifier): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

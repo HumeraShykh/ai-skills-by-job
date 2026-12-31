@@ -1,28 +1,42 @@
 # Example: Renewal Check-In Planner
 
 ## Example input
-Client: Civic Print Co. Service: monthly SEO & blog content retainer ($1,800/month), 6-month term renews July 1 (currently May 15). Completed: published 12 how-to print guides, refreshed 6 core product pages, cleaned up broken internal links. Bumps: one guide in March was delayed by 4 days waiting on product specs. Next term: focus on packaging-box pages; price stays $1,800/month.
+Client: local accountancy firm on a monthly website maintenance and content retainer. Renewal date: 1 June 2026. Today: 10 April 2026.
+Delivered: monthly updates, 6 blog posts, security updates, fixed contact form issue in January. Client goal: keep site updated and publish regular articles. Feedback: happy with response times. Proposed change: none.
 
 ## Example output
-### Renewal Check-In Email
-**Subject:** Civic Print Co. — Quick Q3 planning & renewal check-in
+### Renewal Overview
+The retainer with the accountancy firm renews on 1 June 2026, so a review check-in in April gives time to discuss the past period and future needs. The review will focus on work delivered against the client's goal of keeping the site updated and publishing regular articles.
+
+### Work Delivered
+- Monthly website updates throughout the retainer period.
+- Six blog posts published.
+- Regular security updates.
+- Contact form issue fixed in January.
+
+### Review Meeting Agenda
+
+| Time | Topic | Questions |
+| :--- | :--- | :--- |
+| 0-5 min | Welcome and purpose | Is there anything you would like to add to the agenda? |
+| 5-15 min | Review of work delivered | How has the website support worked for you this period? |
+| 15-25 min | Goals and feedback | Are regular articles still a priority? |
+| 25-35 min | Future needs | Are there changes or new needs for the next period? |
+| 35-40 min | Next steps | What would be a good timeline for renewal decisions? |
+
+### Check-In Email
+Subject: Review before your retainer renewal
 
 Hi [Name],
 
-Our current 6-month content term wraps up on July 1, so I would love to grab 20 minutes next week to review what we shipped together, hear what has been most useful on your end, and see what priorities make sense for Q3 (like the packaging-box pages we mentioned).
+Your website maintenance and content retainer renews on 1 June. I would like to arrange a short review meeting to look at the work delivered so far, hear your feedback and discuss your plans for the next period.
 
-Rates and monthly terms stay the same at $1,800/month if you decide to continue. Does Tuesday or Thursday morning work for a quick check-in?
+Would a time in the next few weeks suit you?
 
-Best,  
-[Your Name]
+Best regards,
+[Your name]
 
-### 20-Minute Review Call Agenda
-1. **Work Delivered Recap (4 min):** Brief walkthrough of the 12 published print guides, 6 refreshed product pages, and internal-link cleanup.
-2. **What Worked & What to Smooth Out (6 min):** Acknowledge the 4-day March spec delay and agree on a simpler handoff checklist so drafts stay right on schedule.
-3. **Next-Term Focus (6 min):** Align on prioritizing packaging-box pages and any upcoming seasonal print campaigns for July–December.
-4. **Renewal Confirmation (4 min):** Confirm flat $1,800/month continuation and target sign-off date ahead of July 1.
-
-### 3 Candid Feedback Questions
-- "Which pieces or page refreshes over the past five months have been most helpful for your sales or support team?"
-- "Is there anything in our monthly review workflow that felt slower than it should be?"
-- "If we continue for the next six months, what single topic area would make the biggest difference for Civic Print Co.?"
+### Next Steps
+- Send a summary of the review meeting.
+- Confirm any changes for the next period in writing.
+- Share renewal paperwork ahead of 1 June.

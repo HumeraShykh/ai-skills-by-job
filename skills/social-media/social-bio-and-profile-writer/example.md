@@ -1,24 +1,19 @@
 # Example: Social Bio and Profile Writer
 
 ## Example input
-Platforms: Instagram (max 150 chars) and X (max 160 chars). Who: Nadia Chen, freelance recipe photographer & food stylist based in Seattle, working with cookbooks and indie food brands. 8 years experience. Link: portfolio & booking inquiry page.
+Profile: freelance illustrator, Maya Chen, creates children's book illustrations and custom pet portraits. Based in Manchester. Wants enquiries through portfolio link.
+Platforms: Instagram (150 characters), X (160 characters), LinkedIn headline (220 characters). Tone: friendly.
 
 ## Example output
-### Instagram Bio Options (Limit: 150 characters)
+### Bio Options
 
-| Style | Bio Copy | Char Count |
+| Platform | Bio | Characters |
 | :--- | :--- | :--- |
-| Direct & Clear | Food photographer & recipe stylist in Seattle. Shooting cookbooks & indie food brands for 8 years. Portfolio & inquiries below. | 127 |
-| Warm & Personal | Making real food look honest on camera. Seattle recipe photographer for cookbooks & indie brands (8+ yrs). See my work & book below. | 132 |
-| Outcome-Focused | Natural-light food photography for cookbooks & indie food brands. Based in Seattle. 8 years on set. Browse portfolio & inquire below. | 133 |
+| Instagram | Illustrator of children's books and custom pet portraits. Manchester. Portfolio and commissions below. | 99 |
+| X | Children's book illustrator and custom pet portrait artist in Manchester. See my portfolio and commission info via the link. | 122 |
+| LinkedIn headline | Freelance Illustrator \| Children's Book Illustration and Custom Pet Portraits \| Manchester | 90 |
 
-### X Bio Options (Limit: 160 characters)
-
-| Style | Bio Copy | Char Count |
-| :--- | :--- | :--- |
-| Direct & Clear | Seattle food photographer & recipe stylist (8 yrs). Shooting cookbooks and indie food brands. Sharing natural-light lighting tips & behind-the-scenes. | 148 |
-| Warm & Personal | Food photographer & stylist in Seattle. 8 years shooting cookbooks & indie food makers. Notes on natural light, props, and freelance studio life. | 145 |
-| Outcome-Focused | Helping cookbooks & indie food brands tell crisp visual stories. Seattle food photographer & stylist. Portfolio & booking inquiries in link. | 138 |
-
-### Profile Link Label Suggestion
-- **Link label:** `Portfolio & Shoot Inquiries` (clearer than just `Website`).
+### Profile Notes
+- Use the name field for "Maya Chen Illustration" so searches for illustration can find the profile.
+- Link to the portfolio page with commission information.
+- Add Instagram highlights for children's books and pet portraits.

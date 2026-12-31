@@ -1,41 +1,47 @@
 ---
 name: title-and-meta-writer
-description: "Writes clear, character-counted HTML title tags and meta descriptions designed to earn honest clicks in search results without truncation or clickbait. Use when launching new pages or refreshing low-click-through titles."
+description: "Writes clear HTML title tags and meta descriptions with character counts, matching search intent and page content, without truncation, clickbait or keyword stuffing. Use when launching new pages or rewriting titles and descriptions for pages that get impressions but few clicks."
 ---
 
 # Title and Meta Writer
 
 ## When to use
-- You are publishing a new webpage or blog post and need a crisp search snippet.
-- Your current page titles get cut off mid-word in Google search results.
-- You want 3 distinct options to choose from for each page.
+- New pages need titles and meta descriptions before publishing.
+- Existing titles are cut off in search results or do not describe the page.
+- Several pages have similar titles and compete with each other.
 
 ## Inputs to ask for
-1. Page topic, target keyword (if any), and page type (article, service, product, or category).
-2. Brand name to include (optional).
-3. Main benefit or unique factual detail on the page (such as free template, local city, or price range).
+1. The page content or summary, and page type.
+2. The main query or topic.
+3. Brand name and whether to include it.
+4. Current title and meta description, if any.
 
 ## Steps
-1. Draft 3 distinct title tag options staying between 45 and 60 characters (including spaces) so they display cleanly without truncation.
-2. Place the primary topic naturally near the start of each title.
-3. Draft 3 matching meta descriptions staying between 130 and 155 characters that accurately summarize what is on the page.
-4. Show the exact character count beside every title and meta description.
-5. Include one clear, honest reason for a searcher to click without hype or fake urgency.
-6. Check that every word reflects actual page content.
+1. Identify the page's main topic and intent.
+2. Write titles around 50 to 60 characters, putting the main topic near the start.
+3. Add the brand at the end if useful and space allows.
+4. Write meta descriptions around 140 to 160 characters that summarise the page and give a reason to visit.
+5. Match the title to the page content; do not promise information the page does not contain.
+6. Make each page's title unique across the site.
+7. Avoid clickbait, all caps and repeated keywords.
+8. Provide character counts and alternatives.
 
 ## Output format
-Return a Markdown table with:
-- `### Title Tag & Meta Description Options` table: `Option | Angle | Title Tag (Chars) | Meta Description (Chars)`
-- `### Recommended Pick` (1 to 2 sentences explaining which option fits best)
-Target length: 180 to 300 words.
+Return a Markdown set with:
+- `### Title Options` table: `Title | Characters | Note`
+- `### Meta Description Options` table: `Meta Description | Characters | Note`
+- `### Recommendation` (chosen pair and reason)
+Target length: 180 to 380 words.
 
 ## Quality checklist
-- [ ] Title tags are 60 characters or fewer.
-- [ ] Meta descriptions are 155 characters or fewer.
-- [ ] Primary keyword appears naturally without awkward stuffing.
-- [ ] Descriptions accurately match the page rather than overpromising.
+- [ ] Titles and descriptions fit typical display lengths.
+- [ ] The main topic appears near the start of the title.
+- [ ] Descriptions summarise the page accurately.
+- [ ] Character counts are shown, and both tables include the Note column.
 
 ## Avoid
-- Repeating the keyword twice in a 55-character title.
-- Writing ALL CAPS words or clickbait like 'You Won't Believe #3!'.
-- Leaving out character counts.
+- Writing clickbait titles.
+- Stuffing keywords.
+- Using the same title on several pages.
+- Promising click-through improvements.
+- Missing details (title and meta writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

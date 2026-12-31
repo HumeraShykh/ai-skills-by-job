@@ -1,44 +1,49 @@
 ---
 name: podcast-show-notes-writer
-description: "Turns a podcast episode transcript, outline, or recording notes into clear episode summaries, key takeaways, chapter timestamps, and guest links. Use when publishing a podcast episode to Apple Podcasts, Spotify, and your website."
+description: "Turns a podcast transcript, outline or recording notes into clear episode show notes with a summary, key takeaways, chapter timestamps, guest details, resources and links. Use when publishing an episode to podcast platforms or a website and you want notes that help listeners find and revisit key moments."
 ---
 
 # Podcast Show Notes Writer
 
 ## When to use
-- You finished recording an episode and need polished show notes for your podcast host and blog.
-- Your past episode descriptions were two rushed sentences that gave listeners no reason to press play.
-- You want clean guest links and topic timestamps ready to paste.
+- A new episode needs show notes before publishing.
+- Existing notes are a short paragraph that does not help listeners navigate.
+- Guests or resources mentioned in the episode need to be listed.
 
 ## Inputs to ask for
-1. Episode number, title (or working topic), and guest name/role (if interview).
-2. Episode outline, rough notes, or transcript excerpt.
-3. Key timestamps (if available) and any books, tools, or guest links mentioned.
+1. Transcript, outline or notes, with timestamps if available.
+2. Episode title, number and guest details.
+3. Resources, links or books mentioned.
+4. Platform and length preferences.
 
 ## Steps
-1. Write a crisp 2-to-3-sentence episode summary naming who the episode helps and the core question explored.
-2. Extract 4 to 5 concrete 'What We Cover' bullets highlighting specific stories, frameworks, or practical tips.
-3. Format clean chapter timestamps if supplied (or clean topic markers if timestamps were not provided).
-4. Organize guest bio (2 lines) and mentioned links neatly.
-5. Draft 2 concise episode title options that clearly state the topic without clickbait.
-6. Verify every detail, guest name, and tool mention matches the source notes.
+1. Identify the episode topic and main discussion points.
+2. Write a short summary of two to four sentences.
+3. List three to six key takeaways based on what was actually said.
+4. Create chapters with timestamps from the transcript or notes; if timestamps are missing, list chapters without times and flag them.
+5. Add guest bio and links if provided.
+6. List mentioned resources with links if supplied.
+7. Add a short call to action, such as subscribing or visiting a page.
+8. Flag missing details.
 
 ## Output format
-Return a Markdown show-notes page with:
-- `### Episode Title Options` (2 bullets)
-- `### Episode Summary` (2 to 3 sentences)
-- `### Key Takeaways` (4 to 5 bullets)
-- `### Timestamps` (formatted list)
-- `### Guest & Mentioned Links` (clean bullet list)
-Target length: 220 to 380 words.
+Return a Markdown set of notes with:
+- `### Episode Summary`
+- `### Key Takeaways` (bullets)
+- `### Chapters` (timestamps and titles)
+- `### Guest and Resources`
+- `### Details to Confirm` (missing timestamps, links or guest details)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Summary clearly explains why a listener should press play.
-- [ ] Takeaways are specific rather than vague ('We talked about marketing').
-- [ ] All guest names, roles, and mentioned tools match the input accurately.
-- [ ] Formatting pastes cleanly into Apple Podcasts and Spotify descriptions.
+- [ ] Summary and takeaways reflect the episode.
+- [ ] Timestamps are used only when provided.
+- [ ] Resources are listed accurately.
+- [ ] Missing details are flagged.
 
 ## Avoid
-- Inventing timestamps or guest URLs not supplied by the user.
-- Writing a 900-word essay when listeners skim show notes on their phone.
-- Spoiling every punchline instead of highlighting the practical themes.
+- Inventing timestamps or quotes.
+- Writing notes that misrepresent the guest's views.
+- Adding links that were not provided without marking them.
+- Making notes too long to scan.
+- Missing details (podcast show notes writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

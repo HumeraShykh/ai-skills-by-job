@@ -1,25 +1,25 @@
 # Example: Ad-to-Landing-Page Matcher
 
 ## Example input
-Ad (Google Search): Headline 'Same-Day AC Tune-Up in Phoenix — $79 Flat Rate'. Description: 'Licensed techs, 20-point summer inspection, book online in 60 seconds.'
-Landing Page Hero: Headline 'Welcome to Sunbelt Home Comfort — Serving Arizona Since 2008'. Subheadline: 'Heating, Cooling, Plumbing & Electrical Services for Your Family.' Button: 'Contact Us'. The $79 AC tune-up is only mentioned in a small banner halfway down the page.
+Ad (Meta): "Spring Beginner Pottery Course: 6 weeks of hand-building basics. Early booking price £150 until 20 March. Book now."
+Landing page: headline "Pottery Classes for Everyone", text about weekly drop-in sessions, price list showing £18 per session, button "See timetable". Navigation menu with shop and gift vouchers.
 
 ## Example output
-### Alignment Scoreboard
+### Match Summary
+The ad promotes a 6-week beginner course with an early booking price, but the landing page focuses on drop-in sessions and a timetable. Visitors clicking the ad may not find the course or the offer they expected.
 
-| Check | Ad Says | Landing Page Says | Status |
-| :--- | :--- | :--- | :--- |
-| Core Promise | Same-Day AC Tune-Up in Phoenix | Generic heating, cooling, plumbing & electrical welcome | Clear Mismatch |
-| Specific Offer / Price | $79 Flat Rate + 20-point inspection | Buried halfway down the page | Clear Mismatch |
-| Audience Framing | Phoenix homeowners needing AC prep | Broad Arizona multi-trade company intro | Partial Mismatch |
-| CTA Continuity | Book online in 60 seconds | Generic 'Contact Us' button | Clear Mismatch |
-| Trust Signals | Licensed techs | Serving Arizona since 2008 | Aligned (good complement) |
+### Match Check
 
-### Recommended Copy Fixes
-1. **Rewrite the Landing Page Hero Headline:** Change *'Welcome to Sunbelt Home Comfort'* to **'$79 Same-Day AC Tune-Up in Phoenix'** so visitors immediately know they landed in the right place.
-2. **Match the Subheadline to the Ad:** Use **'20-point summer AC inspection by licensed local technicians—serving Phoenix homeowners since 2008.'**
-3. **Update the Primary Button:** Replace **'Contact Us'** with **'Book My $79 AC Tune-Up'** and link directly to the short scheduling form rather than a general multi-trade contact page.
+| Element | Ad | Landing Page | Match | Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| Headline promise | Spring Beginner Pottery Course | Pottery Classes for Everyone | No | Change page headline to "Spring Beginner Pottery Course" |
+| Offer | 6 weeks of hand-building basics | Weekly drop-in sessions | No | Add course details near the top of the page |
+| Price | Early booking price £150 until 20 March | £18 per session | No | Show the course price and early booking deadline |
+| Call to action | Book now | See timetable | Partial | Change button to "Book the course" |
+| Distractions | None | Navigation with shop and gift vouchers | Partial | Reduce navigation on the course landing page |
 
-### Pre-Launch Check
-- Confirm the booking form only asks for name, phone/email, Phoenix ZIP, and preferred time window so it truly takes around 60 seconds.
-- If you cannot send traffic to a dedicated AC tune-up page, update the ad copy so it does not promise online 60-second booking.
+### Priority Fixes
+1. Change the landing page headline to match the course named in the ad.
+2. Add the 6-week course details, price and early booking deadline near the top.
+3. Change the main button to "Book the course" and link it to the course booking form.
+4. Reduce competing links on the landing page.

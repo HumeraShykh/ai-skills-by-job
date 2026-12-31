@@ -1,44 +1,50 @@
 # Example: Invoice Reminder Sequence
 
 ## Example input
-Business: Northstar Photo Studio. Payment terms: Net 15. Payment methods: online card/ACH link on the invoice PDF. Policy: pause delivery of upcoming shoots if an invoice passes 14 days overdue.
+Client: Green Studio.
+Invoice 1042, £650, due 30 April 2026.
+Payment by bank transfer.
+Reminder timing: 5 days before, on due date, 7 days after.
+No late fees agreed.
 
 ## Example output
-### Email 1: Friendly Pre-Due Heads-Up (3 Days Before)
-**Subject:** Friendly reminder: Invoice #[Number] due [Due Date] — Northstar Photo Studio
+### Reminder 1: Before Due Date
+Subject: Upcoming invoice 1042, due 30 April
 
-Hi [Client Name],
+Hi [Name],
 
-Just a quick heads-up that Invoice **#[Number]** for **$[Amount]** (for [Project Name]) is due in three days on **[Due Date]**. I have attached a copy here, and you can also pay directly by card or ACH using this link: [Payment Link].
+This is a friendly reminder that invoice 1042 for £650 is due on 30 April 2026. Payment can be made by bank transfer using the details on the invoice.
 
-Thanks so much—please let me know if your accounting team needs anything else on the PDF.
+If you have any questions about the invoice, please let me know.
 
-Best,  
-Northstar Photo Studio
+Thank you,
+[Your name]
 
-### Email 2: Polite Overdue Check-In (4 Days Past Due)
-**Subject:** Follow-up: Invoice #[Number] past due — Northstar Photo Studio
+### Reminder 2: Due Date
+Subject: Invoice 1042 due today
 
-Hi [Client Name],
+Hi [Name],
 
-Hope your week is going well. I am checking in on Invoice **#[Number]** for **$[Amount]**, which was due on **[Due Date]** (Net 15). I know invoices can easily get buried during busy weeks, so I have re-attached it below alongside the online card/ACH link: [Payment Link].
+Invoice 1042 for £650 is due today, 30 April 2026. If payment has already been sent, thank you, and please ignore this reminder.
 
-Could you let me know when payment is scheduled to go out?
+Payment can be made by bank transfer using the details on the invoice. Please let me know if there is anything you need from me.
 
-Thanks,  
-Northstar Photo Studio
+Thank you,
+[Your name]
 
-### Email 3: Firm Follow-Up (14 Days Past Due)
-**Subject:** Action needed: Invoice #[Number] now 14 days overdue
+### Reminder 3: Overdue
+Subject: Overdue invoice 1042
 
-Hi [Client Name],
+Hi [Name],
 
-Invoice **#[Number]** for **$[Amount]** (due **[Due Date]**) is now 14 days past due. Per our standard studio terms, we pause delivery on upcoming shoots while a balance remains more than two weeks overdue.
+Invoice 1042 for £650 was due on 30 April 2026 and appears to be unpaid. Could you let me know when payment is expected?
 
-Please submit payment via [Payment Link] or reply with the exact date we can expect it so we can keep your upcoming schedule on track. If this has already been sent, please share the confirmation number.
+If there is an issue with the invoice or payment, please tell me so we can sort it out.
 
-Best regards,  
-Northstar Photo Studio
+Thank you,
+[Your name]
 
-### Practical Billing Tip
-Send all reminders as replies to the original invoice email thread and CC the client's billing contact if they provided one.
+### Timing and Escalation
+- Send reminder 1 on 25 April, reminder 2 on 30 April and reminder 3 on 7 May.
+- If there is still no reply, consider a polite phone call.
+- Do not add late fees, as none were agreed.

@@ -1,28 +1,33 @@
 # Example: A/B Test Hypothesis Planner
 
 ## Example input
-Testing: Meta feed ad image for an online guitar lesson membership ($29/month). Control: studio photo of an acoustic guitar on a clean white background. Variant: casual photo of a real adult beginner smiling while practicing guitar on a living room couch. Same headline, copy, and landing page. Goal: free 7-day trial signups. Budget: $40/day.
+Context: Google search ads for an online bookkeeping service. Current ad headline focuses on "Affordable bookkeeping". Idea: test a headline focused on "Bookkeeping for small shops".
+Goal: more sign-up form submissions. Data: about 1,500 ad clicks per month, about 4% submit the form. Time: 4 weeks.
 
 ## Example output
 ### Hypothesis
-**If** we replace our sterile studio guitar photo with a natural photo of an adult beginner practicing on a living room couch, **then** we expect a higher free-trial signup rate **because** prospective adult learners will more easily picture themselves fitting lessons into everyday home life.
+If the headline focuses on bookkeeping for small shops instead of affordability, the form submission rate will increase, because small shop owners may feel the service is meant for businesses like theirs.
 
 ### Test Setup
 
-| Element | Control (A) | Variant (B) |
+| Element | Control | Variant |
 | :--- | :--- | :--- |
-| Variable Changed (Image) | Studio acoustic guitar on white background | Adult beginner practicing guitar on a living room couch |
-| Ad Primary Text | Identical | Identical |
-| Ad Headline & CTA | Identical | Identical |
-| Target Audience & Placement | Identical (50/50 split) | Identical (50/50 split) |
-| Destination Landing Page | Identical | Identical |
+| Headline focus | Affordable bookkeeping | Bookkeeping for small shops |
+| Other headlines, descriptions, landing page | Unchanged | Unchanged |
 
-### Metrics & Guardrails
-- **Primary Metric:** Cost per Free 7-Day Trial Signup.
-- **Guardrail Metrics:** Link Click-Through Rate (CTR) and trial-to-paid completion quality after week one.
-- **Minimum Duration:** 10 to 14 days at $40/day ($400–$560 total spend) so both weekday and weekend behavior are captured. Do not pause early after 1–2 days of normal variance.
+### Metrics
+- Primary: form submission rate from ad clicks.
+- Secondary: click-through rate and cost per submission.
+
+### Duration and Sample
+With about 1,500 clicks per month and a 4% submission rate, expect roughly 60 submissions per month across both versions. Run the test for four weeks so each version receives enough clicks and full weekly cycles are included. If submissions remain very low, extend the test rather than deciding early.
 
 ### Decision Rules
-- **If Variant B wins clearly** (lower cost per trial with steady or higher CTR): Make B the new control and test a new headline next.
-- **If results are within ~10% (inconclusive):** Keep whichever creative is easier to refresh and test a bigger conceptual change next (such as a short 15-second lesson clip).
-- **If Control A wins:** Keep A active and note that clean product-focused visuals resonate better with this audience.
+- Adopt the variant if it has a clearly higher submission rate after the full test period.
+- Keep the control if the variant is lower or the difference is small.
+- Extend the test if results are close or traffic was lower than expected.
+
+### Risks to Results
+- Month-end or tax deadline periods may change visitor behaviour.
+- Changes to bids, budgets or the landing page during the test.
+- Low submission numbers make small differences unreliable.

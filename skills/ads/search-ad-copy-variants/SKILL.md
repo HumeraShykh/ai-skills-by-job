@@ -1,43 +1,47 @@
 ---
 name: search-ad-copy-variants
-description: "Writes strictly character-counted headlines (max 30 chars) and descriptions (max 90 chars) for responsive search ads on Google Ads or Microsoft Advertising. Use when launching a new ad group or testing fresh search ad angles."
+description: "Writes responsive search ad assets for Google Ads or Microsoft Advertising, with headlines up to 30 characters and descriptions up to 90 characters, varied across benefits, features, proof and calls to action, with character counts. Use when launching a new ad group or refreshing search ad copy for a specific keyword theme."
 ---
 
 # Search Ad Copy Variants
 
 ## When to use
-- You are setting up a new Google Ads Responsive Search Ad and need 8 to 10 distinct headlines that fit the 30-character limit.
-- Your current search ad headlines repeat the exact same phrase with minor tweaks.
-- You want clear, honest ad copy aligned tightly with your target search terms and landing page.
+- A new search ad group needs headlines and descriptions.
+- Existing ads have repetitive headlines or low ad strength.
+- You want ad copy that matches a specific keyword theme and landing page.
 
 ## Inputs to ask for
-1. Product or service offered and target location (if local).
-2. 3 to 6 main target keywords for this ad group.
-3. Key factual selling points (pricing, turnaround, free estimate, warranty, or hours).
-4. Main action on the landing page (Book Call, Get Quote, Shop Now, or Download).
+1. Keyword theme and ad group.
+2. Product or service details, offers and proof.
+3. Landing page content.
+4. Brand rules or words to avoid.
 
 ## Steps
-1. Confirm the exact character limits: 30 characters max per Headline, 90 characters max per Description.
-2. Write 9 distinct headlines grouped across 3 angles: Keyword Match (3), Specific Benefit/Fact (3), and Clear CTA/Trust (3).
-3. Write 4 distinct descriptions under 90 characters that expand on the offer without repeating headline text verbatim.
-4. Count and display the exact character count beside every single headline and description.
-5. Check that any two headlines make sense when combined automatically in a responsive search ad.
-6. Avoid trademarked competitor names, ALL CAPS shouting, or unverified superlatives ('#1 Best').
+1. Identify the keyword theme and the search intent.
+2. Write headlines up to 30 characters, including keyword-focused, benefit, feature, proof and call-to-action headlines.
+3. Write descriptions up to 90 characters that expand on the offer.
+4. Make headlines distinct so combinations read well.
+5. Match claims to the landing page.
+6. Avoid excessive capitalisation, repeated punctuation and unsupported claims.
+7. Provide character counts.
+8. Suggest pinning only when necessary, such as for required legal text.
 
 ## Output format
-Return a Markdown ad sheet with:
-- `### Headlines (Max 30 Characters)` table: `Angle | Headline | Chars`
-- `### Descriptions (Max 90 Characters)` table: `No. | Description | Chars`
-- `### Pinning & Pairing Note` (2 short sentences)
-Target length: 200 to 340 words.
+Return a Markdown ad set with:
+- `### Headlines` table: `Headline | Characters | Type`
+- `### Descriptions` table: `Description | Characters`
+- `### Notes` (bullets)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Every headline is 30 characters or fewer (including spaces).
-- [ ] Every description is 90 characters or fewer (including spaces).
-- [ ] No unverified '#1', 'guaranteed', or ALL CAPS claims appear.
-- [ ] Headlines read cleanly in any combination.
+- [ ] Headlines are 30 characters or fewer.
+- [ ] Descriptions are 90 characters or fewer.
+- [ ] Headlines vary by type.
+- [ ] Claims match the landing page.
 
 ## Avoid
-- Writing 34-character headlines that get rejected in the ad dashboard.
-- Using excessive exclamation points or misleading clickbait.
-- Promising prices or perks that do not appear on the destination landing page.
+- Exceeding character limits.
+- Repeating the same headline with minor changes.
+- Using unsupported superlatives.
+- Pinning many headlines, which limits combinations.
+- Missing details (search ad copy variants): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

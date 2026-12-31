@@ -1,23 +1,30 @@
 # Example: Tailored Cover Letter Writer
 
 ## Example input
-Role: Customer Support Specialist at BrightLeaf Books (independent audiobook subscription app). Key job requirements: empathetic written support via Zendesk, troubleshooting basic app/billing issues, documenting recurring user bugs for product team. My real background: 2 years as email/chat support rep at a meal-kit company using Zendesk (95% satisfaction rating), built a weekly bug-summary tag report that helped engineers fix a checkout coupon bug, avid audiobook listener.
+Job: Marketing Coordinator at a food company.
+Requirements: social media calendar, newsletters, event support, email marketing tools.
+My experience: 2 years as marketing assistant, wrote monthly newsletters in Mailchimp, supported 4 local food events, scheduled social posts.
+Motivation: I enjoy food brands and want to grow into campaign planning.
+Hiring manager: unknown.
 
 ## Example output
-### Tailored Cover Letter
-Dear BrightLeaf Books Hiring Team,
+### Cover Letter
+Dear Hiring Manager,
 
-As a daily audiobook listener and a two-year Zendesk support specialist, I was glad to see your opening for a Customer Support Specialist. Keeping readers connected to their books without billing or app headaches is the exact kind of practical, people-first support work I enjoy most.
+I am writing to apply for the Marketing Coordinator role at [Company]. I enjoy working with food brands and would welcome the chance to support your marketing team.
 
-In my current role supporting email and chat customers for a subscription meal-kit company, I resolve daily account, billing, and app questions in Zendesk while maintaining a 95% customer satisfaction rating. I focus on clear, calm explanations so frustrated subscribers feel heard and leave with their issue genuinely solved on the first reply whenever possible.
+In my two years as a marketing assistant, I wrote monthly newsletters using Mailchimp, helping keep customers informed about products and offers. I also scheduled social media posts and helped plan content around key dates, which gave me experience managing a content calendar.
 
-Beyond the queue, I enjoy spotting patterns that prevent repeat tickets. Last year, I set up a simple weekly Zendesk tag summary for our product engineers—that report surfaced a recurring checkout coupon bug that was affecting dozens of orders and helped the team patch it quickly. I would love to bring that same habit of structured bug reporting to BrightLeaf's product team.
+I supported four local food events, coordinating materials and helping on the day. This taught me how to organise details, work with different teams and keep events running smoothly.
 
-Thank you for taking the time to review my application. I would welcome the chance to chat about how I can support BrightLeaf listeners.
+I am interested in this role because it combines newsletters, social media and events, and because I would like to grow into campaign planning. I would bring organised support and clear writing to your team.
 
-Best regards,  
-[Your Name]
+Thank you for considering my application. I would welcome the opportunity to discuss the role.
 
-### Alignment Check
-- **Zendesk & empathetic written support:** Directly backed by two years of subscription email/chat support and a 95% satisfaction rating.
-- **Documenting bugs for product:** Demonstrated through the real weekly Zendesk tag report and coupon-bug fix.
+Kind regards,
+[Your name]
+
+### Details to Personalise
+- Company name and hiring manager name, if known.
+- A specific reason you like this company's products or work.
+- Any results from newsletters or events, if known.

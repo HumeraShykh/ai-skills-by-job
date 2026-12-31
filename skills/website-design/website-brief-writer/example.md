@@ -1,41 +1,52 @@
 # Example: Website Brief Writer
 
 ## Example input
-Business: Noor Catering, a small event catering service in Austin for corporate lunches and family gatherings (20–100 guests). Need a new 5-page site on Squarespace: Home, Menus, Corporate Catering, Gallery, Inquiry Form. Like simple warm photography and clean menu layouts. Already have a logo and 15 event photos; still need written copy. Budget: $1,800–$2,500. Target launch: 6 weeks.
+Business: Linden Lane Ceramics, a pottery studio running weekend workshops and selling handmade mugs.
+Current site: old one-page site, hard to update, workshop dates are out of date. Want people to book workshops online.
+Pages in mind: workshops, shop, about, contact. Has logo and brand colors; photos exist but are mixed quality.
+Budget around £2,500. Wants launch before the spring workshop season in April.
 
 ## Example output
-### 1. Project Summary
-Noor Catering provides freshly prepared catering in Austin for corporate lunches and family gatherings of 20 to 100 guests. This project covers designing and building a clean, mobile-friendly 5-page website on Squarespace to replace our outdated single-page listing.
+### Project Overview
+Linden Lane Ceramics needs a new website to replace an outdated one-page site. The main goal is to let visitors book weekend pottery workshops online, with mug sales as a secondary goal.
 
-### 2. Target Audience & Main Goal
-- **Audience:** Office managers ordering team lunches and local hosts planning family celebrations.
-- **Main Goal:** Make menus easy to browse and guide visitors to submit a catering inquiry form.
+### Goals and Audiences
+- Main goal: visitors book and pay for a workshop online.
+- Secondary goal: visitors buy handmade mugs from the shop.
+- Audience 1: people looking for a creative weekend activity or gift experience, who need dates, prices and booking.
+- Audience 2: shoppers looking for handmade ceramics, who need product photos, prices and delivery details.
 
-### 3. Pages & Features
-**Must-Have for Launch:**
-- Home (overview, photo highlights, quick inquiry CTA)
-- Menus (readable web text, not PDF-only, grouped by Corporate and Family packages)
-- Corporate Catering (delivery hours, group minimums, recurring order note)
-- Gallery (curated grid of 15 event photos)
-- Inquiry Form (event date, guest count, menu type, contact info)
+### Current Site
+- Keep: logo, brand colors, business name.
+- Change: workshop dates must be easy for the studio to update.
+- Remove: outdated workshop dates and the one-page layout.
 
-**Phase 2 (Not in Initial Quote):**
-- Online checkout or deposit payments
-- Blog or recipe section
+### Pages
 
-### 4. Visual Direction & References
-- Warm, welcoming layout that lets food photography lead.
-- Clean typography and generous white space so menu items are easy to scan on phones.
-
-### 5. Assets & Readiness
-
-| Item | Status | Owner |
+| Page | Purpose | Content Status |
 | :--- | :--- | :--- |
-| Logo files | Ready | Client (Noor Catering) |
-| 15 event photos | Ready | Client (Noor Catering) |
-| Website copy | Needed before build | Client (with designer review) |
-| Squarespace account & domain | Needs setup guidance | Designer + Client |
+| Home | Introduce the studio and lead to workshops and shop | To write |
+| Workshops | Show dates, prices and online booking | Dates exist but are outdated |
+| Shop | Sell handmade mugs | [confirm product list] |
+| About | Tell the studio's story | To write |
+| Contact | Enquiries and location | Contact details exist |
 
-### 6. Timeline & Budget
-- **Target Launch:** 6 weeks from kickoff (Week 1–2 copy & wireframe, Week 3–4 design & build, Week 5 review, Week 6 launch).
-- **Budget Range:** $1,800 to $2,500.
+### Features and Integrations
+- Online workshop booking with payment.
+- Online shop with card payments.
+- Simple editing so the studio can update workshop dates.
+
+### Content and Assets
+- Logo and brand colors: provided by the studio.
+- Photos: existing photos of mixed quality; [decide whether new photos are needed].
+- Text: [confirm who writes page text].
+
+### Budget and Timeline
+- Budget: around £2,500.
+- Timeline: launch before the spring workshop season in April.
+
+### Open Questions
+1. Which booking and payment tools should the site use?
+2. How many products will the shop list at launch?
+3. Who will write the page text?
+4. Are new photos part of the budget?

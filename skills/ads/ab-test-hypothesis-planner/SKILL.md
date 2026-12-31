@@ -1,42 +1,50 @@
 ---
 name: ab-test-hypothesis-planner
-description: "Designs a disciplined single-variable ad or landing-page test with a clear hypothesis, control vs. variant setup, primary metric, and stopping rules. Use when planning split tests so small ad budgets produce clear lessons instead of noisy guesswork."
+description: "Designs a single-variable ad or landing page test with a clear hypothesis, control and variant, primary metric, minimum run time and decision rules set before launch. Use when planning split tests so results lead to clear lessons instead of reacting to early or noisy data."
 ---
 
 # A/B Test Hypothesis Planner
 
 ## When to use
-- You want to test a new ad headline, image, or landing-page button without changing five things at once.
-- Past tests ended with 'not sure which one actually worked' because there was no clear success metric.
-- You have a modest budget and need a realistic test plan.
+- You want to test a change to an ad, headline, image or landing page.
+- Past tests were stopped early or changed several things at once.
+- A team needs a written test plan before spending budget.
 
 ## Inputs to ask for
-1. What you are testing (ad creative, ad copy, audience, or landing page element).
-2. Current control (what is running now) and the exact single change you want to test.
-3. Primary goal (click-through rate, leads, or purchases) and rough weekly budget or traffic volume.
+1. What you want to improve and why.
+2. The element to test and the proposed change.
+3. Current traffic or impressions and conversion data, if available.
+4. Budget and time available.
 
 ## Steps
-1. Write a crisp If-Then-Because hypothesis isolating exactly one variable.
-2. Define Control (A) and Variant (B) side by side, explicitly listing everything kept identical.
-3. Select one Primary Success Metric and 1 to 2 Guardrail Metrics (so a clickbait win does not hurt lead quality).
-4. Set a realistic minimum test window (at least 7 full days to smooth weekday/weekend swings) and note sample-size caution for low-traffic accounts.
-5. Define concrete 'What We Do Next' outcomes for Win, Tie, or Loss before the test starts.
+1. Write the hypothesis: if we change X, we expect Y to change, because Z.
+2. Choose one variable to change between control and variant.
+3. Choose one primary metric tied to the goal, and secondary metrics for context.
+4. Estimate how much traffic is needed to detect a meaningful difference, using baseline rates if available.
+5. Set a minimum run time covering full weekly cycles, usually at least one to two weeks.
+6. Define decision rules before launch: what result leads to adopting, rejecting or extending the test.
+7. List factors that could distort results, such as seasonality or overlapping campaigns.
+8. Plan how results will be recorded.
 
 ## Output format
-Return a Markdown test card with:
-- `### Hypothesis` (If / Then / Because statement)
-- `### Test Setup` table with columns: `Element | Control (A) | Variant (B)`
-- `### Metrics & Guardrails` (Primary metric, Guardrail, Minimum duration)
-- `### Decision Rules` (3 bullets: If B Wins / If Inconclusive / If A Wins)
-Target length: 200 to 340 words.
+Return a Markdown test plan with:
+- `### Hypothesis`
+- `### Test Setup` table: `Element | Control | Variant`
+- `### Metrics` (primary and secondary)
+- `### Duration and Sample`
+- `### Decision Rules` (bullets)
+- `### Risks to Results` (bullets)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Exactly one variable changes between Control and Variant.
-- [ ] One primary metric is chosen rather than five competing metrics.
-- [ ] Minimum test window spans at least a full week.
-- [ ] Caution about low sample sizes is noted honestly.
+- [ ] The hypothesis includes a reason.
+- [ ] Only one variable changes.
+- [ ] The primary metric matches the goal.
+- [ ] Decision rules are set before launch.
 
 ## Avoid
-- Changing the image, headline, audience, and landing page all in the same test.
-- Calling a winner after 24 hours and 15 clicks.
-- Promising guaranteed conversion lifts.
+- Testing several changes at once.
+- Stopping a test as soon as one variant leads.
+- Choosing metrics after seeing results.
+- Promising that a variant will win.
+- Missing details (ab test hypothesis planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

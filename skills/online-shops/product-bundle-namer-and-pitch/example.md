@@ -1,28 +1,28 @@
 # Example: Product Bundle Namer and Pitch
 
 ## Example input
-Store: Cedar & Steam (natural bath goods). Items: 1) Eucalyptus Shower Steamers 6-pack ($18), 2) Oat & Chamomile Bar Soap ($10), 3) Woven Sisal Exfoliating Washcloth ($8), 4) Cotton Drawstring Gift Bag (included free, $0). Bundle price: $30. Target buyer: easy, thoughtful gift for teachers, hosts, or busy parents.
+Products: linen duvet cover (£120), two linen pillowcases (£40 together).
+Bundle price: £145.
+Occasion: new home gift.
+Tone: calm.
 
 ## Example output
-### 3 Bundle Name Options
-- **The Evening Unwind Shower Set** — Clear, gift-ready, and tells shoppers immediately it works without a bathtub.
-- **Eucalyptus & Oat Refresh Gift Kit** — Leads directly with the scents and ingredients shoppers search for.
-- **The 10-Minute Shower Spa Bundle** — Highlights the practical benefit for busy parents and hosts.
+### Bundle Name Options
+- Linen Bed Set
+- New Home Linen Bundle
+- Linen Duvet and Pillowcase Set
 
 ### Bundle Pitch
-An easy, ready-to-wrap gift for anyone who rarely has time for a full bath. Pairing our eucalyptus shower steamers with gentle oat soap and a woven sisal cloth turns an everyday five-minute shower into a calm reset—and saves $6 compared to buying each piece separately.
+A simple way to dress a bed in matching linen. This set includes a linen duvet cover and two linen pillowcases, making it a thoughtful gift for a new home or a refresh for your own bedroom.
 
-### What Is Inside & Savings Breakdown
+### What Is Inside
+- 1 linen duvet cover
+- 2 linen pillowcases
 
-| Item | Details | Individual Price |
-| :--- | :--- | :--- |
-| Eucalyptus Shower Steamers | 6-pack aromatic shower tablets | $18 |
-| Oat & Chamomile Bar Soap | Gentle, everyday cleansing bar | $10 |
-| Woven Sisal Washcloth | Natural exfoliating bath cloth | $8 |
-| Cotton Drawstring Gift Bag | Reusable gift pouch | Included |
-| **Standalone Total** | | **$36** |
-| **Bundle Price** | **Save $6 (17% off)** | **$30** |
+### Value Explanation
+Bought separately, the duvet cover (£120) and two pillowcases (£40) cost £160. The bundle price is £145, which is £15 less than buying the items separately.
 
-### Ideal For
-- Thoughtful thank-you gifts for teachers, neighbors, or weekend hosts.
-- Anyone with a walk-in shower who cannot use traditional bath bombs.
+### Gift and Occasion Notes
+- Suitable as a new home gift, as the set covers the main bed linen pieces.
+- If offering gift wrapping, mention it near the bundle price [confirm gift wrapping option].
+- Suggest adding the available sizes and colours from the product options so buyers can choose before adding the bundle to their cart.

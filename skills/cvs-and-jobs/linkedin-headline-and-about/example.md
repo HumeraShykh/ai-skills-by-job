@@ -1,23 +1,26 @@
 # Example: LinkedIn Headline and About
 
 ## Example input
-Target role: Junior Data Analyst (remote or Chicago). Real background: recent Economics graduate, 1-year internship analyzing retail inventory and sales data using Excel, SQL, and Tableau; built a weekly stockout tracker that saved store managers ~3 hours/week; completed a capstone project cleaning city transit ridership data in Python. Job seeking.
+Current: graphic designer with 4 years of experience at a small agency, working on branding and packaging for food businesses.
+Target: freelance branding projects for small food and drink brands.
+Tone: friendly and professional.
 
 ## Example output
-### 3 Headline Options (Max 220 Chars)
-1. `Junior Data Analyst | SQL, Excel, Tableau & Python | Retail Operations & Reporting` (82 chars)
-2. `Data Analyst (SQL, Tableau, Excel) | Turning Messy Operations Data into Clear Weekly Reports | Chicago / Remote` (111 chars)
-3. `Economics Graduate & Junior Data Analyst | SQL, Excel, Tableau, Python | Inventory & Business Reporting` (103 chars)
+### Headline Options
 
-### First-Person About Section
-I enjoy turning messy spreadsheets and raw databases into clear, reliable reports that help teams make calmer weekly decisions.
+| Headline | Characters |
+| :--- | :--- |
+| Graphic Designer \| Branding and Packaging for Food and Drink Brands | 66 |
+| Freelance Brand Designer Helping Small Food and Drink Brands Build Clear, Memorable Identities | 92 |
+| Graphic Designer with 4 Years in Branding and Packaging \| Open to Freelance Food and Drink Projects | 98 |
 
-After graduating in Economics, I spent a year as a retail analytics intern working closely with store operations data. During that internship, I built a weekly stockout tracker in Excel and SQL that saved store managers roughly three hours of manual reporting each week. I also completed an independent capstone analyzing Chicago transit ridership trends using Python and Tableau.
+### About Section
+I am a graphic designer with four years of experience at a small agency, where I work on branding and packaging projects for food businesses.
 
-**Core Tools & Skills:**  
-SQL · Microsoft Excel (Pivot Tables, XLOOKUP, Power Query) · Tableau · Python (pandas) · Data Cleaning & Weekly KPI Reporting
+I enjoy turning a brand's story into clear visual identities, from logos and colour palettes to packaging that stands out on the shelf. Working with food businesses has taught me how important it is for packaging to communicate flavour, quality and personality quickly.
 
-I am currently looking for a **Junior Data Analyst** role in Chicago or remote where I can support operations, retail, or product teams. Feel free to connect or send a message if you are hiring or want to chat about data projects.
+I am now taking on freelance branding projects with small food and drink brands. If you are building or refreshing a brand, feel free to connect or send me a message.
 
-### Quick Profile Polish Tip
-Pin a screenshot or short 2-slide summary of your Chicago transit capstone project in LinkedIn's **Featured** section so recruiters can see your clean Tableau charts in one click.
+### Notes
+- Add a portfolio link to the Featured section.
+- Mention specific projects only if you have permission to share them.

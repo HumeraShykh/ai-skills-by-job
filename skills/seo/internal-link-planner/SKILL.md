@@ -1,41 +1,47 @@
 ---
 name: internal-link-planner
-description: "Suggests logical internal link pairings and natural anchor text across a website's existing pages so visitors and search crawlers discover related content easily. Use when auditing a blog or small-business site with isolated pages."
+description: "Suggests useful internal links between a website's existing pages, with descriptive anchor text, placement and priority, and flags orphan pages and links that compete with each other. Use when auditing a blog or small-business site where related pages are not connected or important pages are hard to reach."
 ---
 
 # Internal Link Planner
 
 ## When to use
-- You have 10 to 40 pages or blog posts that barely link to each other.
-- Your most important service or product pages have very few internal links pointing to them.
-- You want natural anchor text suggestions instead of generic 'click here' or spammy exact-match links.
+- Related articles or service pages do not link to each other.
+- Important pages receive few internal links or are only reachable from the menu.
+- Existing links use vague anchor text such as click here.
 
 ## Inputs to ask for
-1. A list of your site's existing page titles and URLs/slugs (8 to 40 pages).
-2. Which 2 to 5 pages are your highest-priority money, service, or cornerstone pages.
-3. Optional note on which pages currently get the most traffic.
+1. A list of pages with titles and short descriptions or URLs.
+2. The most important pages for visitors or the business.
+3. Existing internal links, if known.
+4. Site structure notes, such as categories.
 
 ## Steps
-1. Map topical relationships across the provided URLs, spotting orphan or weakly linked pages.
-2. Identify 8 to 15 high-value internal link pairings from relevant supporting articles to priority pages and between sibling guides.
-3. Write natural, descriptive anchor text (2 to 5 words) that fits smoothly inside a normal sentence.
-4. Specify roughly where on the source page each link belongs (intro, relevant section, or related-reading box).
-5. Vary anchor text slightly so multiple pages do not all point with the exact same robotic phrase.
-6. Flag any missing bridge pages if two topics have an obvious gap.
+1. Group pages by topic or visitor journey.
+2. Identify important pages and check how many relevant pages link to them.
+3. Find orphan pages with no internal links from other content.
+4. Suggest links where the target genuinely helps the reader of the source page.
+5. Write anchor text that describes the target page, using natural variations.
+6. Suggest placement within relevant body text rather than only at the end.
+7. Avoid adding so many links that they distract from reading.
+8. Prioritise links by usefulness to readers and importance of the target page.
 
 ## Output format
-Return a Markdown linking plan with:
-- `### Recommended Internal Links` table with columns: `Source Page | Link To (Target) | Suggested Anchor Text | Placement Note`
-- `### Priority Page Check` (2 to 3 bullets summarizing how priority pages are supported)
-Target length: 220 to 380 words.
+Return a Markdown plan with:
+- `### Link Review` (2 sentences)
+- `### Suggested Links` table: `Priority | Source Page | Target Page | Anchor Text | Placement`
+- `### Orphan or Underlinked Pages` (bullets)
+Target length: 200 to 400 words.
 
 ## Quality checklist
-- [ ] Every source and target URL comes strictly from the user's supplied list.
-- [ ] Anchor text is natural, descriptive, and varied.
-- [ ] Priority pages receive contextual links from genuinely relevant pages.
-- [ ] No irrelevant forced links are recommended.
+- [ ] Each suggested link helps the reader of the source page.
+- [ ] Anchor text describes the target page.
+- [ ] Orphan or underlinked pages are identified.
+- [ ] Links are prioritised.
 
 ## Avoid
-- Inventing URLs that do not exist on the user's site.
-- Using generic anchor text like 'read more' or 'this article'.
-- Linking unrelated topics just to increase link counts.
+- Adding links only to pass ranking signals without reader value.
+- Using the same exact-match anchor everywhere.
+- Linking unrelated pages.
+- Overloading pages with links.
+- Missing details (internal link planner): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

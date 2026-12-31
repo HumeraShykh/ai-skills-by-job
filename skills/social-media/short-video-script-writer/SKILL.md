@@ -1,43 +1,47 @@
 ---
 name: short-video-script-writer
-description: "Writes a tight 30-to-60-second vertical video script for Reels, TikTok, or YouTube Shorts with timed visual cues, spoken lines, and on-screen text. Use when filming quick tips, demos, or behind-the-scenes clips."
+description: "Writes a timed 15 to 60 second vertical video script for Reels, TikTok or Shorts, with a clear opening hook, spoken lines, on-screen text, shot notes and a closing action. Use when filming quick tips, demonstrations, product walkthroughs or behind-the-scenes clips."
 ---
 
 # Short Video Script Writer
 
 ## When to use
-- You want to film a quick tip or product demo without rambling on camera.
-- You need clear B-roll and on-screen caption cues alongside spoken dialogue.
-- Your past short videos took 10 seconds to get to the point and lost viewers early.
+- You want to turn one tip or idea into a short vertical video.
+- A video draft takes too long to get to the point.
+- You need a shot list before filming.
 
 ## Inputs to ask for
-1. Topic or tip for the video.
-2. Target duration (30, 45, or 60 seconds).
-3. Filming style (talking head, hands-on demo, voiceover over B-roll, or screen recording).
-4. One simple closing action (save, follow, comment, or check link).
+1. The topic or tip and the audience.
+2. Platform and target length.
+3. Visuals available, such as product, location or screen recording.
+4. Desired action at the end.
 
 ## Steps
-1. Calculate spoken word budget (roughly 2.2 to 2.5 words per second: ~75 words for 30s, ~130 words for 60s).
-2. Write a crisp 0-to-3-second visual + spoken hook that shows the problem or end result immediately.
-3. Structure the middle into 2 to 3 fast, concrete beats with clear camera/B-roll directions.
-4. Pair each beat with short on-screen text (max 6 words) for silent viewers.
-5. Write a natural 3-to-5-second closing line with one clear action.
-6. Read spoken lines aloud mentally to make sure they sound natural, not scripted.
+1. Choose one point for the video.
+2. Write an opening hook in the first two or three seconds that states the point or problem.
+3. Plan spoken lines that are short and conversational.
+4. Add on-screen text that supports the spoken lines.
+5. Add shot notes for each segment.
+6. Time the script to the target length, about 2.5 words per second for speech.
+7. End with one clear action, such as saving or trying the tip.
+8. Suggest captions for accessibility.
 
 ## Output format
 Return a Markdown script with:
-- `### Script Details` (target length, word count, filming style)
-- `### Timed Shot-by-Shot Script` table with columns: `Time | Visual / Action | Spoken Line | On-Screen Text`
-- `### Caption & Filming Tip` (2 short bullets)
-Target length: 180 to 340 words.
+- `### Video Goal` (1 sentence)
+- `### Script` table: `Time | Shot | Spoken Line | On-Screen Text`
+- `### Caption`
+Target length: 180 to 400 words.
 
 ## Quality checklist
-- [ ] Spoken word count realistically fits the target duration.
-- [ ] First 3 seconds immediately state or show what the viewer gets.
-- [ ] On-screen text is brief and readable on a phone.
-- [ ] Tone sounds spoken and natural, not like an essay.
+- [ ] The hook appears in the first seconds.
+- [ ] The script covers one point.
+- [ ] Timing fits the target length.
+- [ ] Captions are suggested.
 
 ## Avoid
-- Opening with 'Hey guys, welcome back to my channel, today I want to talk about...'.
-- Cramming 250 spoken words into a 45-second script.
-- Using complex studio shots when the user films solo on a phone.
+- Starting with a long introduction.
+- Cramming several tips into one short video.
+- Using misleading hooks.
+- Relying on sound alone without on-screen text.
+- Missing details (short video script writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

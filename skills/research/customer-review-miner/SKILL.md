@@ -1,44 +1,49 @@
 ---
 name: customer-review-miner
-description: "Analyzes pasted public customer reviews for your own or similar products to surface recurring praise, pain points, and exact customer phrasing. Use when improving a product, writing clearer FAQ copy, or diagnosing return reasons."
+description: "Analyses pasted customer reviews for your own or comparable products to find recurring praise, complaints, feature requests and exact customer wording, with counts and representative quotes. Use when improving a product or listing, writing FAQ or product copy, or understanding returns and complaints."
 ---
 
 # Customer Review Miner
 
 ## When to use
-- You pasted 15 to 50 reviews from your store or product category and want clear patterns fast.
-- You want to learn the exact words real buyers use to describe benefits and frustrations.
-- You need concrete product or listing improvements backed by real feedback.
+- You have a set of reviews and want to know which themes come up most.
+- Product copy or FAQs should use the words customers actually use.
+- Returns or complaints are rising and you want to see the reasons customers give.
 
 ## Inputs to ask for
-1. The pasted customer reviews (text provided directly by the user; do not instruct scraping).
-2. What product or service category the reviews belong to.
-3. Your goal (improve product, update product page copy, or reduce returns).
+1. The reviews, pasted as text, with star ratings if available.
+2. Whether the reviews are for your product or comparable products.
+3. The question you want answered, such as reasons for returns.
+4. Any known product changes and when they happened.
 
 ## Steps
-1. Count the total number of pasted reviews and group them by sentiment (Positive, Mixed, Negative).
-2. Extract the top 3 to 4 recurring praise points with mention counts.
-3. Extract the top 3 to 4 recurring complaints or unmet expectations with mention counts.
-4. Pull 4 to 6 exact customer phrases ('voice of customer' language) useful for honest product descriptions or FAQs.
-5. Translate the top complaints into 3 concrete, actionable fixes (listing clarity, packaging, or product tweak).
-6. Remind the user never to copy reviews from other brands or fabricate testimonials.
+1. Remove duplicates and reviews that are clearly unrelated or spam, and note how many were removed.
+2. Read all reviews once before coding, to see the range of topics.
+3. Tag each review with one or more themes, such as quality, delivery, sizing, instructions or service.
+4. Separate praise, complaints and requests within each theme.
+5. Count reviews per theme and show counts against the total analysed.
+6. Pick short representative quotes for each theme, copied exactly.
+7. Note differences by rating or date if product changes are known.
+8. Turn findings into practical implications, without claiming causes the reviews do not support.
 
 ## Output format
 Return a Markdown analysis with:
-- `### Review Snapshot` (count + sentiment split)
-- `### What Buyers Praise` (3 to 4 bullets with counts)
-- `### Recurring Pain Points` (3 to 4 bullets with counts)
-- `### Exact Customer Phrasing` (4 short verbatim phrases)
-- `### Actionable Improvements` (3 numbered recommendations)
-Target length: 220 to 380 words.
+- `### Overview` (reviews analysed, removed, and main finding)
+- `### Themes` table: `Theme | Praise Count | Complaint Count | Representative Quote`
+- `### Customer Language` (phrases customers use)
+- `### Implications` (bullets)
+- `### Limits` (bullets)
+Target length: 220 to 420 words.
 
 ## Quality checklist
-- [ ] All counts match the pasted reviews accurately.
-- [ ] Customer phrasing quotes come verbatim from the provided text.
-- [ ] Recommendations tie directly to the specific complaints found.
-- [ ] No scraping instructions or fake-review tactics are included.
+- [ ] Counts are based only on the pasted reviews.
+- [ ] Quotes are copied exactly.
+- [ ] Praise and complaints are separated.
+- [ ] Limits of the sample are stated.
 
 ## Avoid
-- Generalizing beyond the pasted sample size.
-- Suggesting users paste competitor reviews onto their own product page.
-- Ignoring 'mixed' 3-star and 4-star reviews where the sharpest fixes often live.
+- Treating reviews as representative of all customers.
+- Inventing reviews or quotes.
+- Ignoring negative reviews that conflict with expectations.
+- Collecting reviews in ways that break a site's terms.
+- Missing details (customer review miner): list them; still draft from supplied facts; mark gaps [confirm ...].

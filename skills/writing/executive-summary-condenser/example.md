@@ -1,20 +1,31 @@
 # Example: Executive Summary Condenser
 
 ## Example input
-Audience: Small clinic owner. Source notes: We compared our current paper intake forms with a digital tablet intake system across 140 patient visits over 3 weeks. Paper forms averaged 9 minutes for patients to complete and 4 minutes for front-desk staff to retype into our scheduling software, with 18% of forms having illegible handwriting or missing fields. The tablet option costs $85/month plus $600 one-time for two tablets. In our test, digital intake cut patient completion to 5 minutes, eliminated retyping, and reduced missing fields to 2%. Main drawbacks: 12 older patients preferred paper and staff needed 1 hour of training. Recommendation: adopt tablets as default while keeping paper clipboards available on request, starting next month.
+Document: internal report on staff survey at a 60-person logistics company (summary of notes).
+Findings: 48 of 60 staff responded. 62% satisfied with workload, 35% satisfied with communication from management. Main complaints: shift changes announced late, unclear who to ask about rota issues. Positive: team support rated highly.
+Recommendations in report: publish rotas 3 weeks ahead; name a rota contact per shift; monthly team briefing.
+Decision needed: approve rota changes from next quarter. Limitation: night shift response rate lower (14 of 22).
 
 ## Example output
-### Bottom Line
-Switching to digital tablet intake as our default—while keeping paper clipboards available for patients who prefer them—will save roughly 4 minutes of front-desk retyping per visit and cut incomplete forms sharply. Total cost is $600 upfront plus $85 per month.
+### Purpose
+This report summarises the staff survey at a 60-person logistics company and asks leadership to approve rota changes from next quarter.
 
 ### Key Findings
-- **Faster check-in:** Across 140 test visits over three weeks, patient form time dropped from 9 minutes on paper to 5 minutes on tablets.
-- **Less admin work:** Front-desk staff previously spent 4 minutes per visit retyping paper sheets; digital forms removed manual entry.
-- **Cleaner records:** Missing fields and illegible handwriting dropped from 18% on paper to 2% on tablets.
+- 48 of 60 staff responded to the survey.
+- 62% of respondents were satisfied with their workload.
+- 35% of respondents were satisfied with communication from management.
+- The main complaints were shift changes announced late and uncertainty about who to ask about rota issues.
+- Team support was rated highly.
+- The night shift had a lower response rate, with 14 of 22 staff responding.
 
-### Trade-Offs & Risks
-- **Patient preference:** 12 older patients in the trial preferred paper, so keeping a small supply of clipboards is necessary.
-- **Upfront setup:** Requires $600 for two tablets, $85/month for software, and one hour of staff training.
+### Recommendations
+1. Publish rotas three weeks ahead, addressing complaints about late shift changes.
+2. Name a rota contact for each shift, addressing uncertainty about who to ask.
+3. Hold a monthly team briefing to improve communication from management.
 
-### Recommended Next Step
-Approve the $600 tablet purchase and $85/month subscription this week so staff can complete the 1-hour training and launch default tablet intake on the first of next month.
+### Decisions Needed
+- Approve the rota changes to start from next quarter.
+
+### Risks and Limitations
+- Night shift views may be underrepresented because only 14 of 22 night shift staff responded.
+- The report does not state owners or deadlines for the recommendations.

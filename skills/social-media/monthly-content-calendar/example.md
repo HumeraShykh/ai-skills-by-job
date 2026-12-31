@@ -1,29 +1,36 @@
 # Example: Monthly Content Calendar
 
 ## Example input
-Business: Willow & Clay, handmade stoneware ceramics shop. Platform: Instagram. Frequency: 3 posts per week (Mon, Wed, Fri). Pillars: Studio Process, Care & Styling Tips, Shop Drops. Upcoming: Small mug restock on Friday of Week 4.
+Business: independent bookshop. Platforms: Instagram, 3 posts a week. Themes: staff picks, events, behind the scenes, new arrivals.
+Key dates: poetry evening on 21 March, children's story hour starts 7 March. Month: March 2026.
 
 ## Example output
-### Monthly Mix
-- **Cadence:** 3 Instagram posts per week (12 total) — Mondays, Wednesdays, Fridays.
-- **Balance:** 5 Studio Process, 4 Care & Styling Tips, 3 Shop Drop / Restock posts.
+### Calendar Overview
+The calendar plans three Instagram posts per week for March 2026, with staff picks, events, behind the scenes and new arrivals. Event posts are placed before the story hour launch and poetry evening.
 
-### 4-Week Schedule
+### Content Themes
+- Staff picks
+- Events
+- Behind the scenes
+- New arrivals
 
-| Week & Day | Platform | Pillar | Format | Specific Post Idea | Goal |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| W1 Mon | Instagram | Studio Process | Short Reel | 20-second wheel-throwing clip shaping mug handles from scratch. | Build Trust |
-| W1 Wed | Instagram | Care & Styling | Carousel | 4 tips to keep handmade stoneware mugs chip-free for years. | Educate |
-| W1 Fri | Instagram | Studio Process | Photo | Close-up of 3 glaze test tiles asking followers which shade they prefer. | Spark Conversation |
-| W2 Mon | Instagram | Care & Styling | Photo | Morning coffee table setup showing how speckled clay pairs with linen. | Build Trust |
-| W2 Wed | Instagram | Studio Process | Short Reel | Trimming leather-hard bowls and explaining why drying takes a full week. | Educate |
-| W2 Fri | Instagram | Shop Drops | Photo | Tease the upcoming Week 4 mug batch cooling before bisque firing. | Build Anticipation |
-| W3 Mon | Instagram | Care & Styling | Carousel | Dishwasher vs. hand-washing handmade ceramics: honest answers. | Educate |
-| W3 Wed | Instagram | Studio Process | Short Reel | Dipping mugs into speckled oat glaze—before vs. after kiln color shift. | Build Trust |
-| W3 Fri | Instagram | Studio Process | Photo | Behind-the-scenes packaging bench showing plastic-free shipping wrap. | Build Trust |
-| W4 Mon | Instagram | Shop Drops | Carousel | Preview the exact 4 mug styles, capacities (oz), and prices for Friday's restock. | Drive Inquiry |
-| W4 Wed | Instagram | Care & Styling | Photo | Quick gift-wrapping idea pairing a stoneware mug with local coffee beans. | Educate |
-| W4 Fri | Instagram | Shop Drops | Short Reel | Unloading the finished kiln and announcing the live mug restock link in bio. | Drive Inquiry |
+### Four-Week Calendar
 
-### Batching Tip
-Film two quick phone clips during your normal Monday throwing and glazing sessions so you never have to stop studio work just to make content. Write all captions for two weeks at a time on Sunday afternoon.
+| Week | Date | Platform | Theme | Post Idea | Format | Goal |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | 3 March | Instagram | Events | Announce children's story hour starting Saturday 7 March | Image post | Let families know about the new event |
+| 1 | 5 March | Instagram | Staff picks | Staff pick: a gardening memoir, with a short reason | Photo of book and bookseller | Share personal recommendations |
+| 1 | 7 March | Instagram | Behind the scenes | Photos from the first story hour | Carousel | Show the event atmosphere |
+| 2 | 10 March | Instagram | New arrivals | Three new fiction arrivals this week | Carousel | Highlight new books |
+| 2 | 12 March | Instagram | Events | Introduce the poetry evening on 21 March and the readers | Image post | Build interest in the event |
+| 2 | 14 March | Instagram | Behind the scenes | How the team chooses window displays | Short video | Share shop life |
+| 3 | 17 March | Instagram | Staff picks | Staff pick for readers who enjoy short stories | Photo and caption | Offer reading ideas |
+| 3 | 19 March | Instagram | Events | Reminder: poetry evening this Saturday | Image post | Remind followers about the event |
+| 3 | 21 March | Instagram | Behind the scenes | Setting up for the poetry evening | Stories | Show event preparation |
+| 4 | 24 March | Instagram | New arrivals | New children's books for spring | Carousel | Reach families |
+| 4 | 26 March | Instagram | Staff picks | Staff pick: a book for a rainy weekend | Photo and caption | Encourage visits |
+| 4 | 28 March | Instagram | Behind the scenes | A week of story hour moments | Carousel | Build community |
+
+### Notes
+- Leave room for timely posts, such as unexpected deliveries or local events.
+- Share photos of attendees only with permission.

@@ -1,25 +1,42 @@
 # Example: FAQ Section Builder
 
 ## Example input
-Business: online portrait illustration shop (Pencil & Porch). Real questions: How long does a drawing take? (5–7 business days). Can I request changes? (Yes, 2 free revision rounds). Do you ship prints or digital files? (High-res digital PDF/PNG by default; optional printed poster ships in US for $18). What kind of photo should I send? (Clear, well-lit photo; can combine 2 separate photos into one portrait). Refund policy? (Full refund before sketching starts; once sketching begins, no refund since it is custom art).
+Business: Pawprint Dog Walking, a solo dog walker in Leeds. Page: services page.
+Questions from clients: Do you walk dogs in groups? Are you insured? What happens if it rains? Can you do puppy visits?
+How do I pay? Do you cover Headingley? What if my dog is nervous around other dogs?
+Facts: group walks up to 4 dogs; fully insured; walks go ahead in rain unless there is a weather warning; puppy visits are 20 minutes;
+payment by bank transfer monthly; covers Headingley, Hyde Park and Burley. Nervous dogs get solo walks (price not given). Contact is a form on the page.
 
 ## Example output
 ### Frequently Asked Questions
 
-**How long does it take to receive my portrait?**
-Most portraits are ready in 5 to 7 business days after you send your photos. If you order a printed poster, please allow extra time for US shipping after you approve the final digital proof.
+**Walks and visits**
 
-**What kind of photo should I send?**
-Send a clear, well-lit photo where faces are easy to see. If the people or pets you want drawn are in two separate pictures, we can combine them into one portrait at no extra cost.
+**Do you walk dogs in groups?**
+Yes, group walks have up to four dogs. If your dog is nervous around other dogs, solo walks are available.
 
-**Can I ask for changes after I see the drawing?**
-Yes. Every order includes two free rounds of revisions before we finalize your files, so you can ask for adjustments to details, colors, or background touches.
+**What if my dog is nervous around other dogs?**
+Your dog can have a solo walk instead of joining a group. Solo walk prices are [confirm solo walk price].
 
-**Do I get a digital file or a physical print?**
-Every order includes high-resolution PNG and PDF digital files ready to print anywhere. If you live in the US, you can also add a physical poster print for $18 at checkout.
+**Can you book puppy visits?**
+Yes, puppy visits last 20 minutes and suit young dogs who are not ready for a full walk.
 
-**What is your refund policy?**
-You can cancel for a full refund anytime before we start sketching your portrait. Once sketching begins, orders are non-refundable because each piece is drawn by hand to order.
+**What happens if it rains?**
+Walks go ahead in the rain. A walk is only changed or cancelled if there is an official weather warning.
 
-### Still Have a Question?
-Send us a quick note through our Contact page with your photo attached, and we will let you know what works best before you order.
+**Booking and payment**
+
+**Are you insured?**
+Yes, Pawprint Dog Walking is fully insured.
+
+**Which areas do you cover?**
+Headingley, Hyde Park and Burley in Leeds.
+
+**How do I pay?**
+Payment is by bank transfer, billed monthly.
+
+### Details to Confirm
+- Price for solo walks for nervous dogs.
+
+### Contact Fallback
+If your question is not listed, send a message through the contact form on this page.

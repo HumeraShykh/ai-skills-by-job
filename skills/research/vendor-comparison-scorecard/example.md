@@ -1,30 +1,38 @@
 # Example: Vendor Comparison Scorecard
 
 ## Example input
-Buying: email newsletter tool for a 3-person online craft shop (currently 2,500 subscribers, Shopify store). Options: Tool A ($45/mo, native Shopify sync, simple editor, email support only), Tool B ($65/mo, native Shopify sync, advanced automation, live chat support), Tool C ($29/mo, requires Zapier for Shopify, basic editor, email support). Deal-breaker: under $80/month and easy enough for a non-technical owner.
+Choosing an email marketing tool for a small pottery studio. Options: Tool A, Tool B, Tool C.
+Must-have: GDPR-friendly data handling. Criteria and importance: ease of use (high), price (high), automation features (medium), template design (medium), support (low).
+Facts: A £12/month, very easy, basic automation, good templates, email support. B £20/month, moderate ease, strong automation, good templates, chat support. C £9/month, easy, basic automation, limited templates, support unknown. All meet GDPR requirement.
 
 ## Example output
-### Hard Deal-Breakers
-- Monthly cost at 2,500 subscribers must stay under $80/month (All 3 pass).
-- Non-technical owner can send weekly emails without developer help (All 3 pass, though Tool C's Zapier setup adds friction).
+### Must-Have Check
 
-### Weighted Scorecard (1 = Poor, 5 = Strong)
+| Option | Meets Must-Haves | Notes |
+| :--- | :--- | :--- |
+| Tool A | Yes | GDPR-friendly data handling confirmed |
+| Tool B | Yes | GDPR-friendly data handling confirmed |
+| Tool C | Yes | GDPR-friendly data handling confirmed |
+
+### Weighted Scores
+Scores use a 1 to 5 scale, where 5 is best.
 
 | Criterion | Weight | Tool A | Tool B | Tool C |
 | :--- | :--- | :--- | :--- | :--- |
-| Native Shopify Integration | 30% | 5 (Native) | 5 (Native) | 2 (Needs Zapier) |
-| Ease of Daily Editing | 25% | 5 (Simple editor) | 4 (`[Verify]` learning curve) | 4 (Basic editor) |
-| Monthly Price Value | 20% | 4 ($45/mo) | 3 ($65/mo) | 5 ($29/mo) |
-| Support Speed | 15% | 3 (Email only) | 5 (Live chat) | 3 (Email only) |
-| Automation Room to Grow | 10% | 3 (`[Verify]` cart flows) | 5 (Advanced) | 2 (`[Verify]`) |
-| **Weighted Total (out of 5.0)** | **100%** | **4.30** | **4.35** | **3.25** |
+| Ease of use | 30 | 5 | 3 | 4 |
+| Price | 30 | 4 | 2 | 5 |
+| Automation features | 15 | 2 | 5 | 2 |
+| Template design | 15 | 4 | 4 | 2 |
+| Support | 10 | 3 | 4 | Unknown |
+| Weighted total (out of 5) | 100 | 4.0 | 3.25 | 3.6 excluding support |
 
-### Scoring Guide (1–5)
-- **5:** Meets need natively with zero workarounds.
-- **3:** Usable with minor trade-offs or learning time.
-- **1:** Missing capability or creates ongoing friction.
+### Summary
+- Tool A: strong ease of use and good templates at a mid price; basic automation. Weighted total 4.0.
+- Tool B: strongest automation and chat support, but highest price and moderate ease of use. Weighted total 3.25.
+- Tool C: lowest price and easy to use, but limited templates; support is unknown.
+- If automation mattered more, Tool B could move closer to Tool A.
 
-### Questions for Finalists (Tool A vs. Tool B)
-- What does pricing jump to when our list grows from 2,500 to 5,000 subscribers?
-- Are abandoned-cart and post-purchase Shopify emails included on the base tier?
-- Can we export our subscriber list and tags cleanly if we ever switch?
+### Next Steps
+- Ask Tool C about support options.
+- Try free trials of Tool A and Tool C with a real newsletter draft.
+- Confirm current prices before deciding.

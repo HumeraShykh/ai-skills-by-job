@@ -1,26 +1,31 @@
 # Example: Search Intent Classifier
 
 ## Example input
-Website: online ergonomic office chair shop. Keywords: how to adjust office chair height, best ergonomic chair for petite people, buy mesh desk chair online, ergonomic chair vs kneeling chair, lower back pain sitting at desk, Herman Miller Aeron alternative, free shipping desk chairs.
+Website: online store selling reusable water bottles. Keywords:
+reusable water bottle, best reusable water bottles, stainless steel water bottle 1 litre, how to clean a reusable water bottle, water bottle with straw, buy insulated water bottle, Hydroflask vs reusable bottles, are plastic water bottles safe, water bottle for hiking.
 
 ## Example output
-### Intent Classification Table
+### Intent Summary
+The list includes buying queries, comparison queries and informational questions. Product and category pages suit buying intent, while guides suit cleaning and safety questions.
 
-| Keyword | Primary Intent | Recommended Page Format | Group With |
-| :--- | :--- | :--- | :--- |
-| how to adjust office chair height | Informational | Step-by-step setup guide with diagram | Standalone help guide |
-| lower back pain sitting at desk | Informational | Educational posture & ergonomics article | Link naturally to chair sizing guide |
-| best ergonomic chair for petite people | Commercial | Curated buying guide + product specs | Petite buyer guide |
-| ergonomic chair vs kneeling chair | Commercial | Side-by-side comparison article | Comparison hub |
-| Herman Miller Aeron alternative | Commercial | Honest feature & price comparison page | Comparison hub |
-| buy mesh desk chair online | Transactional | Mesh Desk Chairs collection/category page | Combine with `free shipping desk chairs` |
-| free shipping desk chairs | Transactional | Collection page shipping callout & FAQ | Same main category page |
+### Keyword Groups
 
-### Consolidation Notes
-- Do not build a separate page for `free shipping desk chairs`; highlight free shipping clearly in the title, subheading, and filter bar of your main Desk Chairs category page.
-- Keep `how to adjust office chair height` purely helpful with zero pushy popups, and add one quiet internal link to your adjustable chair collection.
+| Group | Keywords | Intent | Suggested Page Type | Existing or New |
+| :--- | :--- | :--- | :--- | :--- |
+| Reusable bottles | reusable water bottle | Commercial or transactional, mixed | Category page | Check existing category |
+| Comparisons | best reusable water bottles, Hydroflask vs reusable bottles | Commercial investigation | Comparison or buying guide | New |
+| Stainless steel | stainless steel water bottle 1 litre | Transactional | Product or filtered category page | Check existing products |
+| Straw bottles | water bottle with straw | Transactional | Filtered category page | Check existing filters |
+| Insulated bottles | buy insulated water bottle | Transactional | Category page | Check existing category |
+| Hiking | water bottle for hiking | Commercial investigation | Use-case guide or collection | New |
+| Cleaning | how to clean a reusable water bottle | Informational | How-to guide | New |
+| Safety | are plastic water bottles safe | Informational | Explainer article | New |
 
-### Priority Starting Pages
-- **Mesh Desk Chairs Category Page:** Captures direct buyers ready to compare models and shipping terms.
-- **Petite Ergonomic Chair Guide:** Serves a specific underserved buyer group looking for seat-depth measurements.
-- **Ergonomic Chair vs. Kneeling Chair:** Answers a common pre-purchase question cleanly.
+### Mixed or Unclear Intent
+- "reusable water bottle" may show category pages, product pages and guides; check the results before choosing.
+- "water bottle for hiking" could be a collection or a guide.
+
+### Priorities
+- Start with category and product pages for transactional queries, as they match the store's sales goal.
+- Add the cleaning guide to support customers and link to product pages.
+- Write the comparison guide after checking which products can be compared fairly.

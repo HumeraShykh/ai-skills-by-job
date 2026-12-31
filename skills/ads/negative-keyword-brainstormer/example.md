@@ -1,23 +1,25 @@
 # Example: Negative Keyword Brainstormer
 
 ## Example input
-Service: B2B commercial office cleaning company in Seattle (contracts for offices 2,000+ sq ft). Target keywords: commercial office cleaning seattle, janitorial services seattle. We do NOT do residential house cleaning, one-time move-out cleans, carpet-only jobs, or sell cleaning supplies.
+Business: professional dog grooming salon in Leeds. Campaign keywords: dog grooming Leeds, dog groomer near me, dog grooming salon.
+Search terms seen: dog grooming jobs Leeds, dog grooming course, how to groom a dog at home, free dog grooming, dog grooming Leeds prices, cat grooming.
 
 ## Example output
-### Recommended Starter Negatives
+### Summary
+The campaign attracts some searches from job seekers, people looking for training, and owners who want to groom at home. The list below groups negative keyword ideas and notes where care is needed.
 
-| Category | Suggested Negative Terms | Suggested Match Type |
-| :--- | :--- | :--- |
-| Jobs & Careers | `jobs`, `hiring`, `salary`, `careers`, `resume`, `indeed`, `part time` | Broad / Phrase |
-| Residential / Home | `house`, `home`, `apartment`, `maid`, `airbnb`, `move out`, `residential` | Phrase |
-| DIY & Supplies | `supplies`, `products`, `equipment`, `vacuum`, `wholesale`, `how to`, `checklist` | Phrase |
-| Out-of-Scope Services | `carpet only`, `window washing only`, `pressure washing`, `car detailing` | Phrase |
-| Free / Non-Buyer | `free`, `volunteer`, `school project`, `definition`, `franchise`, `start a business` | Phrase |
+### Negative Keyword Ideas
 
-### Borderline Terms (Watch Before Blocking)
-- **`cheap` / `affordable`:** Some legitimate small-office managers search 'affordable janitorial services Seattle'—monitor conversion quality in your Search Terms report before blocking.
-- **`prices` / `cost`:** High-intent commercial buyers often compare pricing; keep these active if your landing page explains how quotes work.
-- **Nearby cities you do not serve:** Add specific outlying towns outside your Seattle service radius as Phrase negatives once you confirm exact coverage.
+| Category | Negative Keywords | Suggested Match Type | Reason |
+| :--- | :--- | :--- | :--- |
+| Jobs | jobs, job, careers, vacancy, hiring | Broad | Job seekers are not customers |
+| Training | course, courses, training, school, certification | Broad | People looking to learn grooming, not book it |
+| DIY | at home, how to, diy, tutorial | Phrase for "at home" and "how to"; broad for others | Owners planning to groom their own dog |
+| Free | free | Broad | People looking for free services |
+| Other animals | cat, cats | Broad | The salon grooms dogs only |
 
-### Quick Setup Tip
-Save the Jobs & Careers and Free/DIY groups as a shared Negative Keyword List so you can apply them to future campaigns in one click. Check your live Search Terms report once a week during the first month to catch new irrelevant phrases.
+### Check Before Adding
+- Check whether "free" appears in relevant searches, such as free consultation, before adding it.
+- Check whether "how to" searches ever lead to bookings before blocking them.
+- Review the search term report weekly at first and add negatives based on real queries.
+- Add negatives at campaign level if they apply to all ad groups.

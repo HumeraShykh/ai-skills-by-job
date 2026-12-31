@@ -1,25 +1,32 @@
 # Example: Accessibility Copy Checker
 
 ## Example input
-Review this draft snippet for a bakery site:
-H1: Welcome
-H3: Our Menu
-Text: We bake fresh sourdough every morning. Click here to see our menu. Check the green button on the right to order. Our GF and DF options are listed below.
-Images: 1) Photo of sliced sourdough loaf, current alt: 'bread1.jpg'. 2) Decorative wheat border divider, current alt: 'wheat border divider image'.
+Homepage draft for Brightleaf Tutoring, a maths and English tutoring service for ages 8 to 16.
+HTML notes: H1 "Welcome", then an H4 "Our subjects". Three cards each end with a "Read more" link (Maths, English, Exam Prep).
+Hero image: a tutor helping two students at a table, alt text "image1.jpg". A decorative leaf divider has alt "leaf graphic".
+Contact form: email field has only placeholder text "Email"; required fields are marked only with a red border.
 
 ## Example output
 ### Summary
-The draft is friendly and short, but four copy choices make it harder for screen-reader and keyboard users to navigate. Fixing the heading jump, vague links, color-only instruction, and image alt text will make the page much clearer.
+The draft is readable but has several issues that block screen-reader and keyboard users: the heading order skips a level, three identical "Read more" links lead to different pages, and the email field has no visible label. Fixing the form and the links should come first.
 
-### Issues & Rewrites
+### Heading Outline
+- Current: H1 "Welcome" > H4 "Our subjects"
+- Corrected: H1 "Brightleaf Tutoring" (more descriptive than "Welcome") > H2 "Our subjects"
 
-| Element | Current Copy | Issue | Suggested Rewrite |
-| :--- | :--- | :--- | :--- |
-| Heading level | `H1: Welcome` then `H3: Our Menu` | Skips `H2`, breaking outline navigation for screen readers; H1 is too generic. | `H1: Fresh Daily Sourdough Bakery` and `H2: Our Menu` |
-| Link text | "Click here to see our menu." | "Click here" gives no context when read out of a link list. | "Browse our daily bread and pastry menu." |
-| Direction cue | "Check the green button on the right to order." | Relies on color and screen position, which fails on mobile or for color-blind users. | "Select **Order Online** to place a pickup order." |
-| Acronyms | "Our GF and DF options are listed below." | Unexplained abbreviations can confuse readers and screen readers. | "Our gluten-free (GF) and dairy-free (DF) options are listed below." |
+### Issues and Rewrites
 
-### Alt Text Recommendations
-- **Sliced sourdough loaf:** `alt="Crusty golden sourdough loaf sliced on a wooden cutting board"` (replaces the filename `bread1.jpg` with a plain description).
-- **Decorative wheat border divider:** `alt=""` (marks the divider as decorative so screen readers skip it without announcing clutter).
+| Element | Current Copy | Issue | Suggested Rewrite | Impact |
+| :--- | :--- | :--- | :--- | :--- |
+| Email field | Placeholder "Email" only | Placeholder disappears while typing and is not a reliable label | Add a visible label "Email address" above the field | High |
+| Required fields | Red border only | Meaning is carried by color alone | Add "(required)" to each required label | High |
+| Card links (x3) | Read more | Same label, three destinations | "About maths tutoring", "About English tutoring", "About exam prep" | High |
+| H1 | Welcome | Does not say what the page is | Brightleaf Tutoring | Medium |
+| H4 | Our subjects | Skips H2 and H3 | Change to H2, keep the wording | Medium |
+
+### Image Alt Text
+
+| Image | Type | Recommended Alt Text |
+| :--- | :--- | :--- |
+| Tutor helping two students at a table | Informative | A tutor working through a maths problem with two students |
+| Leaf divider | Decorative | "" (empty alt) |

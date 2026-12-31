@@ -1,41 +1,47 @@
 ---
 name: negative-keyword-brainstormer
-description: "Generates categorized lists of irrelevant search terms to add as negative keywords in paid search campaigns so ad budget is not wasted on wrong-intent clicks. Use when launching a Google or Microsoft Ads campaign or cleaning up search-term waste."
+description: "Generates categorised lists of irrelevant search terms to consider as negative keywords in paid search campaigns, explains match types and review steps, and warns about negatives that could block relevant traffic. Use when launching a Google or Microsoft Ads campaign or cleaning wasted spend from search term reports."
 ---
 
 # Negative Keyword Brainstormer
 
 ## When to use
-- You are about to launch a search ad campaign and want to block obvious non-buyer queries on day one.
-- Your search-terms report shows clicks from job seekers, DIY researchers, or bargain hunters.
-- You operate in one region or price tier and want to filter out mismatched searches.
+- A new search campaign needs an initial negative keyword list.
+- Search term reports show ads appearing for irrelevant searches.
+- Ads attract job seekers, freebie seekers or unrelated meanings of a keyword.
 
 ## Inputs to ask for
-1. Your exact product or service and price positioning (budget, mid-range, or premium).
-2. Your target keywords and service area (local, national, or global).
-3. What you explicitly do NOT offer (such as free tiers, DIY repairs, rentals, or wholesale).
+1. The product or service and campaign keywords.
+2. Search term report, if available.
+3. Locations, audiences or intents that are not relevant.
+4. Words with multiple meanings.
 
 ## Steps
-1. Organize negative keyword candidates into 5 practical buckets: Job & Career, Free & DIY, Wrong Product/Service, Wrong Geography/Audience, and Research/Educational.
-2. Provide 5 to 8 realistic negative terms per relevant bucket tailored specifically to the user's business.
-3. Recommend the right match type (usually Broad or Phrase negative) and warn against accidentally blocking good buyer searches.
-4. Flag 2 to 3 'borderline' terms that should be reviewed in live search-term reports rather than blocked blindly on day one.
-5. Include a brief reminder to review the actual Search Terms report weekly after launch.
+1. Understand what the business offers and who it serves.
+2. Identify irrelevant intents: jobs, free, DIY, courses, used, definitions, unrelated products.
+3. Review search term reports for actual irrelevant queries.
+4. Group negatives by category.
+5. Suggest match types carefully: broad negatives block queries containing the term, phrase and exact negatives are narrower.
+6. Check that negatives do not block relevant searches, such as free delivery if offered.
+7. Suggest adding negatives at campaign or ad group level as appropriate.
+8. Recommend reviewing search terms regularly.
 
 ## Output format
-Return a Markdown negative-keyword kit with:
-- `### Recommended Starter Negatives` table with columns: `Category | Suggested Negative Terms | Suggested Match Type`
-- `### Borderline Terms (Watch Before Blocking)` (2 to 3 bullets)
-- `### Quick Setup Tip` (2 sentences)
-Target length: 200 to 360 words.
+Return a Markdown list with:
+- `### Summary` (1 to 2 sentences)
+- `### Negative Keyword Ideas` table: `Category | Negative Keywords | Suggested Match Type | Reason`
+- `### Check Before Adding` (bullets)
+Target length: 200 to 420 words.
 
 ## Quality checklist
-- [ ] Every suggested negative term clearly fits the user's business context.
-- [ ] No valid buyer keyword from the user's target list is accidentally blocked.
-- [ ] Borderline terms are separated from clear exclusions.
-- [ ] Match-type guidance is clear and accurate.
+- [ ] Negatives are grouped by category.
+- [ ] Match types are suggested with care.
+- [ ] Negatives that could block relevant traffic are flagged.
+- [ ] Search term review is recommended.
 
 ## Avoid
-- Giving a generic copy-paste list unrelated to the user's actual niche.
-- Blocking broad single words that unintentionally block paying customers (like blocking 'cost' when buyers search 'cost of hiring X').
-- Promising exact cost-per-click savings.
+- Adding broad negatives that block relevant searches.
+- Copying generic lists without considering the business.
+- Treating the list as final without reviewing search terms.
+- Blocking competitor names without a deliberate decision.
+- Missing details (negative keyword brainstormer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

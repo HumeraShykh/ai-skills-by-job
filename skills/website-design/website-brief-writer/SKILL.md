@@ -1,47 +1,53 @@
 ---
 name: website-brief-writer
-description: "Turns rough business ideas into a clear, structured website project brief ready to hand to a web designer or freelancer. Use when requesting quotes or kicking off a website build or redesign."
+description: "Turns rough business ideas into a structured website project brief a designer or freelancer can quote and build from, covering goals, audiences, pages, content and open questions. Use when requesting quotes or kicking off a website build or redesign."
 ---
 
 # Website Brief Writer
 
 ## When to use
-- You want to hire a freelance web designer and get accurate quotes.
-- Your team has mixed ideas about a redesign and needs one shared document.
-- You want to avoid costly misunderstandings over pages, features, and deadlines.
+- You need quotes from designers and want each to price the same scope.
+- A website project is starting and the goals and pages are still unwritten.
+- A redesign is planned but problems with the current site are unwritten.
 
 ## Inputs to ask for
-1. Business overview, target audience, and main goal of the website.
-2. List of required pages and any special features (booking, blog, shop, or forms).
-3. Examples of 2 to 3 websites you like and what you like about them.
-4. Target launch date and rough budget range (optional).
-5. What assets you already have (logo, photos, written copy, or domain).
+1. The business, its offer, and the main goal of the website.
+2. Target audiences and what they should do on the site.
+3. Current website link and known problems, for a redesign.
+4. Pages, features, content, budget and deadline, as far as known.
 
 ## Steps
-1. Summarize the business and the single measurable purpose of the site in 3 lines.
-2. List the target visitors and what they need to do on the site.
-3. Document the exact page list and functional requirements in plain terms.
-4. Separate 'Included in Launch' from 'Nice to Have Later' to prevent scope creep.
-5. List ready-to-use assets versus assets still needed before design starts.
-6. Include timeline milestones, reference notes, and decision-maker details.
+1. State the main goal as a visitor action; if goals compete, ask which matters most.
+2. Describe each audience briefly: who they are and what they need to do.
+3. For a redesign, list what to keep, change and remove, based on stated problems.
+4. List pages with a one-line purpose each, marking pages whose content exists.
+5. List features separately from pages, noting tools the site must connect to.
+6. Record who writes text, supplies photos and provides the logo and brand colors.
+7. Include budget and deadline only if supplied; otherwise list them as open questions.
+8. End with open questions to settle before work starts.
 
 ## Output format
-Return a Markdown project brief with these headings:
-- `### 1. Project Summary`
-- `### 2. Target Audience & Main Goal`
-- `### 3. Pages & Features` (bulleted list split into Must-Have and Phase 2)
-- `### 4. Visual Direction & References`
-- `### 5. Assets & Readiness` (table: `Item | Status | Owner`)
-- `### 6. Timeline & Budget`
-Target length: 250 to 450 words.
+Return a Markdown brief with:
+- `### Project Overview` (2 to 3 sentences)
+- `### Goals and Audiences` (main goal, secondary goals, audiences)
+- `### Current Site` (keep, change, remove; or "New website")
+- `### Pages` table: `Page | Purpose | Content Status`
+- `### Features and Integrations` (bullets)
+- `### Content and Assets` (who provides what)
+- `### Budget and Timeline`
+- `### Open Questions` (numbered)
+Target length: 250 to 430 words.
 
 ## Quality checklist
-- [ ] Must-have features are clearly separated from later nice-to-haves.
-- [ ] Every page needed for launch is explicitly named.
-- [ ] Asset ownership (copy, photos, logo) is stated clearly.
-- [ ] No vague requests like 'make it pop' appear without concrete examples.
+- [ ] The main goal is written as a visitor action.
+- [ ] Every page has a purpose and a content status.
+- [ ] Features are listed separately from pages.
+- [ ] Budget, timeline and content owners are stated or listed as open questions.
+- [ ] No requirements are invented.
 
 ## Avoid
-- Leaving out who will write the website copy and supply photos.
-- Mixing ten future wishlist features into the initial launch scope.
-- Forgetting to mention the existing platform or hosting constraints.
+- Writing vague goals such as a modern website without a visitor action.
+- Listing design styles as requirements the owner did not ask for.
+- Leaving out who provides text and images.
+- Adding unmentioned features without marking them as suggestions.
+- Missing details (website brief writer): list them; still draft from supplied facts; mark gaps [confirm ...].

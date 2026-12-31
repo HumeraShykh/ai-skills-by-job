@@ -137,16 +137,16 @@ Browse all 100 skills on the [AI Skills by Job showcase site](https://humerashyk
 
 ## Most Popular Skills
 
-1. **[Meeting Notes to Action Items](skills/writing/meeting-notes-to-action-items/SKILL.md)** — Extracts decisions, owners, and deadlines from rough meeting notes.
-2. **[Formula Builder and Explainer](skills/excel-and-sheets/formula-builder-and-explainer/SKILL.md)** — Writes Excel or Google Sheets formulas from plain-English goals and explains each part.
-3. **[Resume Bullet Improver](skills/cvs-and-jobs/resume-bullet-improver/SKILL.md)** — Rewrites vague job duties into clear action-and-outcome resume bullets using your real facts.
-4. **[Landing Page Section Planner](skills/website-design/landing-page-section-planner/SKILL.md)** — Plans a section-by-section content outline for a single landing page before design starts.
-5. **[SOP Procedure Writer](skills/small-business/sop-procedure-writer/SKILL.md)** — Turns a repeatable business routine into a clean Standard Operating Procedure.
-6. **[Plain English Rewriter](skills/writing/plain-english-rewriter/SKILL.md)** — Rewrites dense, jargon-heavy paragraphs into clear, everyday English.
-7. **[Product Description Writer](skills/online-shops/product-description-writer/SKILL.md)** — Writes scannable ecommerce product descriptions with practical benefits, specs, and care details.
-8. **[Service Proposal Outliner](skills/sales/service-proposal-outliner/SKILL.md)** — Structures a clear client proposal with scope, explicit exclusions, timeline, and pricing.
-9. **[Search Intent Classifier](skills/seo/search-intent-classifier/SKILL.md)** — Groups a keyword list by search intent and suggests the right page format for each query.
-10. **[LinkedIn Story Post Writer](skills/social-media/linkedin-story-post-writer/SKILL.md)** — Drafts grounded, first-person LinkedIn posts built around real lessons and workflows.
+1. **[Meeting Notes to Action Items](skills/writing/meeting-notes-to-action-items/SKILL.md)** — Extracts decisions, action items, owners, deadlines and open questions from rough meeting notes or transcripts, marking anything that was not agreed instead of guessing.
+2. **[Formula Builder and Explainer](skills/excel-and-sheets/formula-builder-and-explainer/SKILL.md)** — Writes Excel or Google Sheets formulas from a plain-English goal, choosing suitable functions, handling blanks and errors safely, and explaining each part.
+3. **[Resume Bullet Improver](skills/cvs-and-jobs/resume-bullet-improver/SKILL.md)** — Rewrites vague CV or resume bullets into clear action-and-result statements grounded strictly in the person's real experience, suggesting where real numbers could be added instead of inventing them.
+4. **[Landing Page Section Planner](skills/website-design/landing-page-section-planner/SKILL.md)** — Plans a section-by-section outline for one landing page, giving each section a job, draft heading, content and one call to action.
+5. **[SOP Procedure Writer](skills/small-business/sop-procedure-writer/SKILL.md)** — Turns a repeatable business routine into a clear standard operating procedure with purpose, owner, trigger, tools, numbered steps, quality checks and troubleshooting, written so a new team member can follow it.
+6. **[Plain English Rewriter](skills/writing/plain-english-rewriter/SKILL.md)** — Rewrites dense, jargon-heavy or stiff text into clear everyday English, keeping every fact, condition and obligation intact and listing the main changes.
+7. **[Product Description Writer](skills/online-shops/product-description-writer/SKILL.md)** — Writes clear, scannable online store product descriptions that combine practical benefits, accurate specifications, materials, sizing and care details, using only supplied product facts.
+8. **[Service Proposal Outliner](skills/sales/service-proposal-outliner/SKILL.md)** — Structures a clear client proposal with project goals, deliverables, scope boundaries, timeline, pricing table, assumptions and next steps, using only agreed details and flagging gaps.
+9. **[Search Intent Classifier](skills/seo/search-intent-classifier/SKILL.md)** — Groups a keyword list by search intent, such as informational, commercial investigation, navigational or transactional, notes mixed or unclear intent, and suggests a matching page type for each group.
+10. **[LinkedIn Story Post Writer](skills/social-media/linkedin-story-post-writer/SKILL.md)** — Drafts a grounded first-person LinkedIn post built around a real lesson, project experience, mistake or workflow, with a clear opening line, short paragraphs, a takeaway and an optional discussion prompt.
 
 ## Example
 
@@ -158,27 +158,32 @@ Each skill includes a realistic input and a complete output, so you can see exac
 # Example: Meeting Notes to Action Items
 
 ## Example input
-Meeting: Website Refresh Check-in, April 8, 2026. Attendees: Priya, Dan, Mei. Notes: Looked at homepage draft, everyone liked the cleaner header and shorter intro. Decided to drop the rotating slider and use one static hero photo. Dan will send 4 high-res team photos by Friday Apr 10. Mei is updating the Services page copy, aiming for Tuesday Apr 14. Priya asked if we should keep the newsletter popup—nobody was sure yet, will revisit next week. Need to ask hosting support about SSL renewal before launch (someone needs to take this).
+Meeting: Website Refresh Check-in, April 8, 2026. Attendees: Priya, Dan, Mei.
+Notes: Looked at homepage draft, everyone liked the cleaner header and shorter intro. Decided to drop the rotating slider and use one static hero photo. Dan will send 4 high-res team photos by Friday. Mei is updating the Services page copy, aiming for Tuesday. Priya asked if we should keep the newsletter popup, nobody was sure yet, will revisit next week. Need to ask hosting support about SSL renewal before launch (someone needs to take this).
 
 ## Example output
 ### Summary
-The team reviewed the refreshed homepage draft on April 8, 2026, and approved the cleaner header and static hero layout. Next steps focus on gathering final team photos, updating Services copy, and checking SSL renewal before launch.
+The team reviewed the homepage draft on 8 April 2026 and agreed to replace the rotating slider with one static hero photo. Next steps cover team photos, Services page copy and an SSL renewal check, with the newsletter popup still undecided.
 
 ### Decisions Made
-- Approved the updated homepage header and shorter intro text.
+- Approved the cleaner homepage header and shorter intro.
 - Replaced the rotating homepage slider with a single static hero photo.
 
 ### Action Items
 
 | Action | Owner | Due Date |
 | :--- | :--- | :--- |
-| Send 4 high-resolution team photos for the About and Home pages | Dan | April 10, 2026 |
-| Revise copy for the Services page | Mei | April 14, 2026 |
-| Contact hosting support to confirm SSL certificate renewal timing | Unassigned | Needs date |
+| Send 4 high-resolution team photos | Dan | Friday, 10 April 2026 |
+| Update the Services page copy | Mei | Tuesday, 14 April 2026 |
+| Ask hosting support about SSL renewal before launch | Unassigned | No date given |
 
 ### Open Questions
-- Should we keep or remove the newsletter popup on the refreshed site? (To be decided at next week's check-in.)
-- Who will own the hosting support check for SSL renewal?
+- Should the newsletter popup stay on the refreshed site? To be revisited next week.
+- Who will contact hosting support about the SSL renewal?
+
+### Items to Confirm
+- Owner for the SSL renewal check.
+- Whether Mei's target of Tuesday, 14 April is a firm deadline.
 
 </details>
 

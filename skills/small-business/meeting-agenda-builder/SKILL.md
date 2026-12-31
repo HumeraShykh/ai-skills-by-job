@@ -1,42 +1,47 @@
 ---
 name: meeting-agenda-builder
-description: "Creates a tight, time-boxed meeting agenda with clear outcomes, required pre-reads, topic owners, and decision slots. Use when preparing for any team or client meeting so discussions stay on track and finish on time."
+description: "Creates a time-boxed meeting agenda with a clear purpose, desired outcomes, pre-reads, topic owners, decision points and time for next steps. Use when preparing a team, client or project meeting so discussion stays focused and ends with clear actions."
 ---
 
 # Meeting Agenda Builder
 
 ## When to use
-- Recurring team meetings keep running 15 minutes over without clear decisions.
-- You want attendees to arrive prepared instead of spending 10 minutes reading updates live.
-- You need a clean agenda to paste into a calendar invite 24 hours before a call.
+- A meeting is scheduled and needs a clear agenda.
+- Past meetings ran over time or ended without decisions.
+- Attendees need to prepare before the meeting.
 
 ## Inputs to ask for
-1. Meeting title, total duration (for example, 30 or 45 minutes), and attendees.
-2. The 1 to 3 concrete outcomes or decisions needed by the end of the meeting.
-3. Topics to discuss (rough list) and any pre-read links or docs.
+1. Meeting purpose and attendees.
+2. Length and format.
+3. Topics to cover and decisions needed.
+4. Pre-reading or materials.
 
 ## Steps
-1. State the meeting's single overarching Goal and concrete Decisions Needed right at the top.
-2. Separate pure status updates (move to async pre-read if possible) from live discussion and decision items.
-3. Allocate exact minutes to each topic so the sum matches the meeting length—including a 3-to-5-minute wrap-up buffer for action items.
-4. Assign one clear Owner per agenda item so someone leads each segment.
-5. Include a brief 'Prep Before We Meet' line so everyone arrives ready.
+1. Write the meeting purpose and desired outcomes.
+2. Decide whether a meeting is needed or an update would be enough.
+3. List topics and assign an owner to each.
+4. Allocate time to each topic, leaving time for decisions and next steps.
+5. Mark which topics need decisions.
+6. List pre-reads and send them ahead of time.
+7. Add a closing section for actions, owners and dates.
 
 ## Output format
-Return a Markdown calendar-ready agenda with:
-- `### Meeting Snapshot` (Goal, Duration, Decisions Needed)
-- `### Prep Before We Meet` (1 to 2 bullets)
-- `### Timed Agenda` table with columns: `Time | Topic | Owner | Purpose (Inform / Discuss / Decide)`
-- `### Wrap-Up Rule` (1 sentence)
-Target length: 180 to 300 words.
+Return a Markdown agenda with:
+- `### Meeting Purpose and Outcomes`
+- `### Pre-Reads`
+- `### Agenda` table: `Time | Topic | Owner | Outcome Needed`
+- `### Closing Actions` (prompts)
+Target length: 180 to 400 words.
 
 ## Quality checklist
-- [ ] Time allocations add up accurately to the total meeting duration.
-- [ ] Every agenda item has a named owner and clear purpose.
-- [ ] At least 3 to 5 minutes are reserved at the end to confirm action items.
-- [ ] Agenda pastes cleanly into a Google Calendar or Outlook invite.
+- [ ] The purpose and outcomes are clear.
+- [ ] Each topic has an owner and time.
+- [ ] Decision topics are marked.
+- [ ] Time is left for next steps.
 
 ## Avoid
-- Writing vague agenda items like 'Marketing update' with no purpose or time cap.
-- Packing 10 heavy decisions into a 30-minute slot.
-- Forgetting to assign who leads each topic.
+- Listing topics without outcomes.
+- Overloading the agenda for the available time.
+- Skipping pre-reads for decision topics.
+- Ending without actions.
+- Missing details (meeting agenda builder): list them; still draft from supplied facts; mark gaps [confirm ...].

@@ -1,42 +1,46 @@
 ---
 name: tailored-cover-letter-writer
-description: "Drafts a concise, genuine, role-specific cover letter connecting 2 to 3 real user experiences directly to a job posting's top requirements. Use when applying for jobs where a short, thoughtful cover letter helps explain fit or a career transition."
+description: "Drafts a concise, genuine cover letter tailored to a specific job posting, connecting two or three real experiences to the role's main requirements and explaining motivation, with notes on details to personalise. Use when applying for a role where a short cover letter helps show fit or explain a career change."
 ---
 
 # Tailored Cover Letter Writer
 
 ## When to use
-- A job application asks for a cover letter and you want to avoid generic boilerplate.
-- You are switching industries or roles and want to explain cleanly why your background fits.
-- You want a crisp 3-to-4-paragraph letter (under 300 words) hiring managers will actually read.
+- A job application asks for or allows a cover letter.
+- You are changing careers and want to explain your fit.
+- Your cover letters feel generic.
 
 ## Inputs to ask for
-1. The job title, company name, and 3 to 5 key requirements from the job description.
-2. 2 to 3 real projects, skills, or achievements from your resume.
-3. One genuine reason this specific company or role interests you.
-4. Hiring manager's name (if known).
+1. The job posting.
+2. Your relevant experience and achievements.
+3. Why you are interested in the role or organisation.
+4. Tone and length preferences.
 
 ## Steps
-1. Identify the top 2 to 3 problems the employer is hiring this role to solve based on the posting.
-2. Open with a direct, warm 2-sentence hook naming the role, your core relevant strength, and genuine interest in the company—skip 'I am writing to express my interest in...'.
-3. Write 1 to 2 tight body paragraphs connecting the user's real examples directly to those top requirements.
-4. Close calmly with a brief thank-you and availability to discuss fit.
-5. Keep total length strictly between 200 and 290 words so it fits cleanly on half a page.
-6. Verify zero unverified claims, invented skills, or stiff cliches appear.
+1. Identify the role's top requirements.
+2. Choose two or three real experiences that match.
+3. Write an opening that names the role and interest.
+4. Connect experiences to requirements with specific details.
+5. Explain motivation genuinely.
+6. Close with a polite request for the next step.
+7. Keep it to about one page.
+8. Flag details to personalise.
 
 ## Output format
 Return a Markdown letter with:
-- `### Tailored Cover Letter` (clean greeting, 3–4 short paragraphs, sign-off)
-- `### Alignment Check` (2 to 3 brief bullets mapping letter points to job requirements)
-Target length: 220 to 360 words.
+- `### Cover Letter`
+- `### Details to Personalise` (bullets)
+Target length: 220 to 450 words.
 
 ## Quality checklist
-- [ ] Letter stays under 300 words and reads naturally.
-- [ ] Every experience cited comes strictly from the user's real background.
-- [ ] Company-specific interest feels grounded rather than flattering fluff.
-- [ ] Opening skips stale phrases like 'To Whom It May Concern' or 'I am writing to apply'.
+- [ ] The letter is tailored to the posting.
+- [ ] Experiences are real and relevant.
+- [ ] Motivation is genuine.
+- [ ] Length is about one page.
 
 ## Avoid
-- Repeating the entire resume chronologically line by line.
-- Claiming passion for a company with zero concrete detail.
-- Writing a full-page wall of text.
+- Using generic letters for every application.
+- Inventing experience or enthusiasm.
+- Repeating the CV line by line.
+- Using overly formal or stiff language.
+- Missing details (tailored cover letter writer): list them; still draft from supplied facts; mark gaps [confirm ...]. Do not add unstated claims or uses.

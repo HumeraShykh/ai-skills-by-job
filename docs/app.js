@@ -103,119 +103,197 @@
     reveals.forEach((el) => io.observe(el));
   }
 
-  // 3. Featured Slider (autoplay 4s, infinite loop, swipe, arrows, dots, pause on hover/focus, keyboard)
+  // 3. Featured curved 3D carousel (continuous drift, infinite loop, drag scrub, arrows nudge, hover/focus pause)
   function setupSlider() {
     const viewport = $('#slider-viewport');
     const track = $('#slider-track');
     const prevBtn = $('#slider-prev');
     const nextBtn = $('#slider-next');
-    const dotsWrap = $('#slider-dots');
+    const bar = $('#slider-progress-bar');
     if (!viewport || !track) return;
 
     const slides = $$('.slider-slide', track);
-    const total = slides.length;
-    if (!total) return;
+    const originals = slides.filter((s) => !s.hasAttribute('data-clone'));
+    const N = originals.length;
+    if (!N) return;
 
-    let index = 0;
-    let timer = null;
-    let paused = false;
-
-    function perView() {
-      if (window.innerWidth >= 1040) return 3;
-      if (window.innerWidth >= 760) return 2;
-      return 1;
-    }
-
-    function maxIndex() {
-      return Math.max(0, total - perView());
-    }
-
-    function renderDots() {
-      if (!dotsWrap) return;
-      dotsWrap.innerHTML = '';
-      for (let i = 0; i < total; i++) {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'slider-dot';
-        b.setAttribute('role', 'tab');
-        b.setAttribute('aria-label', 'Go to slide ' + (i + 1));
-        b.setAttribute('aria-selected', String(i === index));
-        b.addEventListener('click', () => { goTo(i); restartTimer(); });
-        dotsWrap.appendChild(b);
-      }
-    }
-
-    function updateDots() {
-      if (!dotsWrap) return;
-      $$('.slider-dot', dotsWrap).forEach((d, i) => {
-        d.setAttribute('aria-selected', String(i === index));
+    if (reducedMotion) {
+      // Flat static row: arrows scroll by one card, keyboard arrows work natively via focus.
+      const stepBy = (dir) => {
+        const w = (originals[0].offsetWidth || 320) + 16;
+        viewport.scrollBy({ left: dir * w, behavior: 'auto' });
+      };
+      prevBtn && prevBtn.addEventListener('click', () => stepBy(-1));
+      nextBtn && nextBtn.addEventListener('click', () => stepBy(1));
+      viewport.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); stepBy(1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); stepBy(-1); }
       });
+      return;
     }
 
-    function goTo(next) {
-      const m = maxIndex();
-      if (next > m) index = 0;
-      else if (next < 0) index = m;
-      else index = next;
-      const pct = (index * 100) / perView();
-      track.style.transform = 'translateX(-' + pct + '%)';
-      updateDots();
+    const LOOP_SECONDS = 36;          // one full pass of the 10 cards
+    let pitch = 336;                  // card width + gap
+    let radius = 1100;
+    let persp = 1150;                // perspective distance
+    let loopLen = pitch * N;
+    let offset = 0;                   // px, grows with time
+    let nudge = 0;                    // remaining eased nudge distance
+    let speedFactor = 1;              // eased 0..1 for pause/resume
+    let hover = false, focus = false, dragging = false, visible = true;
+    let last = performance.now();
+    let raf = 0;
+
+    function measure() {
+      const mobile = window.innerWidth <= 640;
+      pitch = mobile ? 274 : 336;
+      radius = mobile ? 480 : 820;
+      persp = mobile ? 620 : 900;
+      loopLen = pitch * N;
     }
 
-    function step(dir) {
-      const m = maxIndex();
-      if (dir > 0) goTo(index >= m ? 0 : index + 1);
-      else goTo(index <= 0 ? m : index - 1);
+    function wrap(x) {
+      x = ((x % loopLen) + loopLen) % loopLen;
+      if (x > loopLen / 2) x -= loopLen;
+      return x;
     }
 
-    function startTimer() {
-      if (reducedMotion || paused) return;
-      clearInterval(timer);
-      timer = setInterval(() => step(1), 4000);
-    }
-    function stopTimer() { clearInterval(timer); timer = null; }
-    function restartTimer() { stopTimer(); startTimer(); }
-
-    prevBtn && prevBtn.addEventListener('click', () => { step(-1); restartTimer(); });
-    nextBtn && nextBtn.addEventListener('click', () => { step(1); restartTimer(); });
-
-    // Pause on hover & focus
-    const region = $('#popular');
-    region.addEventListener('mouseenter', () => { paused = true; stopTimer(); });
-    region.addEventListener('mouseleave', () => { paused = false; startTimer(); });
-    region.addEventListener('focusin', () => { paused = true; stopTimer(); });
-    region.addEventListener('focusout', (e) => {
-      if (!region.contains(e.relatedTarget)) { paused = false; startTimer(); }
-    });
-
-    // Keyboard navigation
-    viewport.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); restartTimer(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); restartTimer(); }
-    });
-
-    // Pointer swipe
-    let downX = null;
-    viewport.addEventListener('pointerdown', (e) => {
-      if (e.target.closest('button, a')) return;
-      downX = e.clientX;
-      viewport.setPointerCapture(e.pointerId);
-    });
-    viewport.addEventListener('pointerup', (e) => {
-      if (downX === null) return;
-      const dx = e.clientX - downX;
-      downX = null;
-      if (Math.abs(dx) > 40) {
-        step(dx < 0 ? 1 : -1);
-        restartTimer();
+    function render() {
+      const half = viewport.clientWidth / 2 + pitch;
+      for (let i = 0; i < slides.length; i++) {
+        const k = i % N;
+        const x = wrap(k * pitch - offset);
+        const el = slides[i];
+        if (Math.abs(x) > half + pitch) {
+          if (!el.classList.contains('is-offstage')) el.classList.add('is-offstage');
+          continue;
+        }
+        if (el.classList.contains('is-offstage')) el.classList.remove('is-offstage');
+        const theta = x / radius;                       // radians along the cylinder
+        if (Math.abs(theta) > 1.45) {                   // far around the cylinder: skip extreme projections
+          if (!el.classList.contains('is-offstage')) el.classList.add('is-offstage');
+          continue;
+        }
+        const xc = radius * Math.sin(theta);            // projected horizontal position on the arc
+        const zc = radius * (1 - Math.cos(theta));      // inside of cylinder: sides come toward the viewer
+        const rot = (-theta * 180) / Math.PI;           // outer edge turns toward the viewer
+        const sy = 1 + 0.16 * Math.min(1, Math.abs(theta) / 0.9); // slight vertical bend at the edges
+        el.style.transform = 'perspective(' + persp + 'px) translateX(' + xc.toFixed(2) + 'px) translateZ(' + zc.toFixed(2) + 'px) rotateY(' + rot.toFixed(3) + 'deg) scaleY(' + sy.toFixed(4) + ')';
+        el.style.zIndex = String(100 - Math.round(Math.abs(theta) * 20));
       }
-    });
-    viewport.addEventListener('pointercancel', () => { downX = null; });
+      if (bar) {
+        const p = (((offset % loopLen) + loopLen) % loopLen) / loopLen;
+        bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      }
+    }
 
-    window.addEventListener('resize', () => goTo(Math.min(index, maxIndex())));
-    renderDots();
-    goTo(0);
-    startTimer();
+    function frame(now) {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      const wantPause = hover || focus || dragging || !visible;
+      const target = wantPause ? 0 : 1;
+      // ease speed so pausing and resuming is smooth
+      speedFactor += (target - speedFactor) * Math.min(1, dt * 4);
+      if (Math.abs(target - speedFactor) < 0.002) speedFactor = target;
+      if (!dragging) {
+        offset += (loopLen / LOOP_SECONDS) * speedFactor * dt;
+        if (nudge !== 0) {
+          const d = nudge * Math.min(1, dt * 6);
+          offset += d;
+          nudge -= d;
+          if (Math.abs(nudge) < 0.3) { offset += nudge; nudge = 0; }
+        }
+      }
+      render();
+      raf = requestAnimationFrame(frame);
+    }
+
+    function nudgeBy(dir) { nudge += dir * pitch; }
+
+    prevBtn && prevBtn.addEventListener('click', () => nudgeBy(-1));
+    nextBtn && nextBtn.addEventListener('click', () => nudgeBy(1));
+
+    viewport.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hover = true; });
+    viewport.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hover = false; });
+    const region = $('#popular');
+    // Only keyboard focus pauses; a mouse click or drag also focuses the viewport,
+    // and that should not stop the drift once the pointer leaves.
+    region.addEventListener('focusin', (e) => { focus = !!(e.target.matches && e.target.matches(':focus-visible')); });
+    region.addEventListener('focusout', (e) => { if (!region.contains(e.relatedTarget)) focus = false; });
+
+    viewport.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); nudgeBy(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); nudgeBy(-1); }
+    });
+
+    // Drag / swipe to scrub
+    let downX = 0, downOffset = 0, activeId = null, moved = false, suppressClick = false;
+    viewport.addEventListener('pointerdown', (e) => {
+      if (e.button !== undefined && e.button !== 0) return;
+      activeId = e.pointerId; downX = e.clientX; downOffset = offset; moved = false;
+      // With 3D-transformed cards, Chrome can deliver pointerup/click to the card
+      // instead of the button under the pointer. Capturing on the control keeps the click on it.
+      const ctl = e.target.closest && e.target.closest('button, a');
+      if (ctl && track.contains(ctl)) { try { ctl.setPointerCapture(e.pointerId); } catch (_) {} }
+    });
+    viewport.addEventListener('pointermove', (e) => {
+      if (activeId !== e.pointerId) return;
+      const dx = e.clientX - downX;
+      if (!moved && Math.abs(dx) > 6) {
+        moved = true; dragging = true;
+        viewport.classList.add('is-dragging');
+        try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+      }
+      if (moved) { offset = downOffset - dx; nudge = 0; }
+    });
+    function endDrag(e) {
+      if (activeId !== e.pointerId) return;
+      if (moved) suppressClick = true;
+      activeId = null; dragging = false; moved = false;
+      viewport.classList.remove('is-dragging');
+    }
+    viewport.addEventListener('pointerup', endDrag);
+    viewport.addEventListener('pointercancel', endDrag);
+    let pressedCtl = null;
+    viewport.addEventListener('pointerdown', (e) => {
+      const ctl = e.target.closest && e.target.closest('button, a');
+      pressedCtl = ctl && track.contains(ctl) ? ctl : null;
+    }, true);
+    viewport.addEventListener('click', (e) => {
+      if (suppressClick) { e.preventDefault(); e.stopPropagation(); suppressClick = false; pressedCtl = null; return; }
+      // Touch taps on a 3D-transformed card can deliver the click to the card
+      // instead of the button or link under the finger. Re-target it to that control.
+      const ctl = pressedCtl;
+      pressedCtl = null;
+      if (ctl && ctl.isConnected && !(e.target === ctl || ctl.contains(e.target))) {
+        e.preventDefault();
+        e.stopPropagation();
+        ctl.click();
+      }
+    }, true);
+    viewport.addEventListener('dragstart', (e) => e.preventDefault());
+
+    // Bring a keyboard-focused card toward the centre. Pointer focus is skipped:
+    // moving the card between mousedown and mouseup would swallow the click.
+    let pointerFocus = false;
+    viewport.addEventListener('pointerdown', () => { pointerFocus = true; }, true);
+    window.addEventListener('pointerup', () => { setTimeout(() => { pointerFocus = false; }, 0); }, true);
+    viewport.addEventListener('focusin', (e) => {
+      const slide = e.target.closest('.slider-slide');
+      if (!slide || pointerFocus) return;
+      if (e.target.matches && !e.target.matches(':focus-visible')) return;
+      const k = slides.indexOf(slide) % N;
+      nudge += wrap(k * pitch - offset);
+    });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; }, { threshold: 0.05 }).observe(viewport);
+    }
+    window.addEventListener('resize', () => { measure(); render(); });
+
+    measure();
+    render();
+    raf = requestAnimationFrame(frame);
   }
 
   // 4. Category Panel Modal

@@ -262,17 +262,65 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .pop-card h3 { margin: 10px 0 0; font-size: 1.12rem; font-weight: 700; letter-spacing: -0.015em; }
 .pop-card p { margin: 6px 0 0; font-size: 0.92rem; color: var(--sec); }
 
-.slider-dots {
-  display: flex; justify-content: center; gap: 8px; margin-top: 18px;
-  flex-wrap: wrap;
+/* Curved 3D carousel (Most Popular Skills) */
+.slider-viewport {
+  position: relative; width: 100%; overflow: hidden;
+  border-radius: 0; touch-action: pan-y;
+  cursor: grab; user-select: none; -webkit-user-select: none;
+  height: 392px; min-height: 0;
+  /* perspective is applied per card in app.js so overflow clipping cannot flatten the 3D */
 }
-.slider-dot {
-  width: 12px; height: 12px; padding: 0; border-radius: 999px;
-  border: 0; background: var(--border); cursor: pointer;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+.slider-viewport.is-dragging { cursor: grabbing; }
+.slider-track {
+  position: absolute; inset: 0;
+  display: block; transition: none; transform: none;
+  transform-style: preserve-3d;
 }
-.slider-dot[aria-selected="true"] {
-  background: var(--terra); transform: scale(1.25);
+.slider-slide {
+  position: absolute; left: 50%; top: 50%;
+  width: 320px; height: 272px;
+  margin: -136px 0 0 -160px; padding: 0; flex: none;
+  transform-style: preserve-3d;
+  will-change: transform;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+}
+.slider-slide .pop-card { height: 100%; min-height: 0; }
+/* Offstage cards stay focusable (keyboard users can reach every card) but ignore the pointer. */
+.slider-slide.is-offstage { opacity: 0; pointer-events: none; }
+/* The duplicate set is kept in the markup only as a fallback; the loop wraps each card individually. */
+.slider-track .slider-slide[data-clone] { display: none; }
+.slider-progress {
+  width: 168px; height: 4px; margin: 22px auto 0;
+  border-radius: 999px; background: var(--border); overflow: hidden;
+}
+.slider-progress-bar {
+  display: block; width: 100%; height: 100%; border-radius: 999px;
+  background: var(--terra); transform-origin: 0 50%; transform: scaleX(0);
+}
+@media (max-width: 640px) {
+  .slider-viewport { height: 360px; }
+  .slider-slide { width: 262px; height: 276px; margin: -138px 0 0 -131px; }
+  .slider-slide .pop-card { padding: 18px; }
+}
+
+/* Reduced motion: flat, static, horizontally scrollable row */
+@media (prefers-reduced-motion: reduce) {
+  .slider-viewport {
+    height: auto; perspective: none; overflow-x: auto; overflow-y: hidden;
+    cursor: auto; padding: 6px 0 14px; scroll-padding-inline: 24px;
+  }
+  .slider-track {
+    position: static; display: flex; gap: 16px; padding: 0 24px;
+    width: max-content; transform-style: flat;
+  }
+  .slider-slide {
+    position: static; width: 320px; height: auto; margin: 0;
+    transform: none !important; will-change: auto;
+  }
+  .slider-slide[data-clone] { display: none; }
+  .slider-slide .pop-card { min-height: 232px; }
+  .slider-slide.is-offstage { opacity: 1; pointer-events: auto; }
+  .slider-progress { display: none; }
 }
 
 /* Category Folder Grid */

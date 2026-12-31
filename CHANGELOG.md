@@ -2,7 +2,7 @@
 
 All notable changes to AI Skills by Job are recorded here.
 
-## [1.2.0] - Unreleased
+## [1.2.0] - 2026-12-31
 
 ### Added
 - Claude Code plugin and marketplace manifests in `.claude-plugin/`. The plugin manifest lists the 12 category folders so all 100 nested skills load.
@@ -12,6 +12,7 @@ All notable changes to AI Skills by Job are recorded here.
 - `evals/` with test cases for 12 skills across the 12 categories, a skill-selection prompt set, and `scripts/check_evals.py` to check the eval files.
 - `scripts/package_release.py`, which builds one zip per skill for upload to Claude.ai, plus a zip of the full library, into `release-zips/` (not committed).
 - An Install Options section and a Compatibility table in the README.
+- A redesigned footer on the README and the showcase site, with links to the site sections and repository files, the author link and the version (commit `83d5606`).
 - `CHANGELOG.md`.
 
 ### Changed
